@@ -1,0 +1,5 @@
+# Optional extras for Folionyx. The app runs without any of them (Python 3.8+ standard library only).
+# Install with: pip3 install -r requirements-optional.txt
+lxml>=5.0            # XSD validation of RTI FPS/EPS and Companies House XML; C14N 1.0 for the RTI IRmark
+arelle-release>=2.30 # deep iXBRL validation (XBRL 2.1, XDT, calculations, HMRC/CH joint filing checks); set FOLIONYX_ARELLE to arelleCmdLine
+tinycss2>=1.2        # needed by Arelle's inline XBRL CSS checks

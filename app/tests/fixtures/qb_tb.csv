@@ -1,0 +1,10 @@
+EXAMPLE Company Ltd
+Trial Balance
+As of 31 March 2026
+
+,Debit,Credit
+1200 Bank current account,1500.00,
+1100 Trade debtors control,600.00,
+2100 Trade creditors control,,240.00
+3000 Called up share capital,,1860.00
+TOTAL,2100.00,2100.00

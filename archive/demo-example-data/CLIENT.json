@@ -1,0 +1,9 @@
+{
+  "name": "DEMO (example data)",
+  "slug": "demo-example-data",
+  "template": "company",
+  "demo": true,
+  "created": "2026-11-28T15:48:55",
+  "created_by": "Folionyx demo builder",
+  "note": "EXAMPLE data only. Not a real client. Delete the folder archive/demo-example-data to remove it."
+}

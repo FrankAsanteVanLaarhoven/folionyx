@@ -1,0 +1,22 @@
+date,obligation,category,applies_to,owner,notes,source
+2026-11-07,MTD for Income Tax quarterly update 2 (6 Apr - 5 Oct 2026),MTD ITSA,Sole traders and landlords in MTD (qualifying income over £50k in 2024/25),TaxBot,No penalty points for late quarterly updates in 2026/27,SOURCES 31
+2026-12-30,Online SA return 2025/26 if tax is to be collected through the PAYE tax code,Self Assessment,Individuals eligible for coding out,TaxBot,,SOURCES 30
+2027-01-31,Online SA return 2025/26 deadline (11:59pm),Self Assessment,All SA taxpayers,TaxBot,31 Jan 2027 is a Sunday - deadline still applies; £100 penalty if late,SOURCES 30; 33
+2027-01-31,Balancing payment 2025/26 and 1st payment on account 2026/27,Self Assessment,All SA taxpayers with tax due,Client or Frank,TaxBot prepares; taxpayer pays,SOURCES 32
+2027-02-07,MTD for Income Tax quarterly update 3 (6 Apr 2026 - 5 Jan 2027),MTD ITSA,MTD ITSA users,TaxBot,,SOURCES 31
+2027-04-01,National Living Wage rises to £13.21 (21+); 18-20 £11.27; under 18 and apprentice £8.31,Payroll,All employers,PayrollBot,Update payroll rates for pay reference periods starting on or after 1 April,SOURCES 23
+2027-04-05,End of tax year 2026/27 - final FPS on or before last payday,Payroll,All employers,PayrollBot,,SOURCES 34
+2027-04-06,MTD for Income Tax mandatory for qualifying income over £30k (2025/26),MTD ITSA,Sole traders and landlords,TaxBot,Check HMRC letters and sign-up,SOURCES 31
+2027-04-06,New tax year 2027/28 - update payroll software rates and codes,Payroll,All employers,PayrollBot,Rates for 2027/28 not yet loaded into this pack,SOURCES 34
+2027-05-07,MTD for Income Tax quarterly update 4 (full year 2026/27),MTD ITSA,MTD ITSA users,TaxBot,,SOURCES 31
+2027-05-31,P60 to every employee employed at 5 April 2027,Payroll,All employers,PayrollBot,,SOURCES 34
+2027-07-06,P11D and P11D(b) for 2026/27 (expenses and benefits),Payroll,Employers providing benefits,PayrollBot,,SOURCES 34
+2027-07-22,Class 1A NIC on benefits for 2026/27 (electronic payment; 19 July by post),Payroll,Employers providing benefits,Client or Frank,,SOURCES 35
+2027-07-31,2nd payment on account 2026/27,Self Assessment,SA taxpayers with payments on account,Client or Frank,,SOURCES 32
+2027-08-07,MTD for Income Tax quarterly update 1 (6 Apr - 5 Jul 2027),MTD ITSA,MTD ITSA users,TaxBot,,SOURCES 31
+2027-10-05,Register for Self Assessment for 2026/27 (new or returning taxpayers),Self Assessment,New SA taxpayers,TaxBot,,SOURCES 30
+2027-10-31,Paper SA return 2026/27,Self Assessment,Paper filers,TaxBot,,SOURCES 30
+2027-11-07,MTD for Income Tax quarterly update 2 (6 Apr - 5 Oct 2027),MTD ITSA,MTD ITSA users,TaxBot,,SOURCES 31
+2028-01-31,Online SA return 2026/27; balancing payment 2026/27 and 1st POA 2027/28,Self Assessment,All SA taxpayers,TaxBot,,SOURCES 30; 32
+2028-04-01,Companies House: all accounts to be filed as iXBRL via commercial software (from April 2028),Companies House,All companies,FilingBot,Exact start date to be confirmed,SOURCES 21
+2028-04-06,MTD for Income Tax mandatory for qualifying income over £20k (2026/27),MTD ITSA,Sole traders and landlords,TaxBot,,SOURCES 31

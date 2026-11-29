@@ -1,0 +1,3 @@
+*ContactName,AccountNumber,EmailAddress,FirstName,LastName,POAddressLine1,POCity,POPostalCode,TaxNumber
+EXAMPLE Customer Ltd,C001,customer@example.invalid,,,1 Example Road,Exampletown,EX1 1EX,
+EXAMPLE Supplier Ltd,S001,supplier@example.invalid,,,2 Example Road,Exampletown,EX1 1EX,GB000000000

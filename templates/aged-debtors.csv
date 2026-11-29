@@ -1,0 +1,2 @@
+customer,invoice_no,invoice_date,due_date,invoice_path,gross_gbp,paid_gbp,outstanding_gbp,current,1_30_days,31_60_days,61_90_days,over_90_days,last_chased_date,chase_note,disputed,bad_debt_provision_proposed,vat_bad_debt_relief_eligible_date,approved_by
+EXAMPLE Customer Ltd,EXAMPLE-INV-0001,,,04-sales-invoices/<FY>/<MM>/<file>,,,,,,,,,,,No,No,,

@@ -1,0 +1,1 @@
+EXAMPLE purchase invoices (generated).

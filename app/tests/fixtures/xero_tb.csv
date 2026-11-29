@@ -1,0 +1,10 @@
+Trial Balance
+EXAMPLE Company Ltd
+As at 31 March 2026
+
+Account,Debit,Credit,YTD Debit,YTD Credit
+Business Bank Account (090),"1,500.00",,"1,500.00",
+Accounts Receivable (610),600.00,,600.00,
+Accounts Payable (800),,240.00,,240.00
+Owner A Funds Introduced (970),,"1,860.00",,"1,860.00"
+Total,"2,100.00","2,100.00","2,100.00","2,100.00"

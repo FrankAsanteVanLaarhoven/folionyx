@@ -1,0 +1,2 @@
+supplier,invoice_no,invoice_date,due_date,invoice_path,gross_gbp,paid_gbp,outstanding_gbp,current,1_30_days,31_60_days,61_90_days,over_90_days,payment_proposed_date,disputed,approved_for_payment_by,notes
+EXAMPLE Supplier Ltd,EXAMPLE-BILL-0001,,,05-purchase-invoices-receipts/<FY>/<MM>/<file>,,,,,,,,,,No,,

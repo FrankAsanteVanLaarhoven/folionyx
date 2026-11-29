@@ -1,0 +1,1 @@
+EXAMPLE incorporation details (generated).

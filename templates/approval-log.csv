@@ -1,0 +1,2 @@
+approval_id,date_requested,client,item_type,description,period,amount_gbp,requested_by_agent,approver_name,approver_role,approval_date,approval_method,approval_evidence_path,decision,conditions,executed_by,executed_date,submission_reference_path,notes
+EXAMPLE-APR-0001,,EXAMPLE client,VAT return,EXAMPLE row - delete before use,,,CaptureBot,,client / Frank,,email / signed PDF / portal,99-correspondence/<FY>/<file>,approved / refused / changes requested,,FilingBot,,07-vat/<FY>/<period>/<ack>,Nothing is filed sent paid or submitted unless decision = approved

@@ -1,0 +1,11 @@
+rule_id,obligation,category,frequency,day_of_month,rule,owner,source
+R-PAYE-PAY,PAYE / NIC / student loan / CIS deductions payment to HMRC,Payroll,monthly,22,By the 22nd of the next tax month if paying electronically (19th by post); quarterly payers 22nd after the quarter,Client or Frank,SOURCES 26
+R-CIS300,CIS monthly return (CIS300),CIS,monthly,19,By the 19th after the tax month ending on the 5th; nil return or inactivity request if no payments,PayrollBot,SOURCES 27
+R-EPS,Employer Payment Summary (if reclaiming statutory pay / Employment Allowance / no payments),Payroll,monthly,19,By the 19th of the following tax month,PayrollBot,SOURCES 22
+R-FPS,Full Payment Submission,Payroll,each payday,,On or before each payday,PayrollBot,SOURCES 34
+R-VAT,VAT return and payment (MTD),VAT,per VAT period,,1 calendar month and 7 days after the VAT period end,FilingBot,SOURCES 25
+R-CT-PAY,Corporation Tax payment (non-instalment),Corporation Tax,annual,,9 months and 1 day after the end of the accounting period,Client or Frank,existing SOURCES (year-end checklist)
+R-CT600,Company Tax Return CT600,Corporation Tax,annual,,12 months after the end of the accounting period,FilingBot,existing SOURCES (year-end checklist)
+R-ACCOUNTS,Companies House accounts (private company),Companies House,annual,,9 months after the accounting reference date (public company 6 months; first accounts differ),FilingBot,existing SOURCES (year-end checklist)
+R-CS01,Confirmation statement,Companies House,annual,,Within 14 days after the end of each 12-month review period,FilingBot,existing SOURCES (year-end checklist)
+R-AE-REENROL,Auto-enrolment re-enrolment and re-declaration,Pensions,every 3 years,,Re-enrol around the third anniversary of the staging/duties start date and re-declare to TPR,PayrollBot,TPR (not verified in this pack)

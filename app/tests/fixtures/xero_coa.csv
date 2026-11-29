@@ -1,0 +1,9 @@
+*Code,*Name,*Type,*Tax Code,Description,Dashboard,Expense Claims,Enable Payments
+200,Sales,Revenue,20% (VAT on Income),EXAMPLE income,No,No,No
+310,Cost of Goods Sold,Direct Costs,20% (VAT on Expenses),,No,No,No
+404,Bank Fees,Overhead,No VAT,,No,No,No
+429,General Expenses,Overhead,20% (VAT on Expenses),,No,Yes,No
+610,Accounts Receivable,Current Asset,No VAT,,No,No,No
+800,Accounts Payable,Current Liability,No VAT,,No,No,No
+970,Owner A Funds Introduced,Equity,No VAT,,No,No,No
+090,Business Bank Account,Bank,No VAT,,Yes,No,No

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.02"><BkToCstmrStmt><GrpHdr><MsgId>EXAMPLE-CAMT</MsgId><CreDtTm>2026-07-31T18:00:00</CreDtTm></GrpHdr>
+<Stmt><Id>EXAMPLE-STMT-07</Id><Acct><Id><Othr><Id>EXAMPLE00000000</Id></Othr></Id><Ccy>GBP</Ccy></Acct>
+<Ntry><Amt Ccy="GBP">250.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts>BOOK</Sts><BookgDt><Dt>2026-07-05</Dt></BookgDt><AcctSvcrRef>EXAMPLE-CAMT-1</AcctSvcrRef>
+<NtryDtls><TxDtls><RmtInf><Ustrd>EXAMPLE OFFICE RENT JULY</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+</Stmt></BkToCstmrStmt></Document>

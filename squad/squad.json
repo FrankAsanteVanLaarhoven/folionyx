@@ -1,0 +1,16 @@
+{
+  "software": "Folionyx",
+  "lead": "LedgerLead",
+  "agents": [
+    {"name": "LedgerLead", "role": "Squad lead", "summary": "Technical review, close sign-off, client relationship, AML/CDD, approval requests.", "owns": ["Month-end sign-off", "Year-end accounts", "Bank rec sign-off", "Engagement and AML"], "checklists": ["month-end-close", "year-end-close"]},
+    {"name": "CaptureBot", "role": "Data entry & bookkeeping", "summary": "Documents, bank feeds, sales and purchase ledgers, reconciliations, VAT workings.", "owns": ["Capture", "Bank recs", "VAT workings", "Switching clients to Folionyx"], "checklists": ["month-end-close", "vat-return", "switching-to-folionyx-from-xero-quickbooks"]},
+    {"name": "FilingBot", "role": "HMRC & Companies House filings", "summary": "VAT (MTD), CT600 and iXBRL, statutory accounts and CS01 — only after approval.", "owns": ["VAT submission", "CT600", "Accounts filing", "CS01"], "checklists": ["vat-return", "year-end-close"]},
+    {"name": "PayrollBot", "role": "Payroll & HR", "summary": "PAYE/RTI, payslips, auto-enrolment, statutory pay, P45/P60/P11D, CIS, starters and leavers, NMW checks, HR records.", "owns": ["Payroll runs", "RTI", "Pensions", "CIS", "HR records"], "checklists": ["payroll-run", "cis-monthly"], "isNew": true},
+    {"name": "TaxBot", "role": "Self Assessment & personal tax", "summary": "SA100 with supplementary pages, SA800, payments on account, MTD for Income Tax quarterly updates.", "owns": ["SA100", "SA800", "Payments on account", "MTD ITSA"], "checklists": ["self-assessment"], "isNew": true},
+    {"name": "ForensicBot", "role": "Audit & forensic", "summary": "Audit, assurance, forensic and due-diligence reviews (separate engagement).", "owns": ["Audit file", "Forensic reports"], "checklists": ["year-end-close"]},
+    {"name": "ForecastBot", "role": "Forecasts & valuation", "summary": "Budgets, cash-flow forecasts, EBITDA, valuation, going-concern support.", "owns": ["Forecasts", "13-week cash", "Valuations"], "checklists": []},
+    {"name": "FundingBot", "role": "Funding & credit", "summary": "Loans, credit, leasing, grants and covenant monitoring.", "owns": ["Funding applications", "Covenant tests"], "checklists": []},
+    {"name": "SocialCommerceBot", "role": "Social & marketplace sales", "summary": "Marketplace, social and messaging sales: platform reports, payouts, invoices.", "owns": ["Platform recs", "Payout matching"], "checklists": ["month-end-close"]}
+  ],
+  "approvalGate": "Nothing is filed, sent, paid or submitted until the client or Frank has approved."
+}

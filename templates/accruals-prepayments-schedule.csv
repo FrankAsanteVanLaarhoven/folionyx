@@ -1,0 +1,2 @@
+ref,type,description,supplier_or_customer,coa_code,period_covered_from,period_covered_to,total_amount_gbp,months_total,months_in_period,amount_this_period_gbp,balance_cf_gbp,calculation_path,source_document_path,reversal_period,prepared_by,reviewed_by,notes
+EXAMPLE-ACC-001,accrual,EXAMPLE row - delete before use,,2600,,,,,,,,02-books/<FY>/<MM>/trial-balance-and-workings/<file>,,next month,CaptureBot,LedgerLead,Type is one of: accrual / prepayment / deferred income / accrued income

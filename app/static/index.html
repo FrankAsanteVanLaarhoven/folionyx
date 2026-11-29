@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folionyx — LedgerLead practice suite</title>
+<link rel="stylesheet" href="/static/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f3d3e'/%3E%3Cpath d='M9 8h14v4H13v3h8v4h-8v5H9z' fill='%23e8c872'/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">F</div>
+      <div><div class="brand-name">Folionyx</div><div class="brand-sub">LedgerLead practice suite</div></div>
+    </div>
+    <nav id="nav">
+      <a href="#/dashboard" data-route="dashboard"><span class="ico">◧</span>Dashboard</a>
+      <a href="#/clients" data-route="clients"><span class="ico">◎</span>Clients</a>
+      <a href="#/checklists" data-route="checklists"><span class="ico">☑</span>Checklists</a>
+      <a href="#/deadlines" data-route="deadlines"><span class="ico">◷</span>Deadlines</a>
+      <a href="#/coa" data-route="coa"><span class="ico">≡</span>Chart of accounts</a>
+      <div class="navsep">Books</div>
+      <a href="#/ledger" data-route="ledger"><span class="ico">⚖</span>Ledger</a>
+      <a href="#/invoices" data-route="invoices"><span class="ico">✉</span>Invoices</a>
+      <a href="#/bank" data-route="bank"><span class="ico">⇄</span>Bank</a>
+      <a href="#/reports" data-route="reports"><span class="ico">▦</span>Reports</a>
+      <div class="navsep">Tax &amp; filing</div>
+      <a href="#/vat" data-route="vat"><span class="ico">%</span>VAT / MTD</a>
+      <a href="#/payroll" data-route="payroll"><span class="ico">£</span>Payroll</a>
+      <a href="#/filings" data-route="filings"><span class="ico">⎙</span>Filings (HMRC / CH)</a>
+      <a href="#/approvals" data-route="approvals"><span class="ico">✔</span>Approvals</a>
+      <div class="navsep">Practice</div>
+      <a href="#/files" data-route="files"><span class="ico">▤</span>Files</a>
+      <a href="#/squad" data-route="squad"><span class="ico">⚇</span>Squad &amp; RACI</a>
+    </nav>
+    <div class="gate">
+      <strong>Approval gate</strong>
+      Nothing is filed, sent, paid or submitted until the client or Frank approves.
+    </div>
+    <div class="foot" id="foot">Local only · 127.0.0.1</div>
+  </aside>
+  <main id="main"><div class="loading">Loading…</div></main>
+</div>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true"></div>
+<script src="/static/app.js"></script>
+<script src="/static/engine.js"></script>
+</body>
+</html>

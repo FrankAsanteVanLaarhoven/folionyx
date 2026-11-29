@@ -1,0 +1,2 @@
+*ContactName,EmailAddress,*InvoiceNumber,Reference,*InvoiceDate,*DueDate,Total,InventoryItemCode,*Description,*Quantity,*UnitAmount,Discount,*AccountCode,*TaxType,TaxAmount,Currency
+EXAMPLE Customer Ltd,,INV-0001,,15/03/2026,14/04/2026,600.00,,EXAMPLE services,1,500.00,,200,20% (VAT on Income),100.00,GBP
