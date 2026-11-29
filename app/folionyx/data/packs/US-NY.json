@@ -1,0 +1,87 @@
+{
+ "code": "US-NY",
+ "name": "New York",
+ "parent": "US",
+ "level": "DATA",
+ "currency": "USD",
+ "authorities": [
+  {
+   "id": "nys",
+   "name": "NY Department of Taxation and Finance",
+   "url": "https://www.tax.ny.gov/"
+  }
+ ],
+ "taxes": [
+  {
+   "id": "corporate_franchise_tax",
+   "name": "Article 9-A franchise tax (highest of business income, capital and fixed dollar minimum bases, plus MTA surcharge)",
+   "rates": [
+    {
+     "value": null,
+     "status": "PENDING",
+     "note": "Search results indicate 6.5% (7.25% where the business income base exceeds 5m USD) - the official rate page was not fetched.",
+     "id": "business_income",
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "id": "sales_tax",
+   "name": "Sales and use tax",
+   "rates": [
+    {
+     "value": null,
+     "status": "PENDING",
+     "note": "State rate not fetched.",
+     "id": "state",
+     "unit": "%"
+    }
+   ]
+  }
+ ],
+ "obligations": [
+  {
+   "id": "ny_ct3",
+   "name": "Form CT-3 franchise tax return",
+   "authority": "nys",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 3,
+    "days": 15,
+    "calendar_year": {
+     "month": 4,
+     "day": 15
+    }
+   },
+   "status": "CONFIRMED",
+   "source": "us_ny_9a",
+   "applies": {
+    "legal_forms": [
+     "c_corp"
+    ]
+   },
+   "note": "Page relates to tax years beginning in 2025; 'within 3 1/2 months' for fiscal years is modelled as 3 months + 15 days."
+  }
+ ],
+ "pending": [
+  "Article 9-A rates",
+  "State sales tax rate",
+  "S corporation return (CT-3-S)"
+ ],
+ "business_day_roll": "next_business_day",
+ "business_day_roll_source": "us_i1120",
+ "sales_tax_nexus": {
+  "threshold": {
+   "value": 500000,
+   "status": "CONFIRMED",
+   "source": "us_ny_nexus",
+   "unit": "USD",
+   "transactions": 100,
+   "basis": "immediately preceding four sales tax quarters; both tests must be exceeded"
+  }
+ },
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

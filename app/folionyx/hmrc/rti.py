@@ -26,6 +26,32 @@ from .. import __version__
 
 FPS_NS = "http://www.govtalk.gov.uk/taxation/PAYE/RTI/FullPaymentSubmission/26-27/1"
 EPS_NS = "http://www.govtalk.gov.uk/taxation/PAYE/RTI/EmployerPaymentSummary/26-27/1"
+# Schemas by tax year. 2027-28 = HMRC 'RTI RIM 2028 v2.0' (GOV.UK 'Real Time Information internet submissions: 2027 to 2028
+# technical specifications', updated 6 Oct 2026): adds payrolled benefits (Cars, Vans, PrivateMedical, OtherNonMandatedPBiKs,
+# real-time Class 1A) for mandatory payrolling from 6 April 2027.
+YEARS = {
+    "2026-27": {"fps_ns": FPS_NS, "eps_ns": EPS_NS, "fps_xsd": "FullPaymentSubmission-2027-v1-0.xsd",
+                "eps_xsd": "EmployerPaymentSummary-2027-v1-0.xsd", "start": "2026-04-06", "end": "2027-04-05"},
+    "2027-28": {"fps_ns": "http://www.govtalk.gov.uk/taxation/PAYE/RTI/FullPaymentSubmission/27-28/2",
+                "eps_ns": "http://www.govtalk.gov.uk/taxation/PAYE/RTI/EmployerPaymentSummary/27-28/2",
+                "fps_xsd": "FullPaymentSubmission-2028-v2-0.xsd", "eps_xsd": "EmployerPaymentSummary-2028-v2-0.xsd",
+                "start": "2027-04-06", "end": "2028-04-05"},
+}
+NS_XSD = {}
+for _y in YEARS.values():
+    NS_XSD[_y["fps_ns"]] = _y["fps_xsd"]
+    NS_XSD[_y["eps_ns"]] = _y["eps_xsd"]
+
+
+class RtiYearError(ValueError):
+    pass
+
+
+def year(tax_year):
+    y = YEARS.get(str(tax_year))
+    if not y:
+        raise RtiYearError("No HMRC RTI schema is bundled for %s (bundled: %s)." % (tax_year, ", ".join(YEARS)))
+    return y
 GT_NS = "http://www.govtalk.gov.uk/CM/envelope"
 DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "rti")
 PAY_FREQ = {"weekly": "W1", "fortnightly": "W2", "four_weekly": "W4", "monthly": "M1"}
@@ -51,7 +77,7 @@ def _hours_band(hours):
     return "A" if h < 16 else "B" if h < 24 else "C" if h < 30 else "D"
 
 
-def _envelope(cls, office_no, paye_ref, ns, body_builder, test=True, sender_id="", period_end="2027-04-05"):
+def _envelope(cls, office_no, paye_ref, ns, body_builder, test=True, sender_id="", period_end="2027-04-05"):  # period_end = tax year end
     keys = [("TaxOfficeNumber", office_no), ("TaxOfficeReference", paye_ref)]
     return govtalk_envelope(cls, keys, ns, body_builder, test=test, period_end=period_end, sender="Employer", sender_id=sender_id)
 
@@ -109,10 +135,13 @@ def _split_ref(employer_ref):
     return a.strip(), b.strip()
 
 
-def fps_xml(company, run, employees_by_id, test=True):
-    """company: {paye_ref '123/AB456', accounts_office_ref}; run: payroll.pay_run(); employees_by_id: {id: employees row}."""
+def fps_xml(company, run, employees_by_id, test=True, correction=None, final=False):
+    """company: {paye_ref '123/AB456', accounts_office_ref}; run: payroll.pay_run(); employees_by_id: {id: employees row}.
+    correction: {'late_reason': 'H'} marks an additional FPS that corrects an earlier one (see year_end_correction).
+    final: sets FinalSubmission/ForYear on the last FPS of the tax year."""
     office, ref = _split_ref(company.get("paye_ref"))
-    ns = FPS_NS
+    yr = year(run["tax_year"])
+    ns = yr["fps_ns"]
     q = lambda t: "{%s}%s" % (ns, t)
 
     def build(env):
@@ -143,7 +172,7 @@ def fps_xml(company, run, employees_by_id, test=True):
             em = _sub(e, q("Employment"))
             if emp.get("director"):
                 _sub(em, q("DirectorsNIC"), "AN")
-            if emp.get("start_date") and emp["start_date"] >= "2026-04-06" and int(run["period_no"]) == _first_period(run, s["employee_id"]):
+            if emp.get("start_date") and emp["start_date"] >= yr["start"] and int(run["period_no"]) == _first_period(run, s["employee_id"]):
                 st = _sub(em, q("Starter"))
                 _sub(st, q("StartDate"), emp["start_date"])
                 _sub(st, q("StartDec"), "A")
@@ -158,9 +187,13 @@ def fps_xml(company, run, employees_by_id, test=True):
                 _sub(ftd, q("StudentLoansTD"), _m(ytd["student_loan"]))
             if Decimal(ytd.get("postgrad_loan", "0")):
                 _sub(ftd, q("PostgradLoansTD"), _m(ytd["postgrad_loan"]))
+            if Decimal(str(ytd.get("pbik_total", "0"))):
+                _sub(ftd, q("BenefitsTaxedViaPayrollYTD"), _m(ytd["pbik_total"]))
             p = _sub(em, q("Payment"))
             _sub(p, q("PayFreq"), PAY_FREQ[run["frequency"]])
             _sub(p, q("PmtDate"), run["pay_date"])
+            if correction and correction.get("late_reason"):
+                _sub(p, q("LateReason"), correction["late_reason"])
             _sub(p, q("MonthNo" if run["frequency"] == "monthly" else "WeekNo"), run["period_no"])
             _sub(p, q("PeriodsCovered"), 1)
             _sub(p, q("HoursWorked"), _hours_band(s.get("hours")))
@@ -176,7 +209,14 @@ def fps_xml(company, run, employees_by_id, test=True):
                 noncum = "yes"
             _sub(p, q("TaxCode"), code, BasisNonCumulative=noncum, TaxRegime=regime)
             _sub(p, q("TaxablePay"), _m(s["taxable_pay"]))
-            _sub(p, q("PayAfterStatDedns"), _m(Decimal(s["total_pay"]) - Decimal(s["tax"]) - Decimal(s["ee_nic"]) - Decimal(s["student_loan"]) - Decimal(s["postgrad_loan"])))
+            pbik_total = Decimal(str(s.get("pbik_total") or 0))
+            # item 59: net pay after statutory deductions, including the value of payrolled benefits (data item guide 2027-28)
+            _sub(p, q("PayAfterStatDedns"), _m(Decimal(s["total_pay"]) - Decimal(s["tax"]) - Decimal(s["ee_nic"]) - Decimal(s["student_loan"])
+                                                - Decimal(s["postgrad_loan"]) + pbik_total))
+            if pbik_total or Decimal(str(ytd.get("pbik_total", "0"))):
+                _sub(p, q("BenefitsTaxedViaPayroll"), _m(pbik_total))
+            if run["tax_year"] >= "2027-28":
+                _benefits_2028(p, q, s)
             if Decimal(s.get("pension_ee", "0")):
                 _sub(p, q("EmpeePenContribnsPaid"), _m(s["pension_ee_gross"]))
             if Decimal(s.get("student_loan", "0")):
@@ -198,8 +238,74 @@ def fps_xml(company, run, employees_by_id, test=True):
                 _sub(nv, q("TotalEmpNICYTD"), _m(Decimal(ytd["ee_nic"]) + Decimal(ytd["er_nic"])))
                 _sub(nv, q("EmpeeContribnsInPd"), _m(s["ee_nic"]))
                 _sub(nv, q("EmpeeContribnsYTD"), _m(ytd["ee_nic"]))
-    root, env = _envelope("HMRC-PAYE-RTI-FPS", office, ref, ns, build, test)
+        if final:
+            fs = _sub(fps, q("FinalSubmission"))
+            _sub(fs, q("ForYear"), "yes")
+    root, env = _envelope("HMRC-PAYE-RTI-FPS", office, ref, ns, build, test, period_end=yr["end"])
     return _finalise(root, env, ns)
+
+
+def _benefits_2028(p, q, s):
+    """FPS 2027-28 Payment/Benefits (RTI data items 255-355): mandated cars/fuel, vans/fuel, private medical, other
+    (non-mandated) payrolled benefits and real-time Class 1A NICs. Once a YTD figure is sent it must be sent for the rest of the year."""
+    per = {k: Decimal(str(v)) for k, v in (s.get("pbik") or {}).items()}
+    ytd = {k: Decimal(str(v)) for k, v in (s.get("pbik_ytd") or {}).items()}
+    if not any(ytd.values()) and not s.get("pbik_cars"):
+        return
+    b = _sub(p, q("Benefits"))
+    if ytd.get("car") or ytd.get("car_fuel") or s.get("pbik_cars"):
+        cs = _sub(b, q("Cars"))
+        for c in s.get("pbik_cars") or []:
+            car = _sub(cs, q("Car"))
+            _sub(car, q("Make"), c["make"])
+            _sub(car, q("FirstRegd"), c["first_registered"])
+            _sub(car, q("CO2"), c["co2"])
+            if c.get("zero_emissions_mileage") not in (None, ""):
+                _sub(car, q("ZeroEmissionsMileage"), c["zero_emissions_mileage"])
+            _sub(car, q("Fuel"), c["fuel"])
+            if c.get("id"):
+                _sub(car, q("ID"), c["id"])
+            _sub(car, q("Amendment"), "yes" if c.get("amendment") else "no")
+            _sub(car, q("Price"), _m(c["price"]))
+            for k, t in (("price_of_accessories", "PriceOfAccs"), ("capital_contribution", "CapContribn"), ("private_use_contribution", "PrivUseContribn")):
+                if c.get(k) not in (None, ""):
+                    _sub(car, q(t), _m(c[k]))
+            _sub(car, q("AvailFrom"), c["available_from"])
+            _sub(car, q("CashEquiv"), _m(c["cash_equivalent"]))
+            if c.get("available_to"):
+                _sub(car, q("AvailTo"), c["available_to"])
+            if c.get("engine_size") not in (None, ""):
+                _sub(car, q("EngineSize"), c["engine_size"])
+            if c.get("fuel_provided"):
+                ff = _sub(car, q("FreeFuel"))
+                _sub(ff, q("Provided"), c["fuel_provided"])
+                _sub(ff, q("CashEquiv"), _m(c.get("fuel_cash_equivalent") or 0))
+                if c.get("fuel_withdrawn"):
+                    _sub(ff, q("Withdrawn"), c["fuel_withdrawn"])
+        _sub(cs, q("CashEquiv"), _m(per.get("car", 0)))
+        _sub(cs, q("CashEquivYTD"), _m(ytd.get("car", 0)))
+        if ytd.get("car_fuel"):
+            _sub(cs, q("CashEquivFuel"), _m(per.get("car_fuel", 0)))
+            _sub(cs, q("CashEquivFuelYTD"), _m(ytd["car_fuel"]))
+    if ytd.get("van") or ytd.get("van_fuel"):
+        vs = _sub(b, q("Vans"))
+        _sub(vs, q("CashEquiv"), _m(per.get("van", 0)))
+        _sub(vs, q("CashEquivYTD"), _m(ytd.get("van", 0)))
+        if ytd.get("van_fuel"):
+            _sub(vs, q("CashEquivFuel"), _m(per.get("van_fuel", 0)))
+            _sub(vs, q("CashEquivFuelYTD"), _m(ytd["van_fuel"]))
+    if ytd.get("medical"):
+        pm = _sub(b, q("PrivateMedical"))
+        if Decimal(str(s.get("medical_cost") or 0)):
+            _sub(pm, q("CostToEmployer"), _m(s["medical_cost"]))
+        _sub(pm, q("CashEquiv"), _m(per.get("medical", 0)))
+        _sub(pm, q("CashEquivYTD"), _m(ytd["medical"]))
+    if ytd.get("other"):
+        _sub(b, q("OtherNonMandatedPBiKs"), _m(per.get("other", 0)))
+        _sub(b, q("OtherNonMandatedPBiKsYTD"), _m(ytd["other"]))
+    if Decimal(str(s.get("class1a_pbik_ytd") or 0)):
+        _sub(b, q("Class1ANICs"), _m(s.get("class1a_pbik") or 0))
+        _sub(b, q("Class1ANICsYTD"), _m(s["class1a_pbik_ytd"]))
 
 
 def _first_period(run, emp_id):
@@ -209,7 +315,8 @@ def _first_period(run, emp_id):
 def eps_xml(company, tax_year, tax_month, test=True, no_payment=None, employment_allowance=None, recoverable=None, levy=None):
     """no_payment: (from, to); recoverable: {'SMPRecovered': '...', 'NICCompensationOnSMP': '...'}; levy: {'LevyDueYTD','AnnualAllce'}"""
     office, ref = _split_ref(company.get("paye_ref"))
-    ns = EPS_NS
+    yr = year(tax_year)
+    ns = yr["eps_ns"]
     q = lambda t: "{%s}%s" % (ns, t)
 
     def build(env):
@@ -230,7 +337,8 @@ def eps_xml(company, tax_year, tax_month, test=True, no_payment=None, employment
             ra = _sub(eps, q("RecoverableAmountsYTD"))
             _sub(ra, q("TaxMonth"), tax_month)
             for k in ("SMPRecovered", "SPPRecovered", "SAPRecovered", "ShPPRecovered", "SPBPRecovered", "SNCPRecovered", "NICCompensationOnSMP",
-                      "NICCompensationOnSPP", "NICCompensationOnSAP", "NICCompensationOnShPP", "NICCompensationOnSPBP", "NICCompensationOnSNCP"):
+                      "NICCompensationOnSPP", "NICCompensationOnSAP", "NICCompensationOnShPP", "NICCompensationOnSPBP", "NICCompensationOnSNCP",
+                      "CISDeductionsSuffered"):
                 if recoverable.get(k):
                     _sub(ra, q(k), _m(recoverable[k]))
         if levy:
@@ -239,7 +347,7 @@ def eps_xml(company, tax_year, tax_month, test=True, no_payment=None, employment
             _sub(al, q("TaxMonth"), tax_month)
             _sub(al, q("AnnualAllce"), _m(levy.get("AnnualAllce", 15000)))
         _sub(eps, q("RelatedTaxYear"), _short_year(tax_year))
-    root, env = _envelope("HMRC-PAYE-RTI-EPS", office, ref, ns, build, test)
+    root, env = _envelope("HMRC-PAYE-RTI-EPS", office, ref, ns, build, test, period_end=yr["end"])
     return _finalise(root, env, ns)
 
 
@@ -306,9 +414,9 @@ def validate(xml_text):
     if env is None or not env.tag.endswith("IRenvelope"):
         return {"ok": False, "errors": ["No IRenvelope in the GovTalk Body"], "notes": notes}
     ns = env.tag[1:].split("}")[0]
-    if ns not in (FPS_NS, EPS_NS):
-        errors.append("Unrecognised namespace %s (HMRC error 5001)" % ns)
-    xsd = os.path.join(DATA, "FullPaymentSubmission-2027-v1-0.xsd" if ns == FPS_NS else "EmployerPaymentSummary-2027-v1-0.xsd")
+    if ns not in NS_XSD:
+        return {"ok": False, "errors": ["Unrecognised namespace %s (HMRC error 5001)" % ns], "notes": notes, "namespace": ns}
+    xsd = os.path.join(DATA, NS_XSD[ns])
     try:
         from lxml import etree as LX
         schema = LX.XMLSchema(LX.parse(xsd))

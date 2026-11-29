@@ -1,0 +1,670 @@
+{
+ "code": "GB",
+ "name": "United Kingdom",
+ "level": "FULL",
+ "currency": "GBP",
+ "language": "en-GB",
+ "authorities": [
+  {
+   "id": "hmrc",
+   "name": "HM Revenue & Customs",
+   "url": "https://www.gov.uk/government/organisations/hm-revenue-customs"
+  },
+  {
+   "id": "companies_house",
+   "name": "Companies House",
+   "url": "https://www.gov.uk/government/organisations/companies-house"
+  }
+ ],
+ "entity_types": [
+  {
+   "id": "ltd",
+   "name": "Private company limited by shares",
+   "kind": "company",
+   "tax": "corporation_tax",
+   "registers": true,
+   "template": "company"
+  },
+  {
+   "id": "ltd_guarantee",
+   "name": "Private company limited by guarantee",
+   "kind": "company",
+   "tax": "corporation_tax",
+   "registers": true,
+   "template": "company"
+  },
+  {
+   "id": "plc",
+   "name": "Public limited company",
+   "kind": "company",
+   "tax": "corporation_tax",
+   "registers": true,
+   "public": true,
+   "template": "company"
+  },
+  {
+   "id": "llp",
+   "name": "Limited liability partnership",
+   "kind": "partnership",
+   "tax": "partners_self_assessment",
+   "registers": true,
+   "template": "company"
+  },
+  {
+   "id": "partnership",
+   "name": "General partnership",
+   "kind": "partnership",
+   "tax": "partners_self_assessment",
+   "template": "company"
+  },
+  {
+   "id": "sole_trader",
+   "name": "Sole trader",
+   "kind": "individual",
+   "tax": "self_assessment",
+   "template": "individual"
+  },
+  {
+   "id": "individual",
+   "name": "Individual / landlord (Self Assessment)",
+   "kind": "individual",
+   "tax": "self_assessment",
+   "template": "individual"
+  }
+ ],
+ "size_tiers": {
+  "basis": "at least 2 of 3 not exceeded (two consecutive years rule applies after the first year)",
+  "currency": "GBP",
+  "status": "CONFIRMED",
+  "source": "SOURCES#4",
+  "applies_from": "accounting periods beginning on or after 6 April 2025",
+  "tiers": [
+   {
+    "tier": "micro",
+    "max": {
+     "turnover": 1000000,
+     "balance_sheet": 500000,
+     "employees": 10
+    }
+   },
+   {
+    "tier": "small",
+    "max": {
+     "turnover": 15000000,
+     "balance_sheet": 7500000,
+     "employees": 50
+    }
+   },
+   {
+    "tier": "medium",
+    "max": {
+     "turnover": 54000000,
+     "balance_sheet": 27000000,
+     "employees": 250
+    }
+   }
+  ]
+ },
+ "consolidation": {
+  "value": "Parent companies prepare group accounts unless subject to the small companies regime and not in an ineligible group (CA 2006 s399).",
+  "status": "STATUTORY",
+  "source": "uk_ca2006_registers",
+  "rule": "small_group_exempt"
+ },
+ "gaap": [
+  {
+   "id": "frs105",
+   "name": "FRS 105 (micro-entities)",
+   "tiers": [
+    "micro"
+   ],
+   "status": "CONFIRMED",
+   "source": "SOURCES#18",
+   "coa": "frs105"
+  },
+  {
+   "id": "frs102",
+   "name": "FRS 102 (Section 1A for small; full for medium/large)",
+   "tiers": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "status": "CONFIRMED",
+   "source": "SOURCES#16",
+   "coa": "frs102"
+  },
+  {
+   "id": "ifrs",
+   "name": "UK-adopted IFRS",
+   "tiers": [
+    "listed",
+    "large"
+   ],
+   "status": "CONFIRMED",
+   "source": "SOURCES#19",
+   "coa": "ifrs"
+  }
+ ],
+ "taxes": [
+  {
+   "id": "vat",
+   "name": "VAT",
+   "rates": [
+    {
+     "value": 20,
+     "status": "CONFIRMED",
+     "source": "SOURCES#7",
+     "id": "standard",
+     "unit": "%"
+    },
+    {
+     "value": 5,
+     "status": "CONFIRMED",
+     "source": "SOURCES#7",
+     "id": "reduced",
+     "unit": "%"
+    },
+    {
+     "value": 0,
+     "status": "CONFIRMED",
+     "source": "SOURCES#7",
+     "id": "zero",
+     "unit": "%"
+    }
+   ],
+   "registration_threshold": {
+    "value": 90000,
+    "status": "CONFIRMED",
+    "source": "uk_vat_register",
+    "unit": "GBP",
+    "test": "rolling_12_months_or_next_30_days"
+   },
+   "deregistration_threshold": {
+    "value": 88000,
+    "status": "CONFIRMED",
+    "source": "uk_vat_register",
+    "unit": "GBP"
+   }
+  },
+  {
+   "id": "corporation_tax",
+   "name": "Corporation Tax",
+   "rates": [
+    {
+     "value": 25,
+     "status": "CONFIRMED",
+     "source": "uk_ct_rates",
+     "id": "main",
+     "unit": "%",
+     "from": "2023-04-01"
+    },
+    {
+     "value": 19,
+     "status": "CONFIRMED",
+     "source": "uk_ct_rates",
+     "id": "small_profits",
+     "unit": "%",
+     "from": "2023-04-01"
+    }
+   ],
+   "thresholds": {
+    "lower_limit": {
+     "value": 50000,
+     "status": "CONFIRMED",
+     "source": "uk_ct_rates",
+     "unit": "GBP"
+    },
+    "upper_limit": {
+     "value": 250000,
+     "status": "CONFIRMED",
+     "source": "uk_ct_rates",
+     "unit": "GBP"
+    }
+   },
+   "note": "Marginal Relief between the limits; limits are divided by associated companies and pro-rated for short periods (see the source)."
+  },
+  {
+   "id": "paye",
+   "name": "PAYE / NICs",
+   "note": "Rates by tax year live in app/folionyx/payroll.py (RATES_2026_27 / RATES_2027_28) with their own statuses."
+  }
+ ],
+ "obligations": [
+  {
+   "id": "ch_accounts",
+   "name": "Annual accounts to Companies House",
+   "authority": "companies_house",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 9,
+    "day": "same_or_last"
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#15",
+   "applies": {
+    "legal_forms": [
+     "ltd",
+     "ltd_guarantee",
+     "llp"
+    ]
+   },
+   "penalty": "uk_ch_accounts_private",
+   "plugin": "companies_house",
+   "quarter_reporting": false,
+   "note": "First accounts and ARD changes have different periods (source)."
+  },
+  {
+   "id": "ch_accounts_plc",
+   "name": "Annual accounts to Companies House (public company)",
+   "authority": "companies_house",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 6,
+    "day": "same_or_last"
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#15",
+   "applies": {
+    "legal_forms": [
+     "plc"
+    ]
+   },
+   "penalty": "uk_ch_accounts_public",
+   "plugin": "companies_house"
+  },
+  {
+   "id": "cs01",
+   "name": "Confirmation statement (CS01)",
+   "authority": "companies_house",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "review_period_end",
+    "days": 14
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#14",
+   "applies": {
+    "legal_forms": [
+     "ltd",
+     "ltd_guarantee",
+     "plc",
+     "llp"
+    ]
+   },
+   "plugin": "companies_house",
+   "penalty": "uk_cs01",
+   "note": "Not filing is a criminal offence (uk_ch_penalties); there is no civil late-filing penalty scale."
+  },
+  {
+   "id": "ct600",
+   "name": "Company Tax Return (CT600)",
+   "authority": "hmrc",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 12,
+    "day": "same_or_last"
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#12",
+   "applies": {
+    "legal_forms": [
+     "ltd",
+     "ltd_guarantee",
+     "plc"
+    ]
+   },
+   "penalty": "uk_ct600",
+   "plugin": "hmrc.ct600"
+  },
+  {
+   "id": "ct_payment",
+   "name": "Corporation Tax payment",
+   "authority": "hmrc",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 9,
+    "day": "same_or_last",
+    "days": 1
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#13",
+   "applies": {
+    "legal_forms": [
+     "ltd",
+     "ltd_guarantee",
+     "plc"
+    ]
+   },
+   "note": "Month-end periods use the month-end convention (31 Mar -> 1 Jan; 30 Jun -> 1 Apr) - DERIVED reading of '9 months and 1 day'. Large companies pay by quarterly instalments - instalment dates are not generated (PENDING)."
+  },
+  {
+   "id": "vat_return",
+   "name": "VAT Return (MTD)",
+   "authority": "hmrc",
+   "frequency": "quarterly",
+   "due": {
+    "rule": "offset",
+    "anchor": "vat_quarter_end",
+    "months": 1,
+    "day": "same_or_last",
+    "days": 7
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#25",
+   "applies": {
+    "requires": [
+     "vat_registered"
+    ]
+   },
+   "penalty": "uk_vat_late_submission",
+   "plugin": "hmrc.vat",
+   "note": "Quarter ends follow the client's VAT stagger (entity.vat_stagger 1: Mar/Jun/Sep/Dec, 2: Apr/Jul/Oct/Jan, 3: May/Aug/Nov/Feb - stagger mapping DERIVED; the HMRC obligations API returns the real periods and wins)."
+  },
+  {
+   "id": "paye_payment",
+   "name": "PAYE / NIC payment (monthly)",
+   "authority": "hmrc",
+   "frequency": "monthly",
+   "due": {
+    "rule": "tax_month_day",
+    "day": 22
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#26",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   },
+   "plugin": "payroll"
+  },
+  {
+   "id": "eps",
+   "name": "Employer Payment Summary (when claiming or no payments)",
+   "authority": "hmrc",
+   "frequency": "monthly",
+   "due": {
+    "rule": "tax_month_day",
+    "day": 19
+   },
+   "status": "CONFIRMED",
+   "source": "uk_eps",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   },
+   "plugin": "hmrc.rti",
+   "conditional": "Only needed in a tax month with no payments to employees or when claiming reductions (e.g. Employment Allowance, statutory pay recovery, CIS suffered)"
+  },
+  {
+   "id": "fps",
+   "name": "Full Payment Submission (on or before each payday)",
+   "authority": "hmrc",
+   "frequency": "event",
+   "due": {
+    "rule": "event",
+    "event": "payday"
+   },
+   "status": "CONFIRMED",
+   "source": "uk_paye_penalties",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   },
+   "penalty": "uk_paye_late",
+   "plugin": "hmrc.rti"
+  },
+  {
+   "id": "p60",
+   "name": "P60 to employees",
+   "authority": "employees",
+   "frequency": "annual",
+   "due": {
+    "rule": "fixed",
+    "month": 5,
+    "day": 31,
+    "year": "tax_year_end"
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#34",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   }
+  },
+  {
+   "id": "p11d",
+   "name": "P11D / P11D(b) (benefits not payrolled)",
+   "authority": "hmrc",
+   "frequency": "annual",
+   "due": {
+    "rule": "fixed",
+    "month": 7,
+    "day": 6,
+    "year": "tax_year_end"
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#34",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   },
+   "plugin": "hmrc.p11d"
+  },
+  {
+   "id": "class1a_payment",
+   "name": "Class 1A NIC payment",
+   "authority": "hmrc",
+   "frequency": "annual",
+   "due": {
+    "rule": "fixed",
+    "month": 7,
+    "day": 22,
+    "year": "tax_year_end"
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#35",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   }
+  },
+  {
+   "id": "cis300",
+   "name": "CIS monthly return (CIS300)",
+   "authority": "hmrc",
+   "frequency": "monthly",
+   "due": {
+    "rule": "tax_month_day",
+    "day": 19
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#27",
+   "applies": {
+    "requires": [
+     "cis_contractor"
+    ]
+   },
+   "plugin": "hmrc.cis"
+  },
+  {
+   "id": "cis_payment",
+   "name": "CIS deductions payment",
+   "authority": "hmrc",
+   "frequency": "monthly",
+   "due": {
+    "rule": "tax_month_day",
+    "day": 22
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#28",
+   "applies": {
+    "requires": [
+     "cis_contractor"
+    ]
+   }
+  },
+  {
+   "id": "sa_return",
+   "name": "Self Assessment online return",
+   "authority": "hmrc",
+   "frequency": "annual",
+   "due": {
+    "rule": "fixed",
+    "month": 1,
+    "day": 31,
+    "year": "tax_year_end_plus_1"
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#30",
+   "applies": {
+    "legal_forms": [
+     "sole_trader",
+     "individual",
+     "partnership",
+     "llp"
+    ]
+   },
+   "penalty": "uk_sa_late",
+   "plugin": "hmrc.itsa"
+  },
+  {
+   "id": "sa_poa2",
+   "name": "Self Assessment second payment on account",
+   "authority": "hmrc",
+   "frequency": "annual",
+   "due": {
+    "rule": "fixed",
+    "month": 7,
+    "day": 31,
+    "year": "tax_year_end"
+   },
+   "status": "CONFIRMED",
+   "source": "SOURCES#32",
+   "applies": {
+    "legal_forms": [
+     "sole_trader",
+     "individual",
+     "partnership",
+     "llp"
+    ]
+   }
+  },
+  {
+   "id": "agm_plc",
+   "name": "Annual general meeting (public company)",
+   "authority": "members",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 6,
+    "day": "same_or_last"
+   },
+   "status": "STATUTORY",
+   "source": "uk_ca2006_registers",
+   "applies": {
+    "legal_forms": [
+     "plc"
+    ]
+   },
+   "note": "CA 2006 s336: within 6 months beginning with the day after the accounting reference date. Private companies need no AGM unless their articles require one."
+  }
+ ],
+ "registers": [
+  {
+   "id": "members",
+   "name": "Register of members",
+   "status": "STATUTORY",
+   "source": "uk_ca2006_registers",
+   "section": "s113"
+  },
+  {
+   "id": "directors",
+   "name": "Register of directors",
+   "status": "STATUTORY",
+   "source": "uk_ca2006_registers",
+   "section": "s162"
+  },
+  {
+   "id": "psc",
+   "name": "Register of people with significant control",
+   "status": "STATUTORY",
+   "source": "uk_ca2006_registers",
+   "section": "s790M"
+  },
+  {
+   "id": "charges",
+   "name": "Copies of charge instruments (charges are registered at Companies House)",
+   "status": "STATUTORY",
+   "source": "uk_ca2006_registers",
+   "section": "s859P"
+  },
+  {
+   "id": "minutes",
+   "name": "Minutes of directors' meetings (keep 10 years)",
+   "status": "STATUTORY",
+   "source": "uk_ca2006_registers",
+   "section": "s248"
+  },
+  {
+   "id": "resolutions",
+   "name": "Members' resolutions and general meeting minutes (keep 10 years)",
+   "status": "STATUTORY",
+   "source": "uk_ca2006_registers",
+   "section": "s355"
+  }
+ ],
+ "e_invoicing": [
+  {
+   "id": "mtd_vat",
+   "scope": "VAT records and returns",
+   "rule": "Making Tax Digital: digital records and API submission",
+   "status": "CONFIRMED",
+   "source": "SOURCES#44"
+  },
+  {
+   "id": "einvoice_2029",
+   "scope": "B2B and B2G VAT invoices",
+   "from": "2029-04-01",
+   "rule": "VAT-registered persons must be able to issue and receive VAT invoices as e-invoices unless exempt",
+   "status": "ANNOUNCED",
+   "source": "uk_einvoicing",
+   "note": "Announced at Budget 2025; scope details and legislation still to come."
+  }
+ ],
+ "plugins": {
+  "companies_house": "folionyx.companies_house",
+  "hmrc.vat": "folionyx.hmrc.api",
+  "hmrc.ct600": "folionyx.hmrc.ct600",
+  "hmrc.rti": "folionyx.hmrc.rti",
+  "hmrc.cis": "folionyx.hmrc.cis",
+  "hmrc.p11d": "folionyx.hmrc.p11d",
+  "hmrc.itsa": "folionyx.hmrc.api",
+  "payroll": "folionyx.payroll",
+  "ixbrl": "folionyx.ixbrl"
+ },
+ "business_day_roll": null,
+ "pending": [
+  "Corporation Tax quarterly instalment dates for large companies",
+  "Bank-holiday calendar (UK due dates are not moved for weekends)",
+  "Scottish and Welsh income tax bands 2027/28 (see payroll statuses)"
+ ],
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

@@ -1,0 +1,290 @@
+{
+ "code": "CA",
+ "name": "Canada (federal)",
+ "level": "DATA",
+ "currency": "CAD",
+ "language": "en-CA",
+ "authorities": [
+  {
+   "id": "cra",
+   "name": "Canada Revenue Agency",
+   "url": "https://www.canada.ca/en/revenue-agency.html"
+  }
+ ],
+ "entity_types": [
+  {
+   "id": "ccpc",
+   "name": "Canadian-controlled private corporation",
+   "kind": "company",
+   "tax": "corporate_income_tax",
+   "form": "T2",
+   "template": "company"
+  },
+  {
+   "id": "corporation",
+   "name": "Other corporation (public / non-CCPC)",
+   "kind": "company",
+   "tax": "corporate_income_tax",
+   "form": "T2",
+   "template": "company"
+  },
+  {
+   "id": "partnership",
+   "name": "Partnership",
+   "kind": "partnership",
+   "tax": "PENDING",
+   "template": "company"
+  },
+  {
+   "id": "sole_prop",
+   "name": "Sole proprietor",
+   "kind": "individual",
+   "tax": "PENDING",
+   "template": "individual"
+  }
+ ],
+ "size_tiers": {
+  "basis": "tax: CCPC small business deduction (business limit); accounts: no statutory micro/small regime in this pack",
+  "status": "PENDING",
+  "tiers": [],
+  "note": "Federal business limit not on the fetched page; provincial limits are in the CRA table."
+ },
+ "consolidation": {
+  "value": null,
+  "status": "PENDING",
+  "note": "ASPE / IFRS consolidation citation not fetched."
+ },
+ "gaap": [
+  {
+   "value": null,
+   "status": "PENDING",
+   "note": "ASPE (private enterprises) and IFRS (publicly accountable enterprises) - CPA Canada Handbook citation not fetched.",
+   "id": "aspe_ifrs",
+   "name": "ASPE / IFRS"
+  }
+ ],
+ "taxes": [
+  {
+   "id": "corporate_income_tax",
+   "name": "Federal corporate income tax (net)",
+   "rates": [
+    {
+     "value": 15,
+     "status": "CONFIRMED",
+     "source": "ca_rates",
+     "id": "general",
+     "unit": "%"
+    },
+    {
+     "value": 9,
+     "status": "CONFIRMED",
+     "source": "ca_rates",
+     "id": "small_business",
+     "unit": "%"
+    },
+    {
+     "value": 7.5,
+     "status": "CONFIRMED",
+     "source": "ca_rates",
+     "id": "zero_emission_mfg_general",
+     "unit": "%"
+    },
+    {
+     "value": 4.5,
+     "status": "CONFIRMED",
+     "source": "ca_rates",
+     "id": "zero_emission_mfg_small",
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "id": "gst_hst",
+   "name": "GST / HST",
+   "rates": [
+    {
+     "value": 5,
+     "status": "CONFIRMED",
+     "source": "ca_gst_rates",
+     "id": "gst",
+     "unit": "%"
+    },
+    {
+     "value": 13,
+     "status": "CONFIRMED",
+     "source": "ca_gst_rates",
+     "id": "hst_on",
+     "unit": "%",
+     "province": "ON"
+    },
+    {
+     "value": 14,
+     "status": "CONFIRMED",
+     "source": "ca_gst_rates",
+     "id": "hst_ns",
+     "unit": "%",
+     "province": "NS",
+     "from": "2025-04-01"
+    },
+    {
+     "value": 15,
+     "status": "CONFIRMED",
+     "source": "ca_gst_rates",
+     "id": "hst_nb",
+     "unit": "%",
+     "province": "NB"
+    },
+    {
+     "value": 15,
+     "status": "CONFIRMED",
+     "source": "ca_gst_rates",
+     "id": "hst_nl",
+     "unit": "%",
+     "province": "NL"
+    },
+    {
+     "value": 15,
+     "status": "CONFIRMED",
+     "source": "ca_gst_rates",
+     "id": "hst_pe",
+     "unit": "%",
+     "province": "PE"
+    }
+   ],
+   "registration_threshold": {
+    "value": 30000,
+    "status": "CONFIRMED",
+    "source": "ca_gst_register",
+    "unit": "CAD",
+    "test": "four_consecutive_calendar_quarters_or_single_quarter"
+   }
+  }
+ ],
+ "obligations": [
+  {
+   "id": "t2",
+   "name": "T2 corporation income tax return",
+   "authority": "cra",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 6,
+    "day": "same_or_last"
+   },
+   "status": "CONFIRMED",
+   "source": "ca_t2_file",
+   "applies": {
+    "legal_forms": [
+     "ccpc",
+     "corporation"
+    ]
+   }
+  },
+  {
+   "id": "t2_balance",
+   "name": "Corporation tax balance due",
+   "authority": "cra",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 2,
+    "day": "same_or_last",
+    "by_flag": {
+     "ccpc_sbd_3_months": 3
+    }
+   },
+   "status": "CONFIRMED",
+   "source": "ca_balance",
+   "applies": {
+    "legal_forms": [
+     "ccpc",
+     "corporation"
+    ]
+   },
+   "note": "Three months for CCPCs meeting the ITA 157(1)(b) conditions (set the entity flag ccpc_sbd_3_months)."
+  },
+  {
+   "id": "t4",
+   "name": "T4 slips and summary",
+   "authority": "cra",
+   "frequency": "annual_calendar",
+   "due": {
+    "rule": "fixed",
+    "month": 2,
+    "day": "last",
+    "year": "calendar_next"
+   },
+   "status": "CONFIRMED",
+   "source": "ca_info_returns",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   },
+   "penalty": "ca_info_return_late"
+  },
+  {
+   "id": "gst_return",
+   "name": "GST/HST return",
+   "authority": "cra",
+   "frequency": "periodic",
+   "due": null,
+   "status": "PENDING",
+   "note": "Reporting periods and due dates not fetched.",
+   "applies": {
+    "requires": [
+     "vat_registered"
+    ]
+   }
+  },
+  {
+   "id": "payroll_remit",
+   "name": "Payroll source deduction remittances",
+   "authority": "cra",
+   "frequency": "monthly",
+   "due": null,
+   "status": "PENDING",
+   "note": "Remitter types and due dates not fetched.",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   }
+  }
+ ],
+ "e_invoicing": [
+  {
+   "value": null,
+   "status": "PENDING",
+   "note": "No federal e-invoicing mandate identified; not verified.",
+   "id": "federal"
+  }
+ ],
+ "registers": [
+  {
+   "value": null,
+   "status": "PENDING",
+   "note": "Corporate registers depend on the CBCA or provincial statute - not fetched.",
+   "id": "corporate_law"
+  }
+ ],
+ "subdivisions": [
+  "CA-ON",
+  "CA-QC",
+  "CA-BC",
+  "CA-AB"
+ ],
+ "business_day_roll": "next_business_day",
+ "business_day_roll_source": "ca_t2_file",
+ "pending": [
+  "GST/HST filing periods",
+  "Payroll remittance schedule",
+  "Federal business limit citation",
+  "ASPE / IFRS citation",
+  "Provincial corporate returns (Quebec CO-17, Alberta AT1)"
+ ],
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

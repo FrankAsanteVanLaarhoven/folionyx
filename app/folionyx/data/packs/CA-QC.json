@@ -1,0 +1,59 @@
+{
+ "code": "CA-QC",
+ "name": "Quebec",
+ "parent": "CA",
+ "level": "DATA",
+ "currency": "CAD",
+ "taxes": [
+  {
+   "id": "provincial_corporate_income_tax",
+   "name": "Quebec corporate income tax",
+   "rates": [
+    {
+     "value": 11.5,
+     "status": "CONFIRMED",
+     "source": "ca_qc",
+     "id": "general",
+     "unit": "%"
+    },
+    {
+     "value": 2.2,
+     "status": "ANNOUNCED",
+     "source": "ca_qc",
+     "id": "sbd",
+     "unit": "%",
+     "note": "Taxation years starting after 29 April 2026 (information bulletin - confirm enactment)"
+    },
+    {
+     "value": 3.2,
+     "status": "CONFIRMED",
+     "source": "ca_qc",
+     "id": "sbd_before",
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "id": "qst",
+   "name": "Quebec sales tax",
+   "rates": [
+    {
+     "value": 9.975,
+     "status": "CONFIRMED",
+     "source": "ca_gst_rates",
+     "id": "qst",
+     "unit": "%"
+    }
+   ]
+  }
+ ],
+ "obligations": [],
+ "pending": [
+  "Revenu Quebec CO-17 due dates",
+  "SBD eligibility conditions (primary/manufacturing or hours test)"
+ ],
+ "business_day_roll": "next_business_day",
+ "business_day_roll_source": "ca_t2_file",
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

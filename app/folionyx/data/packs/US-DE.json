@@ -1,0 +1,102 @@
+{
+ "code": "US-DE",
+ "name": "Delaware",
+ "parent": "US",
+ "level": "DATA",
+ "currency": "USD",
+ "authorities": [
+  {
+   "id": "de",
+   "name": "Delaware Division of Corporations / Division of Revenue",
+   "url": "https://corp.delaware.gov/"
+  }
+ ],
+ "taxes": [
+  {
+   "id": "corporate_income_tax",
+   "name": "Delaware corporate income tax",
+   "rates": [
+    {
+     "value": 8.7,
+     "status": "CONFIRMED",
+     "source": "us_de_cit",
+     "id": "flat",
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "id": "franchise_tax",
+   "name": "Franchise tax",
+   "rates": [
+    {
+     "value": null,
+     "status": "PENDING",
+     "note": "Authorized-shares / assumed-par methods and minimums not fetched.",
+     "id": "franchise",
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "id": "sales_tax",
+   "name": "Sales tax",
+   "rates": [
+    {
+     "value": null,
+     "status": "PENDING",
+     "note": "Not verified.",
+     "id": "state",
+     "unit": "%"
+    }
+   ]
+  }
+ ],
+ "obligations": [
+  {
+   "id": "de_annual_report",
+   "name": "Annual franchise tax report and payment (domestic corporations)",
+   "authority": "de",
+   "frequency": "annual_calendar",
+   "due": {
+    "rule": "fixed",
+    "month": 3,
+    "day": 1,
+    "year": "calendar_next"
+   },
+   "status": "CONFIRMED",
+   "source": "us_de_corp",
+   "applies": {
+    "legal_forms": [
+     "c_corp",
+     "s_corp"
+    ]
+   },
+   "penalty": "us_de_annual_report"
+  },
+  {
+   "id": "de_llc_tax",
+   "name": "LLC / LP annual tax",
+   "authority": "de",
+   "frequency": "annual_calendar",
+   "due": null,
+   "status": "PENDING",
+   "note": "Amount and due date not found on the fetched page.",
+   "applies": {
+    "legal_forms": [
+     "partnership",
+     "llc_single"
+    ]
+   }
+  }
+ ],
+ "pending": [
+  "Franchise tax computation",
+  "LLC annual tax",
+  "Sales tax position"
+ ],
+ "business_day_roll": "next_business_day",
+ "business_day_roll_source": "us_i1120",
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

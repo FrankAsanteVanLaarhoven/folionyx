@@ -1,0 +1,205 @@
+{
+ "code": "IT",
+ "name": "Italy",
+ "parent": "EU",
+ "level": "DATA",
+ "currency": "EUR",
+ "authorities": [
+  {
+   "id": "ade",
+   "name": "Agenzia delle Entrate",
+   "url": "https://www.agenziaentrate.gov.it/"
+  }
+ ],
+ "eu_gdp_2024_eur_bn": {
+  "value": 2211,
+  "status": "CONFIRMED",
+  "source": "eurostat_gdp"
+ },
+ "entity_types": [
+  {
+   "id": "company",
+   "name": "Limited company (national legal forms PENDING)",
+   "kind": "company",
+   "tax": "corporate_income_tax",
+   "template": "company"
+  },
+  {
+   "id": "sole_prop",
+   "name": "Sole proprietor",
+   "kind": "individual",
+   "tax": "PENDING",
+   "template": "individual"
+  }
+ ],
+ "size_tiers": {
+  "basis": "at least 2 of 3 not exceeded",
+  "currency": "EUR",
+  "status": "STATUTORY",
+  "source": "eu_size",
+  "note": "EU directive figures; member states may raise the small thresholds to 7.5m / 15m EUR - the national figures are PENDING for each member state.",
+  "tiers": [
+   {
+    "tier": "micro",
+    "max": {
+     "balance_sheet": 450000,
+     "turnover": 900000,
+     "employees": 10
+    }
+   },
+   {
+    "tier": "small",
+    "max": {
+     "balance_sheet": 5000000,
+     "turnover": 10000000,
+     "employees": 50
+    }
+   },
+   {
+    "tier": "medium",
+    "max": {
+     "balance_sheet": 25000000,
+     "turnover": 50000000,
+     "employees": 250
+    }
+   }
+  ]
+ },
+ "gaap": [
+  {
+   "value": null,
+   "status": "PENDING",
+   "note": "National GAAP (OIC (Codice civile)) citation not fetched; IFRS for consolidated accounts of listed groups under the IAS Regulation - citation not fetched.",
+   "id": "local_gaap",
+   "name": "OIC (Codice civile)"
+  }
+ ],
+ "taxes": [
+  {
+   "id": "vat",
+   "name": "VAT",
+   "rates": [
+    {
+     "value": 22,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "standard",
+     "unit": "%"
+    },
+    {
+     "value": 5,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "reduced_1",
+     "unit": "%"
+    },
+    {
+     "value": 10,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "reduced_2",
+     "unit": "%"
+    },
+    {
+     "value": 4,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "super_reduced",
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "id": "corporate_income_tax",
+   "name": "Corporate income tax",
+   "rates": [
+    {
+     "value": 24,
+     "status": "CONFIRMED",
+     "source": "it_ires",
+     "id": "ires",
+     "unit": "%"
+    },
+    {
+     "value": null,
+     "status": "PENDING",
+     "note": "IRAP standard rate not fetched.",
+     "id": "irap",
+     "unit": "%"
+    },
+    {
+     "value": null,
+     "status": "PENDING",
+     "note": "Conditional reduced rate for 2025 only (legge di bilancio 2025) - conditions not modelled.",
+     "id": "ires_reduced_2025",
+     "unit": "%"
+    }
+   ]
+  }
+ ],
+ "obligations": [
+  {
+   "id": "cit_return",
+   "name": "Corporate income tax return",
+   "authority": "ade",
+   "frequency": "annual",
+   "due": null,
+   "status": "PENDING",
+   "note": "Filing deadline not verified."
+  },
+  {
+   "id": "vat_return",
+   "name": "VAT return",
+   "authority": "ade",
+   "frequency": "periodic",
+   "due": null,
+   "status": "PENDING",
+   "note": "Periodicity and deadline not verified.",
+   "applies": {
+    "requires": [
+     "vat_registered"
+    ]
+   }
+  },
+  {
+   "id": "annual_accounts",
+   "name": "Annual accounts filing (business register)",
+   "authority": "register",
+   "frequency": "annual",
+   "due": null,
+   "status": "PENDING",
+   "note": "Deadline not verified."
+  }
+ ],
+ "e_invoicing": [
+  {
+   "id": "sdi",
+   "scope": "B2B / B2C domestic",
+   "rule": "Electronic invoices through the Sistema di Interscambio (SDI); updated technical specifications v1.10 usable from 11 January 2027",
+   "status": "CONFIRMED",
+   "source": "it_sdi"
+  },
+  {
+   "value": null,
+   "status": "PENDING",
+   "note": "SDI B2B start date not re-read.",
+   "id": "sdi_start"
+  },
+  {
+   "id": "vida",
+   "scope": "EU-wide (ViDA)",
+   "rule": "Member states may mandate domestic e-invoicing; cross-border B2B digital reporting from 1 July 2030; domestic systems aligned by 1 January 2035",
+   "from": "2030-07-01",
+   "status": "CONFIRMED",
+   "source": "eu_vida"
+  }
+ ],
+ "pending": [
+  "Redditi SC deadline",
+  "IVA annual return deadline",
+  "IRAP"
+ ],
+ "business_day_roll": null,
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

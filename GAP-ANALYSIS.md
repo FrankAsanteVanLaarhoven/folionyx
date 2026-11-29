@@ -72,6 +72,10 @@ Legend: ✅ existed before · ➕ added today · 🔶 partly covered · ⛔ not 
 - **Accounts → iXBRL → Companies House in one place**, validated against the FRC 2026 taxonomy, instead of a separate tagging product.
 - **Credentials never stored**: HMRC tokens are kept in memory only; RTI and Companies House credentials are read from environment variables at the moment of submission and never written to the archive.
 
+## 1b. Global compliance (phases 13–16, 29 November 2026)
+
+Jurisdiction packs as data (UK full; US + 4 states, Canada + 4 provinces, EU-12 as data with deadlines PENDING), entity model, obligations calendar, risk, reminders (drafts), penalty estimator, company secretary, refunds, VAT registration monitor, tax-savings optimiser (UK) and news. See PROGRESS.md rows 13–16 and docs/.
+
 ## 3. Still missing (roadmap)
 
 | Gap | Why it matters | Next step |
@@ -86,6 +90,11 @@ Legend: ✅ existed before · ➕ added today · 🔶 partly covered · ⛔ not 
 | 🔶 Audit methodology (ISA (UK) planning, materiality, sampling templates) | ForensicBot work | Add `templates/audit/` when the first audit engagement arrives |
 | 🔶 Budget / forecast workbook | ForecastBot | Add a 3-statement forecast template |
 | 🔶 Charity (SORP), LLP SORP, trust (SA900) variants | Other entity types | Add if such clients are taken on |
+| ⛔ US / Canada / EU filing connectors (IRS MeF, state e-file, CRA, EU tax portals, KSeF / SDI / Peppol) | Non-UK packs are calendar and workpapers only | Approve the e-invoicing and filing connectors one country at a time (see docs/AGENT-ROSTER.md: EInvoicingBot) |
+| 🔶 EU-12 CIT / VAT / accounts deadlines, local GAAP, US 8-K rule, NY rates, CA GST/HST periods and payroll remittances | PENDING in the packs, so those obligations are not calculated | Research from official sources, then update `app/tools/build_packs.py` |
+| 🔶 SLA report page | Outcome-as-a-service evidence | Data is recorded (completion, approvals, audit); build the report |
+| 🔶 Bank-holiday calendars | UK / EU due dates are not moved for holidays | Add official holiday lists per country |
+| 🔶 Licensed news connectors | FT, Bloomberg, Law360, LexisNexis, Argus, Platts, Gulf News, Nikkei, SCMP | Licence first, then build to each vendor's API specification |
 | 🔶 OSS returns | EU sellers | Extend VAT checklist and reports when needed |
 | 🔶 2027/28 PENDING payroll items and RTI 2027-28 schemas | Needed from 6 April 2027 | Fill Scottish/Welsh bands, Plan 1/4 thresholds and the monthly LEL when published; bundle the RTI 2027-28 schemas and the v25 PAYE routines |
 

@@ -140,6 +140,13 @@ This list is the evidence base for retention periods, statement-line formats, VA
 66. DWP — Review of the automatic enrolment earnings trigger and qualifying earnings band for 2027 to 2028 (3 November 2026) — https://www.gov.uk/government/publications/review-of-the-automatic-enrolment-earnings-trigger-and-qualifying-earnings-band-for-2027-to-2028 — trigger £10,000, qualifying earnings £6,240–£50,270 (PROPOSED until the order is made).
 67. GOV.UK — National Minimum Wage and National Living Wage rates — https://www.gov.uk/national-minimum-wage-rates — April 2027 rates £13.21 / £11.27 / £8.31 / apprentice £8.31 (CONFIRMED).
 
+## Added 29 November 2026 — phase 12 (year-end corrections, CIS in the ledger, payrolled benefits)
+
+68. HMRC — Real Time Information internet submissions: 2027 to 2028 technical specifications (published 9 September 2026, updated 6 October 2026) — https://www.gov.uk/government/publications/real-time-information-internet-submissions-2027-to-2028-technical-specifications — RTI RIM 2028 v2.0 (FPS/EPS namespaces …/27-28/2; bundled in `app/folionyx/data/rti/`), *Changes between 2026 to 2027 and 2027 to 2028 RIM v2.0* (Benefits group: Cars, Vans, PrivateMedical, OtherNonMandatedPBiKs(YTD), Class1ANICs(YTD), Class1ANICsPBiKsAdjustment(YTD)) and *RTI data item guide 2027 to 2028* v1.1 (items 41A/58 taxable pay including payrolled benefits; 59 pay after statutory deductions including payrolled benefits; 60 benefits taxed via payroll; 255–355 payrolled benefits; 350–353 real-time Class 1A on PBiKs; YTD figures must continue for the rest of the year once sent).
+69. GOV.UK — Fix problems with running payroll: correcting your FPS or EPS (accessed 29 November 2026) — https://www.gov.uk/payroll-errors/correcting-your-fps-or-eps — current-year mistakes: next regular FPS with corrected YTD; tax years 6 April 2020 to 5 April 2026: "submit another FPS with the correct year to date figures"; payment-date corrections use late reporting reason "H - correction to earlier submission"; EPS corrections by year. Earlier years (to 5 April 2020) use the Earlier Year Update.
+70. GOV.UK — Sending car data to HMRC: payrolling car benefit and car fuel benefit (updated 21 April 2026) — https://www.gov.uk/guidance/sending-car-data-to-hmrc-payrolling-car-benefit (car data on the FPS when payrolling cars).
+71. GOV.UK — What you must do as a CIS contractor: make deductions and pay subcontractors; pay deductions to HMRC (by the 22nd, or 19th by post); record keeping (3 years) — https://www.gov.uk/what-you-must-do-as-a-cis-contractor ; What you must do as a CIS subcontractor — https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor (limited-company subcontractors claim deductions back through the EPS). HMRC RTI EPS schema 2026-27 `RecoverableAmountsYTD/CISDeductionsSuffered` (SOURCE 43).
+
 ## Items not independently verified in this pack
 
 - Statutory annual-leave / holiday-pay record-retention period (signposted as having “different rules” on the PAYE records page, but the specific period was not confirmed here).
@@ -155,7 +162,9 @@ This list is the evidence base for retention periods, statement-line formats, VA
 - Sole trader / partnership chart category names are paraphrased from SA103F / SA105; confirm against the current form year.
 - Data (Use and Access) Act 2025 changes to UK GDPR; MLR 2017 amendments in S.I. 2026/621 not yet applied on legislation.gov.uk.
 - 2027/28 payroll rates: every value carries a status (CONFIRMED / ANNOUNCED / PROPOSED / DERIVED / STATUTORY / PENDING). PENDING with no value: monthly LEL, Scottish and Welsh bands, student loan Plan 1 and Plan 4, apprenticeship levy details, PAYE tax table routines v25. DERIVED: monthly NIC thresholds other than the LEL (weekly ÷ 7 × 30.33 is not used by HMRC, so compare with HMRC's published monthly figures when they appear). A live run with PENDING items needs an approved override.
-- RTI 2027–28 schemas are not loaded, so FPS/EPS for 2027–28 are blocked.
+- RTI 2027–28 schemas are now bundled (SOURCE 68). EYU schema and the 2020-21 to 2025-26 FPS schemas are not bundled, so those corrections are blocked (PENDING).
+- Year-end correction FPS: HMRC gives no late reporting reason for a YTD-only correction; Folionyx sends none unless the user chooses one. For 2026-27 after 5 April 2027 Folionyx applies the published earlier-years rule.
+- Real-time Class 1A on payrolled benefits is worked out on the year-to-date benefit total with the NIC half-penny rule; confirm against HMRC's 2027/28 payrolling guidance when published in full.
 - CT computations: tagged with CT2024 concepts extracted from HMRC's package (SOURCE 55). CT2025 is not installed, so CT600 for periods ending after 31 March 2026 is blocked until it is imported with `tools/ctcomp_import.py`. The inline XBRL 1.1 form and the decimal rate convention in the computation were checked with Arelle only, not with HMRC's test service.
 - Companies House PSC verification statement: the FormIdentifier value used (`PSCVerificationStatement`) is inferred from the schema name; confirm on the CH test gateway.
 - P11D(b) Class 1A: section N (other items, Class 1A) is excluded from the computed total, matching HMRC's sample; check against the BVRs for each employer.
@@ -163,3 +172,101 @@ This list is the evidence base for retention periods, statement-line formats, VA
 - IRmark: with lxml installed Folionyx reproduces the IRmark in HMRC's CIS300 and CIS verification samples exactly (SOURCE 59). Without lxml it falls back to Python's C14N 2.0, which can differ; still confirm with HMRC's Transaction Engine test service before live use.
 - MTD ITSA production credentials: during the build HMRC's Developer Hub indicated production access for new ITSA software is restricted for 2026–27; re-check the Income Tax MTD end-to-end service guide before applying.
 
+<!-- packs:start -->
+## Added 29 November 2026 — jurisdiction packs, compliance automation and news (phases 13–16)
+
+Generated from `app/folionyx/data/packs/_sources.json` by `app/tools/sources_md.py`. Pack facts cite these by key; earlier entries are reused as `SOURCES#n`. All accessed 2026-11-29.
+
+72. GOV.UK - Register for VAT: when to register (over 90,000 GBP in the last 12 months - register within 30 days of the end of that month, effective the first day of the second month after; or expected to go over in the next 30 days - effective that date); deregistration below 88,000 GBP — https://www.gov.uk/register-for-vat (key `uk_vat_register`)
+73. GOV.UK - Corporation Tax rates (25% main, 19% small profits) and Marginal Relief (50,000 / 250,000 GBP) — https://www.gov.uk/guidance/corporation-tax-marginal-relief (key `uk_ct_rates`)
+74. Companies House - Late filing penalties (updated 16 January 2026) — https://www.gov.uk/government/publications/late-filing-penalties-from-companies-house/late-filing-penalties (key `uk_ch_penalties`)
+75. GOV.UK - Company Tax Returns: penalties for late filing (200 GBP, 200 GBP, 10%, 10%; 1,000 GBP if late 3 times in a row) — https://www.gov.uk/company-tax-returns/penalties-for-late-filing (key `uk_ct_penalties`)
+76. HMRC - Penalty points and penalties if you submit your VAT Return late — https://www.gov.uk/guidance/penalty-points-and-penalties-if-you-submit-your-vat-return-late (key `uk_vat_late_sub`)
+77. HMRC - How late payment penalties work if you pay VAT late (3% day 15, 3% day 30, 10% a year from day 31) — https://www.gov.uk/guidance/how-late-payment-penalties-work-if-you-pay-vat-late (key `uk_vat_late_pay`)
+78. HMRC - What happens if you do not report payroll information on time (100-400 GBP a month) — https://www.gov.uk/guidance/what-happens-if-you-dont-report-payroll-information-on-time (key `uk_paye_penalties`)
+79. GOV.UK - Running payroll: Employer Payment Summary by the 19th of the following tax month — https://www.gov.uk/running-payroll/reporting-to-hmrc-eps (key `uk_eps`)
+80. Companies Act 2006 s113 (members), s162 (directors), s790M (PSC), s859P (charge instruments), s248 and s355 (minutes and resolutions, 10 years), s288 (written resolutions), s336 (public company AGM within 6 months), s399 (group accounts; small groups exempt); also s154, s168, s177, s182, s282, s283, s288, s297, s30, s307, s324, s337, s510 used in the company secretary templates — https://www.legislation.gov.uk/ukpga/2006/46/contents (key `uk_ca2006_registers`)
+81. HMRC - Use the Patent Box to reduce your Corporation Tax (10%) — https://www.gov.uk/guidance/corporation-tax-the-patent-box (key `uk_patent_box`)
+82. HMRC - R&D tax relief: the merged scheme (20% RDEC) and ERIS (186% deduction, 14.5% credit, 30% intensity) for periods beginning on or after 1 April 2024 (updated 8 January 2026) — https://www.gov.uk/guidance/research-and-development-rd-tax-relief-the-merged-scheme-and-enhanced-rd-intensive-support (key `uk_rd_merged`)
+83. GOV.UK - Claim capital allowances: full expensing 100% / 50% special rate FYA from 1 April 2023; 40% FYA; cars excluded — https://www.gov.uk/capital-allowances/first-year-allowances (key `uk_capital_allowances`)
+84. GOV.UK - Enterprise Management Incentives (assets 120m GBP or less and fewer than 500 employees; 30m / 250 on or before 5 April 2026; 250,000 GBP per employee in 3 years) — https://www.gov.uk/tax-employee-share-schemes/enterprise-management-incentives-emis (key `uk_emi`)
+85. GOV.UK - Pension annual allowance (60,000 GBP) — https://www.gov.uk/tax-on-your-private-pension/annual-allowance (key `uk_pension_aa`)
+86. HMRC Company Taxation Manual CTM80105 - group relief structural outline (Part 5 CTA 2010) — https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm80105 (key `uk_group_relief`)
+87. HMRC - Disclosure of tax avoidance schemes overview (DOTAS / DASVOIT; updated 31 July 2026) — https://www.gov.uk/guidance/disclosure-of-tax-avoidance-schemes-overview (key `uk_dotas`)
+88. HMRC - Tax avoidance: General Anti-Abuse Rule (collection) — https://www.gov.uk/government/collections/tax-avoidance-general-anti-abuse-rule (key `uk_gaar`)
+89. HM Treasury / HMRC - E-invoicing implementation roadmap (28 October 2026): VAT invoices issued and received as e-invoices from 1 April 2029 (announced at Budget 2025; legislation to follow) — https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation (key `uk_einvoicing`)
+90. Eurostat - GDP and main components (nama_10_gdp), current prices, updated 27 November 2026 — https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table (key `eurostat_gdp`)
+91. Your Europe (European Commission) - VAT rules and rates (last checked 13/07/2026) — https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm (key `eu_vat_rates`)
+92. Directive 2013/34/EU art. 3 as amended by Commission Delegated Directive (EU) 2023/2775 (OJ L 21.12.2023) - micro 450k/900k EUR, small 5m/10m EUR (member states may raise to 7.5m/15m), medium 25m/50m EUR; employees 10/50/250 — https://eur-lex.europa.eu/eli/dir_del/2023/2775/oj/eng (key `eu_size`)
+93. European Commission DG TAXUD - VAT in the Digital Age (ViDA): adopted 11 March 2025, OJ 25 March 2025 (Directive (EU) 2025/516, Regulation 2025/517, Implementing Regulation 2025/518), in force 14 April 2025, platforms 1 July 2028, digital reporting 1 July 2030, domestic alignment by 1 January 2035 — https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en (key `eu_vida`)
+94. KStG 23 (gesetze-im-internet.de) - 15% to 2027, 14/13/12/11% 2028-2031, 10% from 2032 (BGBl. I 2025 Nr. 161) — https://www.gesetze-im-internet.de/kstg_1977/__23.html (key `de_kstg`)
+95. BMF - FAQ E-Rechnung, Q11: transition to 31 Dec 2026 for all issuers; to end of 2027 for prior-year turnover up to 800,000 EUR and for EDI; receiving mandatory from 1 Jan 2025 — https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html (key `de_einv`)
+96. impots.gouv.fr - Impot sur les societes: 25%; 15% up to 42,500 EUR where turnover is 10m EUR or less (conditions); CGI art. 219 — https://www.impots.gouv.fr/international-professionnel/impot-sur-les-societes (key `fr_is`)
+97. impots.gouv.fr - Facturation electronique: calendrier (reception 1 Sep 2026; issue large/ETI 1 Sep 2026, PME/micro 1 Sep 2027) — https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation (key `fr_einv`)
+98. Agenzia delle Entrate - IRES (updated 13/07/2026) — https://www.agenziaentrate.gov.it/portale/imposta-sui-redditi-societa-ires/infogen-imposta-sui-redditi-societa-ires-imprese (key `it_ires`)
+99. Agenzia delle Entrate - Fattura elettronica e corrispettivi telematici (SDI); updated technical specifications v1.10 usable from 11 January 2027 — https://www.agenziaentrate.gov.it/portale/aree-tematiche/fatturazione-elettronica (key `it_sdi`)
+100. AEAT - Impuesto sobre Sociedades: tipo impositivo (general 25%; micropymes 2026 19% to 50,000 EUR / 21% rest; ERD 23%; new entities 15%) — https://sede.agenciatributaria.gob.es/Sede/impuesto-sobre-sociedades/que-base-imponible-se-determina-sociedades/tipo-impositivo.html (key `es_is`)
+101. AEAT - Factura electronica: calendario de implantacion (RD 238/2026): issue and receive from 6 Oct 2027 where VAT turnover exceeded 8m EUR; 6 Oct 2028 for the rest — https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html (key `es_einv`)
+102. AEAT - Sistemas Informaticos de Facturacion / VERI*FACTU: deadline moved by Real Decreto-ley 43/2026 of 24 November 2026 (updated 25/11/2026) — https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html (key `es_verifactu`)
+103. Belastingdienst - Tarieven vennootschapsbelasting (19% to 200,000 EUR; 25.8% above) — https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting (key `nl_vpb`)
+104. podatki.gov.pl - Stawki i limity (updated 26.11.2026); art. 19 ustawy o CIT — https://podatki.gov.pl/podatki-firmowe/cit/cit-klasyczny/stawki-i-limity (key `pl_cit`)
+105. Ministerstwo Finansow - KSeF: zakres obowiazkowego KSeF (1 Feb 2026 over 200m PLN; 1 Apr 2026 others; 10,000 PLN monthly exemption to end of 2026) — https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/ (key `pl_ksef`)
+106. SPF Finances - Declaration a l'impot des societes 2026 (form 121): normal rate; code 1754 reduced rate of 20% on the first 100,000 EUR (art. 215 CIR 92) — https://finances.belgium.be/sites/default/files/downloads/121-declaration-isoc-2026.pdf (key `be_isoc`)
+107. SPF Finances - eFacture: B2B structured e-invoicing from 1 January 2026 — https://efacture.belgium.be/ (key `be_einv`)
+108. Skatteverket - Aktiebolag: bolagsskatt 20.6% — https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/aktiebolag.4.5c13cb6b1198121ee8580002546.html (key `se_bolag`)
+109. Revenue - Corporation Tax: basis of charge (12.5% trading, 25% non-trading) — https://www.revenue.ie/en/companies-and-charities/corporation-tax-for-companies/corporation-tax/basis-of-charge.aspx (key `ie_ct`)
+110. Revenue - VAT Modernisation timeline (published 20 July 2026): Phase 1 November 2028, Phase 2 November 2029, Phase 3 July 2030 — https://www.revenue.ie/en/vat/vida-vat-modernisation/vat-modernisation-timeline.aspx (key `ie_einv`)
+111. Unternehmensserviceportal (usp.gv.at) - Koerperschaftsteuer 23% — https://www.usp.gv.at/themen/steuern-finanzen/koerperschaftsteuer-ueberblick.html (key `at_kost`)
+112. Skattestyrelsen - Den juridiske vejledning C.D.10.1.2 Skatteprocenter: 22% (2026 level), hydrocarbon income 25% (SEL 17) — https://info.skat.dk/data.aspx?oid=2049049 (key `dk_sel`)
+113. ANAF (AJFP Arges) - Comunicat impozit micro 2026: plafon 100,000 EUR; cota 1% (OUG 8/2026, Legea 227/2015) — https://static.anaf.ro/static/30/Ploiesti/20260317144006_comunicat%20ajfp%20arges%20-%20impozit%20micro%202026%20site.pdf (key `ro_micro`)
+114. 26 U.S.C. 11(b) - 21% corporate rate (Cornell LII) — https://www.law.cornell.edu/uscode/text/26/11 (key `us_irc11`)
+115. IRS - Instructions for Form 1120 (15th day of 4th month; June 30 FYE 3rd month; weekend/holiday rolls to next business day) — https://www.irs.gov/instructions/i1120 (key `us_i1120`)
+116. IRS - Instructions for Form 1120-S (15th day of 3rd month) — https://www.irs.gov/instructions/i1120s (key `us_i1120s`)
+117. IRS - Instructions for Form 1065 (15th day of 3rd month) — https://www.irs.gov/instructions/i1065 (key `us_i1065`)
+118. IRS - Instructions for Form 941 (Apr 30, Jul 31, Oct 31, Jan 31) — https://www.irs.gov/instructions/i941 (key `us_i941`)
+119. IRS - Instructions for Form 940 (January 31) — https://www.irs.gov/instructions/i940 (key `us_i940`)
+120. IRS - Instructions for Forms 1099-MISC and 1099-NEC (NEC Jan 31; MISC Feb 28 paper / Mar 31 electronic) — https://www.irs.gov/instructions/i1099mec (key `us_i1099`)
+121. 26 U.S.C. 6651 - failure to file (5% a month, max 25%) and failure to pay (0.5% a month, max 25%) — https://www.law.cornell.edu/uscode/text/26/6651 (key `us_6651`)
+122. 17 CFR 249.310 - Form 10-K: 60 / 75 / 90 days — https://www.ecfr.gov/current/title-17/chapter-II/part-249/subpart-D/section-249.310 (key `us_10k`)
+123. 17 CFR 249.308a - Form 10-Q: 40 / 45 days, first three quarters — https://www.ecfr.gov/current/title-17/chapter-II/part-249/subpart-D/section-249.308a (key `us_10q`)
+124. 17 CFR 240.12b-2 - accelerated (75m to under 700m USD public float) and large accelerated (700m USD or more) filer — https://www.ecfr.gov/current/title-17/part-240/section-240.12b-2 (key `us_12b2`)
+125. 17 CFR 210.4-01(a)(1) - financial statements filed with the SEC not prepared under US GAAP are presumed misleading — https://www.ecfr.gov/current/title-17/part-210/section-210.4-01 (key `us_sx401`)
+126. SEC - Accessing EDGAR Data (declared User-Agent, 10 requests/second; updated 20 Nov 2026) — https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data (key `us_edgar_access`)
+127. Delaware Division of Corporations - Pay taxes: annual report and franchise tax due March 1 (200 USD penalty plus 1.5% a month) — https://corp.delaware.gov/paytaxes/ (key `us_de_corp`)
+128. Delaware Division of Revenue - Corporate income tax FAQ (8.7%) — https://revenue.delaware.gov/frequently-asked-questions/corporate-income-tax-faqs/ (key `us_de_cit`)
+129. California FTB - Business tax rates (8.84%; banks 10.84%; S corp 1.5%; AMT 6.65%; last updated 09/24/2025) — https://www.ftb.ca.gov/file/business/tax-rates.html (key `us_ca_ftb`)
+130. California FTB - Corporations: 800 USD minimum franchise tax — https://www.ftb.ca.gov/file/business/types/corporations/index.html (key `us_ca_min`)
+131. CDTFA - Wayfair implementation: 500,000 USD remote seller threshold (operative April 25, 2019) — https://www.cdtfa.ca.gov/industry/wayfair.htm (key `us_ca_wayfair`)
+132. NY Department of Taxation and Finance - Article 9-A franchise tax (CT-3 due April 15 / within 3 1/2 months; next business day) — https://www.tax.ny.gov/bus/ct/article9a.htm (key `us_ny_9a`)
+133. NY Department of Taxation and Finance - Registration requirement for businesses with no physical presence (over 500,000 USD and over 100 sales in the preceding four sales tax quarters; South Dakota v. Wayfair; updated July 29, 2026) — https://www.tax.ny.gov/pubs_and_bulls/publications/sales/nexus.htm (key `us_ny_nexus`)
+134. Texas Comptroller - Franchise tax (2026-2027: no tax due 2,650,000 USD; 0.375% retail/wholesale; 0.75% other; EZ 0.331% to 20m USD; due May 15) — https://comptroller.texas.gov/taxes/franchise/ (key `us_tx_franchise`)
+135. Texas Comptroller - Remote sellers (500,000 USD safe harbor, preceding twelve calendar months) — https://comptroller.texas.gov/taxes/sales/remote-sellers.php (key `us_tx_remote`)
+136. CRA - Corporation tax rates (federal 15% / 9%; provincial lower and higher rates) — https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html (key `ca_rates`)
+137. Alberta - Tax, levy and prescribed interest rates (8% general, 2% small business, 500,000 CAD limit) — https://www.alberta.ca/about-tax-levy-rates-prescribed-interest-rates (key `ca_ab`)
+138. Quebec Ministere des Finances - Information bulletin 2026-3 (29 April 2026): SBD rate 3.2% to 2.2%; general rate 11.5% — https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/EN/BULEN_2026-3.pdf (key `ca_qc`)
+139. CRA - When to file your corporation income tax return (six months; next business day) — https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/when-file-your-corporation-income-tax-return.html (key `ca_t2_file`)
+140. CRA - Balance-due day (two months; three months for qualifying CCPCs; ITA 157(1)(b)) — https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-your-balance-corporation-tax/balance-day.html (key `ca_balance`)
+141. CRA - GST/HST calculator (and rates) — https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html (key `ca_gst_rates`)
+142. CRA - When to register for and start charging the GST/HST (small supplier 30,000 CAD) — https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html (key `ca_gst_register`)
+143. CRA - When to file information returns (T4 last day of February; late-filing penalties) — https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/file-information-returns-slip-summaries/when-to-file.html (key `ca_info_returns`)
+144. Government of British Columbia - PST (7%) — https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst (key `ca_bc_pst`)
+145. GOV.UK - organisation Atom feeds (HMRC, Companies House) and search Atom feeds — https://www.gov.uk/government/organisations/hm-revenue-customs.atom (key `news_govuk_atom`)
+146. European Commission Press Corner RSS — https://ec.europa.eu/commission/presscorner/api/rss?language=en (key `news_ec_press`)
+147. EUR-Lex RSS: legislative acts adopted (rssId=162) — https://eur-lex.europa.eu/EN/display-feed.rss?rssId=162 (key `news_eurlex_rss`)
+148. IMF Media Center RSS (press briefings and news; fetched 29 November 2026) — https://mediacenter.imf.org/rss (key `news_imf_media`)
+
+### Not independently verified in phases 13–16 (PENDING or DERIVED)
+
+- Every PENDING fact in the packs (value and due date null): see `/api/packs/<code>` → `pending`, and the coverage table in docs/ARCHITECTURE-GLOBAL.md.
+- EU-12 CIT return, VAT return and annual-accounts deadlines, and local GAAP framework citations, are PENDING for all 12 member states.
+- US: Form 8-K four-business-day rule (SEC form PDF returned 403), New York corporate rates, California Form 100 due date and state sales-tax rate, Delaware LLC tax, LLC / sole-proprietor federal treatment - PENDING.
+- Canada: GST/HST filing periods, payroll remittance schedules, the federal business-limit citation, ASPE / IFRS citation, Quebec CO-17 and Alberta AT1 return dates - PENDING. Quebec small-business rate 2.2% is ANNOUNCED.
+- France 3.3% social contribution on corporate tax - not on the cited page, PENDING.
+- UK: VAT stagger-to-quarter mapping and the CT payment 'day after 9 months' month-end convention are DERIVED from the cited rules; Marginal Relief fraction 3/200 uses SOURCE 50; bank holidays are not modelled (UK and EU due dates are not moved).
+- Weekend roll for US and Canadian due dates follows the cited agency rule (next business day); federal and provincial holidays are not modelled.
+- News: IMF reuse terms (the www.imf.org RSS returned 403 from the build machine; the IMF Media Center RSS is used), European Commission and EUR-Lex reuse terms, Yahoo Finance and FT RSS terms for commercial use, and the SEC EDGAR endpoint URLs (403 without a declared User-Agent from the build machine) - PENDING. Licensed publishers (FT, Bloomberg, Law360, LexisNexis, Argus, Platts, Gulf News, Nikkei, SCMP): no licence terms were read; summaries in docs/NEWS-LICENSING.md are descriptive, not verified.
+- Risk score bands are Folionyx's own heuristic, not an official measure. Penalty estimates cover the published scales only (no interest, appeals or special cases).
+- Tax-savings optimiser: dividend tax rates are not held (salary/dividend comparison PENDING); reliefs for countries other than the UK are PENDING.
+- Companies Act 2006 sections quoted in the company secretary templates (s154, s168, s177, s182, s282, s283, s288, s297, s30, s307, s324, s337, s510) are cited to the Act's contents page (uk_ca2006_registers); individual section pages were not each re-read.
+
+<!-- packs:end -->

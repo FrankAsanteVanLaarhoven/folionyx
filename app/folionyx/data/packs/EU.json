@@ -1,0 +1,75 @@
+{
+ "code": "EU",
+ "name": "European Union (shared rules)",
+ "level": "DATA",
+ "currency": "EUR",
+ "members_in_scope": {
+  "value": [
+   "DE",
+   "FR",
+   "IT",
+   "ES",
+   "NL",
+   "PL",
+   "BE",
+   "SE",
+   "IE",
+   "AT",
+   "DK",
+   "RO"
+  ],
+  "status": "CONFIRMED",
+  "source": "eurostat_gdp",
+  "note": "12 largest EU economies by 2024 GDP at current prices; the 2025 order is the same except IE ahead of SE; Czechia is 13th (321bn EUR)."
+ },
+ "size_tiers": {
+  "basis": "at least 2 of 3 not exceeded",
+  "currency": "EUR",
+  "status": "STATUTORY",
+  "source": "eu_size",
+  "note": "EU directive figures; member states may raise the small thresholds to 7.5m / 15m EUR - the national figures are PENDING for each member state.",
+  "tiers": [
+   {
+    "tier": "micro",
+    "max": {
+     "balance_sheet": 450000,
+     "turnover": 900000,
+     "employees": 10
+    }
+   },
+   {
+    "tier": "small",
+    "max": {
+     "balance_sheet": 5000000,
+     "turnover": 10000000,
+     "employees": 50
+    }
+   },
+   {
+    "tier": "medium",
+    "max": {
+     "balance_sheet": 25000000,
+     "turnover": 50000000,
+     "employees": 250
+    }
+   }
+  ]
+ },
+ "e_invoicing": [
+  {
+   "id": "vida",
+   "scope": "EU-wide (ViDA)",
+   "rule": "Member states may mandate domestic e-invoicing; cross-border B2B digital reporting from 1 July 2030; domestic systems aligned by 1 January 2035",
+   "from": "2030-07-01",
+   "status": "CONFIRMED",
+   "source": "eu_vida"
+  }
+ ],
+ "obligations": [],
+ "taxes": [],
+ "pending": [
+  "IAS Regulation (EC) 1606/2002 citation (EUR-Lex pages not fetchable from this box)"
+ ],
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

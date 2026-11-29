@@ -16,6 +16,8 @@ from urllib.parse import quote
 
 from .. import __version__
 
+CONNECTION_METHOD = "DESKTOP_APP_DIRECT"
+
 REQUIRED = ["Gov-Client-Connection-Method", "Gov-Client-Device-ID", "Gov-Client-Local-IPs", "Gov-Client-Local-IPs-Timestamp",
             "Gov-Client-MAC-Addresses", "Gov-Client-Multi-Factor", "Gov-Client-Screens", "Gov-Client-Timezone", "Gov-Client-User-Agent",
             "Gov-Client-User-IDs", "Gov-Client-Window-Size", "Gov-Vendor-License-IDs", "Gov-Vendor-Product-Name", "Gov-Vendor-Version"]
@@ -85,7 +87,7 @@ def build(data_dir, user_name, screen=None, window=None, mfa=None):
     os_version = platform.mac_ver()[0] if platform.system() == "Darwin" else platform.release()
     model = platform.machine()
     h = {
-        "Gov-Client-Connection-Method": "DESKTOP_APP_DIRECT",
+        "Gov-Client-Connection-Method": CONNECTION_METHOD,
         "Gov-Client-Device-ID": install,
         "Gov-Client-Local-IPs": ",".join(_pct(i) for i in local_ips()),
         "Gov-Client-Local-IPs-Timestamp": now,

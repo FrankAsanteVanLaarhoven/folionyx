@@ -1,0 +1,112 @@
+{
+ "code": "US-TX",
+ "name": "Texas",
+ "parent": "US",
+ "level": "DATA",
+ "currency": "USD",
+ "authorities": [
+  {
+   "id": "txcpa",
+   "name": "Texas Comptroller of Public Accounts",
+   "url": "https://comptroller.texas.gov/"
+  }
+ ],
+ "taxes": [
+  {
+   "id": "franchise_tax",
+   "name": "Franchise (margin) tax - report years 2026 and 2027",
+   "rates": [
+    {
+     "value": 0.375,
+     "status": "CONFIRMED",
+     "source": "us_tx_franchise",
+     "id": "retail_wholesale",
+     "unit": "%"
+    },
+    {
+     "value": 0.75,
+     "status": "CONFIRMED",
+     "source": "us_tx_franchise",
+     "id": "other",
+     "unit": "%"
+    },
+    {
+     "value": 0.331,
+     "status": "CONFIRMED",
+     "source": "us_tx_franchise",
+     "id": "ez_computation",
+     "unit": "%",
+     "max_revenue": 20000000
+    }
+   ],
+   "thresholds": {
+    "no_tax_due": {
+     "value": 2650000,
+     "status": "CONFIRMED",
+     "source": "us_tx_franchise",
+     "unit": "USD"
+    },
+    "compensation_deduction_limit": {
+     "value": 480000,
+     "status": "CONFIRMED",
+     "source": "us_tx_franchise",
+     "unit": "USD"
+    }
+   }
+  },
+  {
+   "id": "sales_tax",
+   "name": "Sales and use tax",
+   "rates": [
+    {
+     "value": null,
+     "status": "PENDING",
+     "note": "State rate not fetched.",
+     "id": "state",
+     "unit": "%"
+    }
+   ]
+  }
+ ],
+ "obligations": [
+  {
+   "id": "tx_franchise",
+   "name": "Annual franchise tax report",
+   "authority": "txcpa",
+   "frequency": "annual_calendar",
+   "due": {
+    "rule": "fixed",
+    "month": 5,
+    "day": 15,
+    "year": "calendar_next"
+   },
+   "status": "CONFIRMED",
+   "source": "us_tx_franchise",
+   "applies": {
+    "legal_forms": [
+     "c_corp",
+     "s_corp",
+     "partnership",
+     "llc_single"
+    ]
+   }
+  }
+ ],
+ "pending": [
+  "State sales tax rate",
+  "Which entity types are taxable (listed on the page - not modelled)"
+ ],
+ "business_day_roll": "next_business_day",
+ "business_day_roll_source": "us_i1120",
+ "sales_tax_nexus": {
+  "threshold": {
+   "value": 500000,
+   "status": "CONFIRMED",
+   "source": "us_tx_remote",
+   "unit": "USD",
+   "basis": "total Texas revenue in the preceding twelve calendar months (safe harbor)"
+  }
+ },
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

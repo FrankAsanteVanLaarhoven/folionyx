@@ -3,7 +3,34 @@
   "slug": "demo-example-data",
   "template": "company",
   "demo": true,
-  "created": "2026-11-28T15:48:55",
+  "created": "2026-11-29T15:21:28",
   "created_by": "Folionyx demo builder",
-  "note": "EXAMPLE data only. Not a real client. Delete the folder archive/demo-example-data to remove it."
+  "note": "EXAMPLE data only. Not a real client. Delete the folder archive/demo-example-data to remove it.",
+  "entity": {
+    "country": "GB",
+    "subdivision": null,
+    "legal_form": "ltd",
+    "legal_form_name": "Private company limited by shares",
+    "kind": "company",
+    "size_tier": "micro",
+    "listed": false,
+    "group": {
+      "role": "standalone",
+      "parent": null,
+      "members": []
+    },
+    "year_end": "03-31",
+    "incorporated": "2026-04-01",
+    "flags": {
+      "vat_registered": true,
+      "employer": true,
+      "cis_contractor": false,
+      "pays_contractors": false,
+      "ccpc_sbd_3_months": false
+    },
+    "pack_level": "FULL",
+    "vat_stagger": 1,
+    "template": "company",
+    "example": "EXAMPLE entity details"
+  }
 }

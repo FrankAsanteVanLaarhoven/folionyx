@@ -22,3 +22,7 @@ data/clients/
 *.sqlite
 *.sqlite3
 *.db
+
+# Private app data, backups
+app/data/private/
+*.bak

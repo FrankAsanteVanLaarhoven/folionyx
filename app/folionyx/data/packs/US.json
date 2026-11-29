@@ -1,0 +1,353 @@
+{
+ "code": "US",
+ "name": "United States (federal)",
+ "level": "DATA",
+ "currency": "USD",
+ "language": "en-US",
+ "authorities": [
+  {
+   "id": "irs",
+   "name": "Internal Revenue Service",
+   "url": "https://www.irs.gov/"
+  },
+  {
+   "id": "sec",
+   "name": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/"
+  }
+ ],
+ "entity_types": [
+  {
+   "id": "c_corp",
+   "name": "C corporation",
+   "kind": "company",
+   "tax": "corporate_income_tax",
+   "form": "1120",
+   "template": "company"
+  },
+  {
+   "id": "s_corp",
+   "name": "S corporation",
+   "kind": "company",
+   "tax": "pass_through",
+   "form": "1120-S",
+   "template": "company"
+  },
+  {
+   "id": "partnership",
+   "name": "Partnership / multi-member LLC taxed as a partnership",
+   "kind": "partnership",
+   "tax": "pass_through",
+   "form": "1065",
+   "template": "company"
+  },
+  {
+   "id": "llc_single",
+   "name": "Single-member LLC",
+   "kind": "company",
+   "tax": "PENDING",
+   "template": "company",
+   "note": "Federal classification (disregarded entity or election) - citation PENDING."
+  },
+  {
+   "id": "sole_prop",
+   "name": "Sole proprietorship",
+   "kind": "individual",
+   "tax": "PENDING",
+   "template": "individual",
+   "note": "Form 1040 Schedule C dates PENDING."
+  }
+ ],
+ "size_tiers": {
+  "basis": "no statutory micro/small/medium regime for accounts in this pack; SEC filer status by public float",
+  "status": "CONFIRMED",
+  "source": "us_12b2",
+  "currency": "USD",
+  "filer_status": [
+   {
+    "id": "large_accelerated",
+    "min_public_float": 700000000
+   },
+   {
+    "id": "accelerated",
+    "min_public_float": 75000000,
+    "max_public_float": 700000000
+   },
+   {
+    "id": "non_accelerated"
+   }
+  ],
+  "note": "Accelerated status also needs 12 months of reporting and one annual report filed, and has revenue exclusions (see 12b-2)."
+ },
+ "consolidation": {
+  "value": null,
+  "status": "PENDING",
+  "note": "US GAAP consolidation (ASC 810) citation not fetched."
+ },
+ "gaap": [
+  {
+   "id": "us_gaap",
+   "name": "US GAAP (FASB ASC); required for SEC filings",
+   "status": "STATUTORY",
+   "source": "us_sx401",
+   "coa": "frs102",
+   "note": "Uses the FRS 102 chart as a base until a US GAAP chart is added (PENDING)."
+  }
+ ],
+ "taxes": [
+  {
+   "id": "corporate_income_tax",
+   "name": "Federal corporate income tax",
+   "rates": [
+    {
+     "value": 21,
+     "status": "STATUTORY",
+     "source": "us_irc11",
+     "id": "flat",
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "id": "sales_tax",
+   "name": "Sales and use tax",
+   "rates": [],
+   "note": "State level - economic nexus after South Dakota v. Wayfair, 138 S.Ct. 2080 (2018) (cited on the NY page, us_ny_nexus). See each state pack."
+  }
+ ],
+ "obligations": [
+  {
+   "id": "f1120",
+   "name": "Form 1120 corporate return",
+   "authority": "irs",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 4,
+    "day": 15,
+    "exceptions": [
+     {
+      "if_period_end_month": 6,
+      "months": 3
+     }
+    ]
+   },
+   "status": "CONFIRMED",
+   "source": "us_i1120",
+   "applies": {
+    "legal_forms": [
+     "c_corp"
+    ]
+   },
+   "penalty": "us_6651"
+  },
+  {
+   "id": "f1120s",
+   "name": "Form 1120-S",
+   "authority": "irs",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 3,
+    "day": 15
+   },
+   "status": "CONFIRMED",
+   "source": "us_i1120s",
+   "applies": {
+    "legal_forms": [
+     "s_corp"
+    ]
+   }
+  },
+  {
+   "id": "f1065",
+   "name": "Form 1065",
+   "authority": "irs",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "months": 3,
+    "day": 15
+   },
+   "status": "CONFIRMED",
+   "source": "us_i1065",
+   "applies": {
+    "legal_forms": [
+     "partnership"
+    ]
+   }
+  },
+  {
+   "id": "f941",
+   "name": "Form 941 quarterly payroll return",
+   "authority": "irs",
+   "frequency": "quarterly_calendar",
+   "due": {
+    "rule": "offset",
+    "anchor": "calendar_quarter_end",
+    "months": 1,
+    "day": "last"
+   },
+   "status": "CONFIRMED",
+   "source": "us_i941",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   }
+  },
+  {
+   "id": "f940",
+   "name": "Form 940 annual FUTA return",
+   "authority": "irs",
+   "frequency": "annual_calendar",
+   "due": {
+    "rule": "fixed",
+    "month": 1,
+    "day": 31,
+    "year": "calendar_next"
+   },
+   "status": "CONFIRMED",
+   "source": "us_i940",
+   "applies": {
+    "requires": [
+     "employer"
+    ]
+   }
+  },
+  {
+   "id": "f1099nec",
+   "name": "Form 1099-NEC",
+   "authority": "irs",
+   "frequency": "annual_calendar",
+   "due": {
+    "rule": "fixed",
+    "month": 1,
+    "day": 31,
+    "year": "calendar_next"
+   },
+   "status": "CONFIRMED",
+   "source": "us_i1099",
+   "applies": {
+    "requires": [
+     "pays_contractors"
+    ]
+   }
+  },
+  {
+   "id": "f1099misc",
+   "name": "Form 1099-MISC (electronic)",
+   "authority": "irs",
+   "frequency": "annual_calendar",
+   "due": {
+    "rule": "fixed",
+    "month": 3,
+    "day": 31,
+    "year": "calendar_next"
+   },
+   "status": "CONFIRMED",
+   "source": "us_i1099",
+   "applies": {
+    "requires": [
+     "pays_contractors"
+    ]
+   },
+   "note": "Paper filing: February 28."
+  },
+  {
+   "id": "f10k",
+   "name": "Form 10-K annual report",
+   "authority": "sec",
+   "frequency": "annual",
+   "due": {
+    "rule": "offset",
+    "anchor": "period_end",
+    "days": 90,
+    "by_filer_status": {
+     "large_accelerated": 60,
+     "accelerated": 75
+    }
+   },
+   "status": "STATUTORY",
+   "source": "us_10k",
+   "applies": {
+    "requires": [
+     "listed"
+    ]
+   }
+  },
+  {
+   "id": "f10q",
+   "name": "Form 10-Q quarterly report (Q1-Q3)",
+   "authority": "sec",
+   "frequency": "quarterly_q1_q3",
+   "due": {
+    "rule": "offset",
+    "anchor": "fiscal_quarter_end",
+    "days": 45,
+    "by_filer_status": {
+     "large_accelerated": 40,
+     "accelerated": 40
+    }
+   },
+   "status": "STATUTORY",
+   "source": "us_10q",
+   "applies": {
+    "requires": [
+     "listed"
+    ]
+   }
+  },
+  {
+   "id": "f8k",
+   "name": "Form 8-K current report",
+   "authority": "sec",
+   "frequency": "event",
+   "due": null,
+   "status": "PENDING",
+   "note": "Event-driven. Search results point to four business days after the event (General Instruction B.1), but SEC's form PDF could not be fetched from this box (HTTP 403 without a declared contact User-Agent). Confirm before relying on it.",
+   "applies": {
+    "requires": [
+     "listed"
+    ]
+   }
+  }
+ ],
+ "e_invoicing": [
+  {
+   "value": null,
+   "status": "PENDING",
+   "note": "No federal e-invoicing mandate identified; not verified.",
+   "id": "federal"
+  }
+ ],
+ "registers": [
+  {
+   "value": null,
+   "status": "PENDING",
+   "note": "Corporate records and registers are state law (see the state packs).",
+   "id": "state_law"
+  }
+ ],
+ "subdivisions": [
+  "US-DE",
+  "US-CA",
+  "US-NY",
+  "US-TX"
+ ],
+ "business_day_roll": "next_business_day",
+ "business_day_roll_source": "us_i1120",
+ "pending": [
+  "Form 1040 / Schedule C dates",
+  "Single-member LLC classification",
+  "8-K deadline (fetch blocked)",
+  "Federal holiday calendar (only weekends are rolled)",
+  "Estimated tax instalments",
+  "US GAAP chart of accounts"
+ ],
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

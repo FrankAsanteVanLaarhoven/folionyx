@@ -1,0 +1,202 @@
+{
+ "code": "BE",
+ "name": "Belgium",
+ "parent": "EU",
+ "level": "DATA",
+ "currency": "EUR",
+ "authorities": [
+  {
+   "id": "spf",
+   "name": "SPF Finances / FOD Financien",
+   "url": "https://finances.belgium.be/"
+  }
+ ],
+ "eu_gdp_2024_eur_bn": {
+  "value": 619,
+  "status": "CONFIRMED",
+  "source": "eurostat_gdp"
+ },
+ "entity_types": [
+  {
+   "id": "company",
+   "name": "Limited company (national legal forms PENDING)",
+   "kind": "company",
+   "tax": "corporate_income_tax",
+   "template": "company"
+  },
+  {
+   "id": "sole_prop",
+   "name": "Sole proprietor",
+   "kind": "individual",
+   "tax": "PENDING",
+   "template": "individual"
+  }
+ ],
+ "size_tiers": {
+  "basis": "at least 2 of 3 not exceeded",
+  "currency": "EUR",
+  "status": "STATUTORY",
+  "source": "eu_size",
+  "note": "EU directive figures; member states may raise the small thresholds to 7.5m / 15m EUR - the national figures are PENDING for each member state.",
+  "tiers": [
+   {
+    "tier": "micro",
+    "max": {
+     "balance_sheet": 450000,
+     "turnover": 900000,
+     "employees": 10
+    }
+   },
+   {
+    "tier": "small",
+    "max": {
+     "balance_sheet": 5000000,
+     "turnover": 10000000,
+     "employees": 50
+    }
+   },
+   {
+    "tier": "medium",
+    "max": {
+     "balance_sheet": 25000000,
+     "turnover": 50000000,
+     "employees": 250
+    }
+   }
+  ]
+ },
+ "gaap": [
+  {
+   "value": null,
+   "status": "PENDING",
+   "note": "National GAAP (Belgian GAAP (CSA/WVV)) citation not fetched; IFRS for consolidated accounts of listed groups under the IAS Regulation - citation not fetched.",
+   "id": "local_gaap",
+   "name": "Belgian GAAP (CSA/WVV)"
+  }
+ ],
+ "taxes": [
+  {
+   "id": "vat",
+   "name": "VAT",
+   "rates": [
+    {
+     "value": 21,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "standard",
+     "unit": "%"
+    },
+    {
+     "value": 6,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "reduced_1",
+     "unit": "%"
+    },
+    {
+     "value": 12,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "reduced_2",
+     "unit": "%"
+    },
+    {
+     "value": 12,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "parking",
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "id": "corporate_income_tax",
+   "name": "Corporate income tax",
+   "rates": [
+    {
+     "value": 25,
+     "status": "CONFIRMED",
+     "source": "be_isoc",
+     "id": "isoc",
+     "unit": "%"
+    },
+    {
+     "value": 20,
+     "status": "CONFIRMED",
+     "source": "be_isoc",
+     "id": "isoc_sme",
+     "unit": "%",
+     "up_to": 100000,
+     "condition": "companies meeting art. 215 CIR 92 (claimed at code 1754)"
+    }
+   ]
+  }
+ ],
+ "obligations": [
+  {
+   "id": "cit_return",
+   "name": "Corporate income tax return",
+   "authority": "spf",
+   "frequency": "annual",
+   "due": null,
+   "status": "PENDING",
+   "note": "Filing deadline not verified."
+  },
+  {
+   "id": "vat_return",
+   "name": "VAT return",
+   "authority": "spf",
+   "frequency": "periodic",
+   "due": null,
+   "status": "PENDING",
+   "note": "Periodicity and deadline not verified.",
+   "applies": {
+    "requires": [
+     "vat_registered"
+    ]
+   }
+  },
+  {
+   "id": "annual_accounts",
+   "name": "Annual accounts filing (business register)",
+   "authority": "register",
+   "frequency": "annual",
+   "due": null,
+   "status": "PENDING",
+   "note": "Deadline not verified."
+  }
+ ],
+ "e_invoicing": [
+  {
+   "id": "b2b",
+   "scope": "B2B domestic",
+   "from": "2026-01-01",
+   "rule": "Structured e-invoicing between VAT-registered businesses",
+   "status": "CONFIRMED",
+   "source": "be_einv"
+  },
+  {
+   "id": "ereporting",
+   "scope": "E-reporting",
+   "from": "2028-01-01",
+   "rule": "Planned e-reporting (not yet law)",
+   "status": "PROPOSED",
+   "source": "be_einv"
+  },
+  {
+   "id": "vida",
+   "scope": "EU-wide (ViDA)",
+   "rule": "Member states may mandate domestic e-invoicing; cross-border B2B digital reporting from 1 July 2030; domestic systems aligned by 1 January 2035",
+   "from": "2030-07-01",
+   "status": "CONFIRMED",
+   "source": "eu_vida"
+  }
+ ],
+ "pending": [
+  "ISOC return deadline",
+  "VAT return deadlines"
+ ],
+ "business_day_roll": null,
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

@@ -1,0 +1,88 @@
+{
+ "note": "Later packs slot in by adding a JSON file with the same schema - no code changes. Every value starts PENDING until an official source is cited.",
+ "regions": [
+  {
+   "region": "Eastern EU",
+   "codes": [
+    "CZ",
+    "HU",
+    "SK",
+    "BG",
+    "HR",
+    "SI",
+    "LT",
+    "LV",
+    "EE"
+   ]
+  },
+  {
+   "region": "Rest of EU / EEA / CH",
+   "codes": [
+    "PT",
+    "GR",
+    "FI",
+    "LU",
+    "CY",
+    "MT",
+    "NO",
+    "IS",
+    "LI",
+    "CH"
+   ]
+  },
+  {
+   "region": "Australia & New Zealand",
+   "codes": [
+    "AU",
+    "NZ"
+   ]
+  },
+  {
+   "region": "Asia",
+   "codes": [
+    "SG",
+    "HK",
+    "JP",
+    "IN",
+    "CN",
+    "MY",
+    "ID",
+    "KR"
+   ]
+  },
+  {
+   "region": "Middle East",
+   "codes": [
+    "AE",
+    "SA",
+    "QA",
+    "BH",
+    "OM",
+    "KW"
+   ],
+   "note": "UAE e-invoicing and KSA ZATCA (FATOORA) to be researched from official sources."
+  },
+  {
+   "region": "South America",
+   "codes": [
+    "BR",
+    "MX",
+    "AR",
+    "CL",
+    "CO",
+    "PE"
+   ]
+  },
+  {
+   "region": "Africa",
+   "codes": [
+    "ZA",
+    "NG",
+    "KE",
+    "EG",
+    "MA",
+    "GH"
+   ]
+  }
+ ]
+}

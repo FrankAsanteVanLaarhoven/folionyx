@@ -1,0 +1,57 @@
+{
+ "code": "CA-ON",
+ "name": "Ontario",
+ "parent": "CA",
+ "level": "DATA",
+ "currency": "CAD",
+ "taxes": [
+  {
+   "id": "provincial_corporate_income_tax",
+   "name": "Ontario corporate income tax",
+   "rates": [
+    {
+     "value": 11.5,
+     "status": "CONFIRMED",
+     "source": "ca_rates",
+     "id": "higher",
+     "unit": "%"
+    },
+    {
+     "value": 2.2,
+     "status": "CONFIRMED",
+     "source": "ca_rates",
+     "id": "lower",
+     "unit": "%",
+     "from": "2026-07-01"
+    },
+    {
+     "value": 3.2,
+     "status": "CONFIRMED",
+     "source": "ca_rates",
+     "id": "lower_before_2026_07_01",
+     "unit": "%",
+     "to": "2026-06-30"
+    }
+   ]
+  },
+  {
+   "id": "hst",
+   "name": "HST (Ontario)",
+   "rates": [
+    {
+     "value": 13,
+     "status": "CONFIRMED",
+     "source": "ca_gst_rates",
+     "id": "hst",
+     "unit": "%"
+    }
+   ]
+  }
+ ],
+ "obligations": [],
+ "pending": [],
+ "business_day_roll": "next_business_day",
+ "business_day_roll_source": "ca_t2_file",
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

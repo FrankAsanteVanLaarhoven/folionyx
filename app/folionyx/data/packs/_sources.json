@@ -1,0 +1,688 @@
+{
+ "SOURCES#4": {
+  "n": 4,
+  "title": "Companies House - Preparing and filing Companies House accounts (size thresholds, deadlines)",
+  "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#7": {
+  "n": 7,
+  "title": "GOV.UK - VAT rates",
+  "url": "https://www.gov.uk/vat-rates",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#12": {
+  "n": 12,
+  "title": "GOV.UK - Accounts and tax returns for private limited companies",
+  "url": "https://www.gov.uk/prepare-file-annual-accounts-for-limited-company",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#13": {
+  "n": 13,
+  "title": "GOV.UK - Pay your Corporation Tax bill",
+  "url": "https://www.gov.uk/pay-corporation-tax",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#14": {
+  "n": 14,
+  "title": "GOV.UK - Confirmation statement",
+  "url": "https://www.gov.uk/running-a-limited-company/confirmation-statement",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#15": {
+  "n": 15,
+  "title": "Companies House accounts guidance - private 9 months, public 6 months",
+  "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#16": {
+  "n": 16,
+  "title": "SI 2008/410 Large and Medium-sized Companies Regulations",
+  "url": "https://www.legislation.gov.uk/uksi/2008/410",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#17": {
+  "n": 17,
+  "title": "SI 2008/409 Small Companies Regulations",
+  "url": "https://www.legislation.gov.uk/uksi/2008/409",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#18": {
+  "n": 18,
+  "title": "FRC - FRS 105",
+  "url": "https://www.frc.org.uk/",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#19": {
+  "n": 19,
+  "title": "IAS 1 Presentation of Financial Statements",
+  "url": "https://www.ifrs.org/",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#25": {
+  "n": 25,
+  "title": "GOV.UK - When to register for VAT (threshold 90,000 GBP); Sending a VAT Return",
+  "url": "https://www.gov.uk/vat-registration/when-to-register",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#26": {
+  "n": 26,
+  "title": "GOV.UK - Pay employers' PAYE (22nd electronic)",
+  "url": "https://www.gov.uk/pay-paye-tax",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#27": {
+  "n": 27,
+  "title": "GOV.UK - CIS contractor monthly returns (19th)",
+  "url": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/file-your-monthly-returns",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#28": {
+  "n": 28,
+  "title": "GOV.UK - CIS contractor: pay deductions to HMRC (22nd)",
+  "url": "https://www.gov.uk/what-you-must-do-as-a-cis-contractor/pay-deductions-to-hmrc",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#30": {
+  "n": 30,
+  "title": "GOV.UK - Self Assessment deadlines",
+  "url": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#32": {
+  "n": 32,
+  "title": "GOV.UK - Payments on account",
+  "url": "https://www.gov.uk/understand-self-assessment-bill/payments-on-account",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#33": {
+  "n": 33,
+  "title": "GOV.UK - Self Assessment penalties",
+  "url": "https://www.gov.uk/self-assessment-tax-returns/penalties",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#34": {
+  "n": 34,
+  "title": "GOV.UK - Payroll annual reporting (final FPS, P60 31 May, P11D 6 July)",
+  "url": "https://www.gov.uk/payroll-annual-reporting",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#35": {
+  "n": 35,
+  "title": "GOV.UK - Pay Class 1A NIC (22 July)",
+  "url": "https://www.gov.uk/pay-class-1a-national-insurance",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#37": {
+  "n": 37,
+  "title": "GOV.UK - Annual Investment Allowance (1 million GBP)",
+  "url": "https://www.gov.uk/capital-allowances/annual-investment-allowance",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "SOURCES#44": {
+  "n": 44,
+  "title": "HMRC Developer Hub - VAT (MTD) API",
+  "url": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/vat-api/1.0",
+  "accessed": "2026-11-29",
+  "how": "existing SOURCES.md entry"
+ },
+ "uk_vat_register": {
+  "n": 72,
+  "title": "GOV.UK - Register for VAT: when to register (over 90,000 GBP in the last 12 months - register within 30 days of the end of that month, effective the first day of the second month after; or expected to go over in the next 30 days - effective that date); deregistration below 88,000 GBP",
+  "url": "https://www.gov.uk/register-for-vat",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_ct_rates": {
+  "n": 73,
+  "title": "GOV.UK - Corporation Tax rates (25% main, 19% small profits) and Marginal Relief (50,000 / 250,000 GBP)",
+  "url": "https://www.gov.uk/guidance/corporation-tax-marginal-relief",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_ch_penalties": {
+  "n": 74,
+  "title": "Companies House - Late filing penalties (updated 16 January 2026)",
+  "url": "https://www.gov.uk/government/publications/late-filing-penalties-from-companies-house/late-filing-penalties",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_ct_penalties": {
+  "n": 75,
+  "title": "GOV.UK - Company Tax Returns: penalties for late filing (200 GBP, 200 GBP, 10%, 10%; 1,000 GBP if late 3 times in a row)",
+  "url": "https://www.gov.uk/company-tax-returns/penalties-for-late-filing",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_vat_late_sub": {
+  "n": 76,
+  "title": "HMRC - Penalty points and penalties if you submit your VAT Return late",
+  "url": "https://www.gov.uk/guidance/penalty-points-and-penalties-if-you-submit-your-vat-return-late",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_vat_late_pay": {
+  "n": 77,
+  "title": "HMRC - How late payment penalties work if you pay VAT late (3% day 15, 3% day 30, 10% a year from day 31)",
+  "url": "https://www.gov.uk/guidance/how-late-payment-penalties-work-if-you-pay-vat-late",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_paye_penalties": {
+  "n": 78,
+  "title": "HMRC - What happens if you do not report payroll information on time (100-400 GBP a month)",
+  "url": "https://www.gov.uk/guidance/what-happens-if-you-dont-report-payroll-information-on-time",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_eps": {
+  "n": 79,
+  "title": "GOV.UK - Running payroll: Employer Payment Summary by the 19th of the following tax month",
+  "url": "https://www.gov.uk/running-payroll/reporting-to-hmrc-eps",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_ca2006_registers": {
+  "n": 80,
+  "title": "Companies Act 2006 s113 (members), s162 (directors), s790M (PSC), s859P (charge instruments), s248 and s355 (minutes and resolutions, 10 years), s288 (written resolutions), s336 (public company AGM within 6 months), s399 (group accounts; small groups exempt); also s154, s168, s177, s182, s282, s283, s288, s297, s30, s307, s324, s337, s510 used in the company secretary templates",
+  "url": "https://www.legislation.gov.uk/ukpga/2006/46/contents",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_patent_box": {
+  "n": 81,
+  "title": "HMRC - Use the Patent Box to reduce your Corporation Tax (10%)",
+  "url": "https://www.gov.uk/guidance/corporation-tax-the-patent-box",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_rd_merged": {
+  "n": 82,
+  "title": "HMRC - R&D tax relief: the merged scheme (20% RDEC) and ERIS (186% deduction, 14.5% credit, 30% intensity) for periods beginning on or after 1 April 2024 (updated 8 January 2026)",
+  "url": "https://www.gov.uk/guidance/research-and-development-rd-tax-relief-the-merged-scheme-and-enhanced-rd-intensive-support",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_capital_allowances": {
+  "n": 83,
+  "title": "GOV.UK - Claim capital allowances: full expensing 100% / 50% special rate FYA from 1 April 2023; 40% FYA; cars excluded",
+  "url": "https://www.gov.uk/capital-allowances/first-year-allowances",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_emi": {
+  "n": 84,
+  "title": "GOV.UK - Enterprise Management Incentives (assets 120m GBP or less and fewer than 500 employees; 30m / 250 on or before 5 April 2026; 250,000 GBP per employee in 3 years)",
+  "url": "https://www.gov.uk/tax-employee-share-schemes/enterprise-management-incentives-emis",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_pension_aa": {
+  "n": 85,
+  "title": "GOV.UK - Pension annual allowance (60,000 GBP)",
+  "url": "https://www.gov.uk/tax-on-your-private-pension/annual-allowance",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_group_relief": {
+  "n": 86,
+  "title": "HMRC Company Taxation Manual CTM80105 - group relief structural outline (Part 5 CTA 2010)",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm80105",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_dotas": {
+  "n": 87,
+  "title": "HMRC - Disclosure of tax avoidance schemes overview (DOTAS / DASVOIT; updated 31 July 2026)",
+  "url": "https://www.gov.uk/guidance/disclosure-of-tax-avoidance-schemes-overview",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_gaar": {
+  "n": 88,
+  "title": "HMRC - Tax avoidance: General Anti-Abuse Rule (collection)",
+  "url": "https://www.gov.uk/government/collections/tax-avoidance-general-anti-abuse-rule",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "uk_einvoicing": {
+  "n": 89,
+  "title": "HM Treasury / HMRC - E-invoicing implementation roadmap (28 October 2026): VAT invoices issued and received as e-invoices from 1 April 2029 (announced at Budget 2025; legislation to follow)",
+  "url": "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "eurostat_gdp": {
+  "n": 90,
+  "title": "Eurostat - GDP and main components (nama_10_gdp), current prices, updated 27 November 2026",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "eu_vat_rates": {
+  "n": 91,
+  "title": "Your Europe (European Commission) - VAT rules and rates (last checked 13/07/2026)",
+  "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "eu_size": {
+  "n": 92,
+  "title": "Directive 2013/34/EU art. 3 as amended by Commission Delegated Directive (EU) 2023/2775 (OJ L 21.12.2023) - micro 450k/900k EUR, small 5m/10m EUR (member states may raise to 7.5m/15m), medium 25m/50m EUR; employees 10/50/250",
+  "url": "https://eur-lex.europa.eu/eli/dir_del/2023/2775/oj/eng",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "eu_vida": {
+  "n": 93,
+  "title": "European Commission DG TAXUD - VAT in the Digital Age (ViDA): adopted 11 March 2025, OJ 25 March 2025 (Directive (EU) 2025/516, Regulation 2025/517, Implementing Regulation 2025/518), in force 14 April 2025, platforms 1 July 2028, digital reporting 1 July 2030, domestic alignment by 1 January 2035",
+  "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "de_kstg": {
+  "n": 94,
+  "title": "KStG 23 (gesetze-im-internet.de) - 15% to 2027, 14/13/12/11% 2028-2031, 10% from 2032 (BGBl. I 2025 Nr. 161)",
+  "url": "https://www.gesetze-im-internet.de/kstg_1977/__23.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "de_einv": {
+  "n": 95,
+  "title": "BMF - FAQ E-Rechnung, Q11: transition to 31 Dec 2026 for all issuers; to end of 2027 for prior-year turnover up to 800,000 EUR and for EDI; receiving mandatory from 1 Jan 2025",
+  "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "fr_is": {
+  "n": 96,
+  "title": "impots.gouv.fr - Impot sur les societes: 25%; 15% up to 42,500 EUR where turnover is 10m EUR or less (conditions); CGI art. 219",
+  "url": "https://www.impots.gouv.fr/international-professionnel/impot-sur-les-societes",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "fr_einv": {
+  "n": 97,
+  "title": "impots.gouv.fr - Facturation electronique: calendrier (reception 1 Sep 2026; issue large/ETI 1 Sep 2026, PME/micro 1 Sep 2027)",
+  "url": "https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "it_ires": {
+  "n": 98,
+  "title": "Agenzia delle Entrate - IRES (updated 13/07/2026)",
+  "url": "https://www.agenziaentrate.gov.it/portale/imposta-sui-redditi-societa-ires/infogen-imposta-sui-redditi-societa-ires-imprese",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "it_sdi": {
+  "n": 99,
+  "title": "Agenzia delle Entrate - Fattura elettronica e corrispettivi telematici (SDI); updated technical specifications v1.10 usable from 11 January 2027",
+  "url": "https://www.agenziaentrate.gov.it/portale/aree-tematiche/fatturazione-elettronica",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "es_is": {
+  "n": 100,
+  "title": "AEAT - Impuesto sobre Sociedades: tipo impositivo (general 25%; micropymes 2026 19% to 50,000 EUR / 21% rest; ERD 23%; new entities 15%)",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/impuesto-sobre-sociedades/que-base-imponible-se-determina-sociedades/tipo-impositivo.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "es_einv": {
+  "n": 101,
+  "title": "AEAT - Factura electronica: calendario de implantacion (RD 238/2026): issue and receive from 6 Oct 2027 where VAT turnover exceeded 8m EUR; 6 Oct 2028 for the rest",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "es_verifactu": {
+  "n": 102,
+  "title": "AEAT - Sistemas Informaticos de Facturacion / VERI*FACTU: deadline moved by Real Decreto-ley 43/2026 of 24 November 2026 (updated 25/11/2026)",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "nl_vpb": {
+  "n": 103,
+  "title": "Belastingdienst - Tarieven vennootschapsbelasting (19% to 200,000 EUR; 25.8% above)",
+  "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/tarieven_vennootschapsbelasting",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "pl_cit": {
+  "n": 104,
+  "title": "podatki.gov.pl - Stawki i limity (updated 26.11.2026); art. 19 ustawy o CIT",
+  "url": "https://podatki.gov.pl/podatki-firmowe/cit/cit-klasyczny/stawki-i-limity",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "pl_ksef": {
+  "n": 105,
+  "title": "Ministerstwo Finansow - KSeF: zakres obowiazkowego KSeF (1 Feb 2026 over 200m PLN; 1 Apr 2026 others; 10,000 PLN monthly exemption to end of 2026)",
+  "url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "be_isoc": {
+  "n": 106,
+  "title": "SPF Finances - Declaration a l'impot des societes 2026 (form 121): normal rate; code 1754 reduced rate of 20% on the first 100,000 EUR (art. 215 CIR 92)",
+  "url": "https://finances.belgium.be/sites/default/files/downloads/121-declaration-isoc-2026.pdf",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "be_einv": {
+  "n": 107,
+  "title": "SPF Finances - eFacture: B2B structured e-invoicing from 1 January 2026",
+  "url": "https://efacture.belgium.be/",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "se_bolag": {
+  "n": 108,
+  "title": "Skatteverket - Aktiebolag: bolagsskatt 20.6%",
+  "url": "https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/aktiebolag.4.5c13cb6b1198121ee8580002546.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ie_ct": {
+  "n": 109,
+  "title": "Revenue - Corporation Tax: basis of charge (12.5% trading, 25% non-trading)",
+  "url": "https://www.revenue.ie/en/companies-and-charities/corporation-tax-for-companies/corporation-tax/basis-of-charge.aspx",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ie_einv": {
+  "n": 110,
+  "title": "Revenue - VAT Modernisation timeline (published 20 July 2026): Phase 1 November 2028, Phase 2 November 2029, Phase 3 July 2030",
+  "url": "https://www.revenue.ie/en/vat/vida-vat-modernisation/vat-modernisation-timeline.aspx",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "at_kost": {
+  "n": 111,
+  "title": "Unternehmensserviceportal (usp.gv.at) - Koerperschaftsteuer 23%",
+  "url": "https://www.usp.gv.at/themen/steuern-finanzen/koerperschaftsteuer-ueberblick.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "dk_sel": {
+  "n": 112,
+  "title": "Skattestyrelsen - Den juridiske vejledning C.D.10.1.2 Skatteprocenter: 22% (2026 level), hydrocarbon income 25% (SEL 17)",
+  "url": "https://info.skat.dk/data.aspx?oid=2049049",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ro_micro": {
+  "n": 113,
+  "title": "ANAF (AJFP Arges) - Comunicat impozit micro 2026: plafon 100,000 EUR; cota 1% (OUG 8/2026, Legea 227/2015)",
+  "url": "https://static.anaf.ro/static/30/Ploiesti/20260317144006_comunicat%20ajfp%20arges%20-%20impozit%20micro%202026%20site.pdf",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_irc11": {
+  "n": 114,
+  "title": "26 U.S.C. 11(b) - 21% corporate rate (Cornell LII)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/11",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_i1120": {
+  "n": 115,
+  "title": "IRS - Instructions for Form 1120 (15th day of 4th month; June 30 FYE 3rd month; weekend/holiday rolls to next business day)",
+  "url": "https://www.irs.gov/instructions/i1120",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_i1120s": {
+  "n": 116,
+  "title": "IRS - Instructions for Form 1120-S (15th day of 3rd month)",
+  "url": "https://www.irs.gov/instructions/i1120s",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_i1065": {
+  "n": 117,
+  "title": "IRS - Instructions for Form 1065 (15th day of 3rd month)",
+  "url": "https://www.irs.gov/instructions/i1065",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_i941": {
+  "n": 118,
+  "title": "IRS - Instructions for Form 941 (Apr 30, Jul 31, Oct 31, Jan 31)",
+  "url": "https://www.irs.gov/instructions/i941",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_i940": {
+  "n": 119,
+  "title": "IRS - Instructions for Form 940 (January 31)",
+  "url": "https://www.irs.gov/instructions/i940",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_i1099": {
+  "n": 120,
+  "title": "IRS - Instructions for Forms 1099-MISC and 1099-NEC (NEC Jan 31; MISC Feb 28 paper / Mar 31 electronic)",
+  "url": "https://www.irs.gov/instructions/i1099mec",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_6651": {
+  "n": 121,
+  "title": "26 U.S.C. 6651 - failure to file (5% a month, max 25%) and failure to pay (0.5% a month, max 25%)",
+  "url": "https://www.law.cornell.edu/uscode/text/26/6651",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_10k": {
+  "n": 122,
+  "title": "17 CFR 249.310 - Form 10-K: 60 / 75 / 90 days",
+  "url": "https://www.ecfr.gov/current/title-17/chapter-II/part-249/subpart-D/section-249.310",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_10q": {
+  "n": 123,
+  "title": "17 CFR 249.308a - Form 10-Q: 40 / 45 days, first three quarters",
+  "url": "https://www.ecfr.gov/current/title-17/chapter-II/part-249/subpart-D/section-249.308a",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_12b2": {
+  "n": 124,
+  "title": "17 CFR 240.12b-2 - accelerated (75m to under 700m USD public float) and large accelerated (700m USD or more) filer",
+  "url": "https://www.ecfr.gov/current/title-17/part-240/section-240.12b-2",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_sx401": {
+  "n": 125,
+  "title": "17 CFR 210.4-01(a)(1) - financial statements filed with the SEC not prepared under US GAAP are presumed misleading",
+  "url": "https://www.ecfr.gov/current/title-17/part-210/section-210.4-01",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_edgar_access": {
+  "n": 126,
+  "title": "SEC - Accessing EDGAR Data (declared User-Agent, 10 requests/second; updated 20 Nov 2026)",
+  "url": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_de_corp": {
+  "n": 127,
+  "title": "Delaware Division of Corporations - Pay taxes: annual report and franchise tax due March 1 (200 USD penalty plus 1.5% a month)",
+  "url": "https://corp.delaware.gov/paytaxes/",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_de_cit": {
+  "n": 128,
+  "title": "Delaware Division of Revenue - Corporate income tax FAQ (8.7%)",
+  "url": "https://revenue.delaware.gov/frequently-asked-questions/corporate-income-tax-faqs/",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_ca_ftb": {
+  "n": 129,
+  "title": "California FTB - Business tax rates (8.84%; banks 10.84%; S corp 1.5%; AMT 6.65%; last updated 09/24/2025)",
+  "url": "https://www.ftb.ca.gov/file/business/tax-rates.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_ca_min": {
+  "n": 130,
+  "title": "California FTB - Corporations: 800 USD minimum franchise tax",
+  "url": "https://www.ftb.ca.gov/file/business/types/corporations/index.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_ca_wayfair": {
+  "n": 131,
+  "title": "CDTFA - Wayfair implementation: 500,000 USD remote seller threshold (operative April 25, 2019)",
+  "url": "https://www.cdtfa.ca.gov/industry/wayfair.htm",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_ny_9a": {
+  "n": 132,
+  "title": "NY Department of Taxation and Finance - Article 9-A franchise tax (CT-3 due April 15 / within 3 1/2 months; next business day)",
+  "url": "https://www.tax.ny.gov/bus/ct/article9a.htm",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_ny_nexus": {
+  "n": 133,
+  "title": "NY Department of Taxation and Finance - Registration requirement for businesses with no physical presence (over 500,000 USD and over 100 sales in the preceding four sales tax quarters; South Dakota v. Wayfair; updated July 29, 2026)",
+  "url": "https://www.tax.ny.gov/pubs_and_bulls/publications/sales/nexus.htm",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_tx_franchise": {
+  "n": 134,
+  "title": "Texas Comptroller - Franchise tax (2026-2027: no tax due 2,650,000 USD; 0.375% retail/wholesale; 0.75% other; EZ 0.331% to 20m USD; due May 15)",
+  "url": "https://comptroller.texas.gov/taxes/franchise/",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "us_tx_remote": {
+  "n": 135,
+  "title": "Texas Comptroller - Remote sellers (500,000 USD safe harbor, preceding twelve calendar months)",
+  "url": "https://comptroller.texas.gov/taxes/sales/remote-sellers.php",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ca_rates": {
+  "n": 136,
+  "title": "CRA - Corporation tax rates (federal 15% / 9%; provincial lower and higher rates)",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ca_ab": {
+  "n": 137,
+  "title": "Alberta - Tax, levy and prescribed interest rates (8% general, 2% small business, 500,000 CAD limit)",
+  "url": "https://www.alberta.ca/about-tax-levy-rates-prescribed-interest-rates",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ca_qc": {
+  "n": 138,
+  "title": "Quebec Ministere des Finances - Information bulletin 2026-3 (29 April 2026): SBD rate 3.2% to 2.2%; general rate 11.5%",
+  "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/EN/BULEN_2026-3.pdf",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ca_t2_file": {
+  "n": 139,
+  "title": "CRA - When to file your corporation income tax return (six months; next business day)",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/when-file-your-corporation-income-tax-return.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ca_balance": {
+  "n": 140,
+  "title": "CRA - Balance-due day (two months; three months for qualifying CCPCs; ITA 157(1)(b))",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-your-balance-corporation-tax/balance-day.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ca_gst_rates": {
+  "n": 141,
+  "title": "CRA - GST/HST calculator (and rates)",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ca_gst_register": {
+  "n": 142,
+  "title": "CRA - When to register for and start charging the GST/HST (small supplier 30,000 CAD)",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ca_info_returns": {
+  "n": 143,
+  "title": "CRA - When to file information returns (T4 last day of February; late-filing penalties)",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/file-information-returns-slip-summaries/when-to-file.html",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "ca_bc_pst": {
+  "n": 144,
+  "title": "Government of British Columbia - PST (7%)",
+  "url": "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "news_govuk_atom": {
+  "n": 145,
+  "title": "GOV.UK - organisation Atom feeds (HMRC, Companies House) and search Atom feeds",
+  "url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "news_ec_press": {
+  "n": 146,
+  "title": "European Commission Press Corner RSS",
+  "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "news_eurlex_rss": {
+  "n": 147,
+  "title": "EUR-Lex RSS: legislative acts adopted (rssId=162)",
+  "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=162",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ },
+ "news_imf_media": {
+  "n": 148,
+  "title": "IMF Media Center RSS (press briefings and news; fetched 29 November 2026)",
+  "url": "https://mediacenter.imf.org/rss",
+  "accessed": "2026-11-29",
+  "how": "fetched"
+ }
+}

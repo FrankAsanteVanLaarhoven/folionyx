@@ -1,0 +1,37 @@
+{
+ "code": "CA-AB",
+ "name": "Alberta",
+ "parent": "CA",
+ "level": "DATA",
+ "currency": "CAD",
+ "taxes": [
+  {
+   "id": "provincial_corporate_income_tax",
+   "name": "Alberta corporate income tax",
+   "rates": [
+    {
+     "value": 8,
+     "status": "CONFIRMED",
+     "source": "ca_ab",
+     "id": "general",
+     "unit": "%"
+    },
+    {
+     "value": 2,
+     "status": "CONFIRMED",
+     "source": "ca_ab",
+     "id": "small_business",
+     "unit": "%"
+    }
+   ]
+  }
+ ],
+ "obligations": [],
+ "pending": [
+  "Alberta AT1 return dates"
+ ],
+ "business_day_roll": "next_business_day",
+ "business_day_roll_source": "ca_t2_file",
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

@@ -104,8 +104,8 @@ class Flow(ApiCase):
             self.post("payroll/run", dict(q, period=2, pay_date="2027-05-31", override_ref=ref))
         st, r = self.post("payroll/run", dict(q, period=1, pay_date="2027-04-30", frequency="weekly"))
         self.assertEqual(st, 201, r)                                     # weekly needs no PENDING item
-        with self.assertRaises(api.ApiError):                            # no 2027-28 RTI schema yet
-            self.post("rti/fps", {"run_id": r["run_id"]})
+        st, x = self.post("rti/fps", {"run_id": r["run_id"]})              # 2027-28 RTI schema (RIM 2028 v2.0) now bundled
+        self.assertTrue(x["validation"]["ok"], x["validation"])
 
     def test_calc_preview_needs_explicit_values_and_rates_route(self):
         st, r = self.post("payroll/calc", {"employee": EMP, "gross": "3000", "pay_date": "2027-04-30", "frequency": "monthly"})

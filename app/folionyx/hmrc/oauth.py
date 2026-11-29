@@ -39,6 +39,26 @@ def _client_secret():
     return s
 
 
+def redirect_uri(port):
+    """The OAuth redirect URI. HMRC needs an exact match with a URI registered on the Developer Hub application, so
+    HMRC_REDIRECT_URI (if set) wins; otherwise http://localhost:<port>/oauth/hmrc/callback (port 8080 by default)."""
+    return os.environ.get("HMRC_REDIRECT_URI") or "http://localhost:%d/oauth/hmrc/callback" % port
+
+
+def _token_error(r):
+    try:
+        err = (r.json() or {}).get("error") or ""
+    except Exception:
+        err = ""
+    hint = ""
+    if err == "invalid_client":
+        hint = (" - HMRC rejected the client ID / secret pair. Check HMRC_CLIENT_ID is the app's Client ID and HMRC_CLIENT_SECRET is a"
+                " secret generated on the app's 'Client secrets' page (not the Application ID), both from the SANDBOX app.")
+    elif err == "invalid_scope":
+        hint = " - the application is not subscribed to an API that grants this scope."
+    return "%s%s%s" % (r.status, (" " + err) if err else "", hint)
+
+
 def authorize_url(client, scope, redirect_uri):
     verifier = base64.urlsafe_b64encode(secrets.token_bytes(48)).rstrip(b"=").decode()
     challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
@@ -62,7 +82,7 @@ def exchange(code, state, transport=None):
     r = (transport or UrllibTransport()).request("POST", env()[1]["api"] + "/oauth/token",
                                                  {"Content-Type": "application/x-www-form-urlencoded", "Accept": "application/json"}, body)
     if r.status != 200:
-        raise NotAuthorised("HMRC token exchange failed (%s): %s" % (r.status, r.text[:300]))
+        raise NotAuthorised("HMRC token exchange failed (%s)" % _token_error(r))
     tok = r.json()
     tok["obtained"] = time.time()
     tok["scope_requested"] = p["scope"]
@@ -91,6 +111,12 @@ def access_token(client, scope, transport=None):
     key = (client, scope)
     with _lock:
         tok = _tokens.get(key)
+        if not tok:   # one sign-in can grant several scopes ("read:vat write:vat"); use any token whose scopes cover this one
+            want = set(scope.split())
+            for (c, sc), t in _tokens.items():
+                if c == client and want <= set(sc.split()):
+                    key, tok = (c, sc), t
+                    break
     if not tok:
         raise NotAuthorised("Not signed in to HMRC for %s. Use 'Connect to HMRC' first." % scope)
     if time.time() > tok["obtained"] + int(tok.get("expires_in", 14400)) - 60:
@@ -104,7 +130,7 @@ def application_token(transport=None, scope=""):
     r = (transport or UrllibTransport()).request("POST", env()[1]["api"] + "/oauth/token",
                                                  {"Content-Type": "application/x-www-form-urlencoded"}, body)
     if r.status != 200:
-        raise NotAuthorised("Could not get an application token (%s)" % r.status)
+        raise NotAuthorised("Could not get an application token (%s)" % _token_error(r))
     return r.json()["access_token"]
 
 

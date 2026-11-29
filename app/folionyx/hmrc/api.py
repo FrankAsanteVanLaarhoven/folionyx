@@ -4,11 +4,13 @@ VAT (MTD) API 1.0             Accept: application/vnd.hmrc.1.0+json   scopes rea
   GET  /organisations/vat/{vrn}/obligations?from&to[&status=O|F]
   POST /organisations/vat/{vrn}/returns
   GET  /organisations/vat/{vrn}/returns/{periodKey}
+  GET  /organisations/vat/{vrn}/liabilities?from&to   GET /organisations/vat/{vrn}/payments?from&to
 Obligations (MTD) API 3.0     Accept: application/vnd.hmrc.3.0+json   scope read:self-assessment
   GET  /obligations/details/{nino}/income-and-expenditure?typeOfBusiness&businessId&fromDate&toDate&status
 Self Employment Business 5.0  Accept: application/vnd.hmrc.5.0+json   scopes read/write:self-assessment
   PUT  /individuals/business/self-employment/{nino}/{businessId}/cumulative/{taxYear}   (tax years from 2025-26)
-Test Fraud Prevention Headers 1.0 (sandbox): GET /test/fraud-prevention-headers/validate
+Test Fraud Prevention Headers 1.0 (sandbox, application-restricted): GET /test/fraud-prevention-headers/validate
+  GET /test/fraud-prevention-headers/{api}/validation-feedback?connectionMethod=DESKTOP_APP_DIRECT  (feedback on the last real request per endpoint)
 """
 import json
 import re
@@ -46,7 +48,7 @@ class Client:
         data = r.json() if r.body else {}
         if r.status >= 400:
             raise HmrcError(r.status, data)
-        return {"status": r.status, "data": data, "correlation_id": r.headers.get("X-CorrelationId") or r.headers.get("x-correlationid")}
+        return {"status": r.status, "data": data, "correlation_id": next((v for k, v in r.headers.items() if k.lower() in ("x-correlationid", "x-correlation-id")), None)}
 
     # --- VAT
     def vat_obligations(self, vrn, date_from, date_to, status=None):
@@ -64,6 +66,16 @@ class Client:
 
     def vat_view(self, vrn, period_key):
         return self._call("GET", "/organisations/vat/%s/returns/%s" % (vrn, period_key), "read:vat", "1.0")
+
+    def vat_liabilities(self, vrn, date_from, date_to):
+        if not VRN_RE.match(vrn or ""):
+            raise ValueError("VRN must be 9 digits")
+        return self._call("GET", "/organisations/vat/%s/liabilities?%s" % (vrn, urlencode({"from": date_from, "to": date_to})), "read:vat", "1.0")
+
+    def vat_payments(self, vrn, date_from, date_to):
+        if not VRN_RE.match(vrn or ""):
+            raise ValueError("VRN must be 9 digits")
+        return self._call("GET", "/organisations/vat/%s/payments?%s" % (vrn, urlencode({"from": date_from, "to": date_to})), "read:vat", "1.0")
 
     # --- MTD Income Tax
     def itsa_obligations(self, nino, type_of_business=None, business_id=None, date_from=None, date_to=None, status=None):

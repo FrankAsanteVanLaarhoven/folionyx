@@ -32,6 +32,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from folionyx import __version__ as ENGINE_VERSION  # noqa: E402
 from folionyx import api as engine  # noqa: E402
 from folionyx.ledger import LedgerError  # noqa: E402
+from folionyx import auth as _auth  # noqa: E402
+from folionyx.auth import web as auth_web  # noqa: E402
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(APP_DIR)  # the ledgerlead folder
@@ -49,6 +51,8 @@ MAX_FILE = 2 * 1024 * 1024
 MAX_POST = 65536
 MAX_UPLOAD = 8 * 1024 * 1024      # bank statements and Xero / QuickBooks CSV exports
 ALLOWED_HOSTS = {"localhost", "127.0.0.1", "[::1]"}
+PRIVATE_DIR = os.path.join(APP_DIR, "data", "private")   # users, sealed TOTP secrets, auth key: never served, synced or zipped
+AUTH = _auth.AuthStore(PRIVATE_DIR)
 
 
 def html_escape(s):
@@ -61,6 +65,9 @@ def safe_path(rel):
     full = os.path.realpath(os.path.join(ROOT, rel))
     root = os.path.realpath(ROOT)
     if full != root and not full.startswith(root + os.sep):
+        return None
+    priv = os.path.realpath(PRIVATE_DIR)
+    if full == priv or full.startswith(priv + os.sep):
         return None
     return full
 
@@ -133,7 +140,16 @@ def copy_template(src, dst):
             shutil.copyfile(os.path.join(dirpath, fn), os.path.join(target, fn))
 
 
-def create_client(name, template_key):
+def create_client(name, template_key, entity=None):
+    """entity (optional): {country, subdivision, legal_form, size_tier, listed, group, year_end, incorporated, flags, ...}
+    validated against the jurisdiction packs; the folder template follows the legal form."""
+    if entity:
+        from folionyx import jurisdictions
+        try:
+            entity = jurisdictions.validate_entity(entity)
+        except ValueError as exc:
+            return 400, {"error": str(exc)}
+        template_key = entity["template"]
     if template_key not in TEMPLATES:
         return 400, {"error": "Unknown template. Use 'company' or 'individual'."}
     name = (name or "").strip()
@@ -160,6 +176,8 @@ def create_client(name, template_key):
         "created": datetime.datetime.now().replace(microsecond=0).isoformat(),
         "created_by": NAME + " UI",
     }
+    if entity:
+        meta["entity"] = entity
     with open(os.path.join(dst, "CLIENT.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, indent=2)
     # Rewrite the template's top README heading so the folder is clearly this client's
@@ -185,7 +203,7 @@ class Handler(BaseHTTPRequestHandler):
         host = (self.headers.get("Host") or "").rsplit(":", 1)[0].lower()
         return host in ALLOWED_HOSTS
 
-    def _send(self, code, body, ctype="application/json; charset=utf-8"):
+    def _send(self, code, body, ctype="application/json; charset=utf-8", cookie=None):
         if isinstance(body, (dict, list)):
             body = json.dumps(body).encode("utf-8")
         elif isinstance(body, str):
@@ -197,6 +215,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("Referrer-Policy", "no-referrer")
         self.send_header("Content-Security-Policy", "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:")
+        if cookie:
+            self.send_header("Set-Cookie", cookie)
         self.end_headers()
         if self.command != "HEAD":
             self.wfile.write(body)
@@ -222,6 +242,12 @@ class Handler(BaseHTTPRequestHandler):
         u = urlparse(self.path)
         q = parse_qs(u.query)
         p = u.path
+        token = auth_web.cookie_token(self.headers.get("Cookie"))
+        sess, err = auth_web.gate(AUTH, "GET", p, token)
+        if err:
+            return self._send(err[0], {"error": err[1], "auth": True})
+        if p == "/api/auth/status":
+            return self._send(200, auth_web.status(AUTH, token))
         if p in ("/", "/index.html"):
             return self._static("index.html")
         if p.startswith("/static/"):
@@ -265,7 +291,7 @@ class Handler(BaseHTTPRequestHandler):
                     '<body style="font-family:sans-serif;padding:40px"><h2>%s</h2><p>%s</p><p><a href="/#/vat">Back to Folionyx</a></p>'
                     % ("Connected" if ok else "Not connected", html_escape(msg)))
             return self._send(200 if ok else 400, page, "text/html; charset=utf-8")
-        if p == "/api/engine/status" or p.startswith("/api/c/"):
+        if p == "/api/engine/status" or p.startswith(("/api/c/", "/api/packs", "/api/news", "/api/compliance")):
             return self._engine(lambda: engine.get(ARCHIVE, p, q, self.server.server_address[1]))
         return self._send(404, {"error": "Not found"})
 
@@ -307,14 +333,25 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError("object expected")
         except (ValueError, TypeError):
             return self._send(400, {"error": "Invalid JSON"})
-        if u.path == "/api/demo" or u.path.startswith("/api/c/"):
+        token = auth_web.cookie_token(self.headers.get("Cookie"))
+        if u.path.startswith("/api/auth/"):
+            code, body, cookie = auth_web.handle(AUTH, u.path, data, token)
+            return self._send(code, body, cookie=cookie)
+        sess, err = auth_web.gate(AUTH, "POST", u.path, token)
+        if err:
+            return self._send(err[0], {"error": err[1], "auth": True})
+        data.pop("_auth", None)                       # identity and MFA facts come from the session, never from the browser
+        if sess:
+            data["_auth"] = auth_web.engine_identity(sess)
+            data["who"] = sess["user"]["display_name"]
+        if u.path == "/api/demo" or u.path.startswith(("/api/c/", "/api/news")):
             return self._engine(lambda: engine.post(ARCHIVE, u.path, data, self.server.server_address[1],
                                                     os.path.join(ARCHIVE, TEMPLATES["company"])))
         if u.path == "/api/clients":
             if data.get("confirm") is not True:
                 return self._send(400, {"error": "Confirmation required."})
             try:
-                code, body = create_client(data.get("name"), data.get("template", "company"))
+                code, body = create_client(data.get("name"), data.get("template", "company"), data.get("entity"))
             except Exception as exc:  # keep the UI informed instead of dropping the connection
                 code, body = 500, {"error": "Unexpected error: %s" % exc}
             return self._send(code, body)
@@ -352,6 +389,11 @@ def main():
     print("Open %s in your browser. Press Ctrl+C to stop." % url, flush=True)
     if args.open:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+    from folionyx import news as _news
+    from folionyx.transport import UrllibTransport
+    mins = _news.start_auto_refresh(ARCHIVE, UrllibTransport)
+    if mins:
+        print("News: refreshing enabled feeds every %d minutes (FOLIONYX_NEWS_AUTO_REFRESH_MINUTES)." % mins, flush=True)
     try:
         httpd.serve_forever()
     except KeyboardInterrupt:

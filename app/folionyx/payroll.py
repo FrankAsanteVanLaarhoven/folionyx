@@ -107,7 +107,8 @@ RATES_2027_28 = {
     "ssp_weekly": D("127.55"), "ssp_pct_awe": D("0.80"),
     "smp_weekly": D("201.11"), "smp_pct_awe": D("0.90"),
     "nmw": NMW_ALL,
-    "class1a": D("0.15"),          # used by hmrc/p11d.py; not by the pay-run calculation
+    "class1a": D("0.15"),          # P11D(b) and real-time Class 1A on payrolled benefits (FPS 2027-28)
+    "rti_schema": "RTI RIM 2028 v2.0 (FullPaymentSubmission-2028-v2-0 / EmployerPaymentSummary-2028-v2-0)",
 }
 _OOTLAR = "Budget 2026 OOTLAR Annex A (GOV.UK, 28 Oct 2026, updated 5 Nov 2026)"
 _DWP = "DWP 'Benefit and pension rates 2027 to 2028' (GOV.UK, 11 Nov 2026)"
@@ -140,7 +141,7 @@ STATUS = {
         "nmw": ("CONFIRMED", "GOV.UK NMW/NLW rates from 1 April 2027 (GBP 13.21 / 11.27 / 8.31 / 8.31)"),
         "class1a": ("ANNOUNCED", _OOTLAR + " (follows the 15% secondary rate)"),
         "apprenticeship_levy": ("PENDING", "Not in the engine; check before 2027/28 EPS"),
-        "rti_schema": ("PENDING", "HMRC RTI 2027-28 schemas: FPS/EPS for 2027/28 are blocked until bundled"),
+        "rti_schema": ("CONFIRMED", "HMRC RTI RIM 2028 v2.0 (FPS/EPS 27-28/2), GOV.UK RTI 2027 to 2028 technical specifications, updated 6 Oct 2026"),
         "paye_routines": ("PENDING", "HMRC 'Specification for PAYE Tax Table Routines' for 2027/28 not yet published"),
     },
 }
@@ -362,7 +363,7 @@ def _flat_rate(code):
     return bands[idx][1]
 
 
-def paye(code_str, pay, freq, period, pay_to_date_prev=D(0), tax_to_date_prev=D(0), week1month1=False):
+def paye(code_str, pay, freq, period, pay_to_date_prev=D(0), tax_to_date_prev=D(0), week1month1=False, limit_base=None):
     """Tax for this period. pay / *_prev are Decimal pounds. Returns dict with tax (positive = deduction, negative = refund)."""
     code = parse_code(code_str, week1month1)
     per = PERIODS[freq]
@@ -388,12 +389,13 @@ def paye(code_str, pay, freq, period, pay_to_date_prev=D(0), tax_to_date_prev=D(
             ln = _tax_on(tn, code["region"], n, per).quantize(D("0.01"), rounding=ROUND_FLOOR)
     tax = ln - prev_tax
     limited = False
-    if tax > 0 and pay > 0:
-        limit = (pay * R()["max_rate"]).quantize(D("0.01"), rounding=ROUND_FLOOR)
+    base = pay if limit_base is None else D(limit_base)   # overriding limit: 50% of cash pay (payrolled benefits excluded)
+    if tax > 0 and base > 0:
+        limit = (base * R()["max_rate"]).quantize(D("0.01"), rounding=ROUND_FLOOR)
         if tax > limit:
             tax, limited = limit, True
             ln = prev_tax + limit
-    if pay <= 0 and tax > 0:
+    if base <= 0 and tax > 0:
         tax, ln = D(0), prev_tax
     return {"code": code_str, "tax": tax, "tax_to_date": ln if not code["w1m1"] else D(tax_to_date_prev) + tax,
             "taxable_to_date": tn, "free_pay": free if code["kind"] != "K" else -free, "limited": limited, "w1m1": code["w1m1"]}
@@ -519,7 +521,7 @@ def nmw_check(gross_pay, hours, dob, on_date, apprentice_first_year=False):
 
 
 # ------------------------------------------------------------------ one employee, one period
-def calculate(emp, period, gross, ytd, freq="monthly", pay_date=None, hours=None, ssp_days=0, awe=None, smp=D(0), extra_deductions=D(0)):
+def calculate(emp, period, gross, ytd, freq="monthly", pay_date=None, hours=None, ssp_days=0, awe=None, smp=D(0), extra_deductions=D(0), benefits=None):
     """emp: employees row (dict). ytd: {'pay','tax','ee_nic','er_nic'} Decimals for earlier periods this tax year."""
     gross = D(gross)
     ssp_amt = ssp(awe, ssp_days)["amount"] if ssp_days and awe is not None else D(0)
@@ -530,8 +532,11 @@ def calculate(emp, period, gross, ytd, freq="monthly", pay_date=None, hours=None
     enrolled = (emp.get("ae_status") or "enrolled") in ("enrolled", "opted_in")
     if not enrolled:
         pension.update({"employee_gross": D(0), "employee_deducted": D(0), "employer": D(0)})
-    taxable = total_pay - (pension["employee_gross"] if pension["scheme"] == "net_pay" else D(0))
-    t = paye(emp["tax_code"], taxable, freq, period, D(ytd.get("taxable_pay", ytd.get("pay", 0))), D(ytd.get("tax", 0)), bool(emp.get("week1month1")))
+    cash_taxable = total_pay - (pension["employee_gross"] if pension["scheme"] == "net_pay" else D(0))
+    pb = payrolled_benefits(benefits, ytd)
+    taxable = cash_taxable + pb["total"]          # payrolled benefits are taxed through PAYE but are not NICable earnings
+    t = paye(emp["tax_code"], taxable, freq, period, D(ytd.get("taxable_pay", ytd.get("pay", 0))), D(ytd.get("tax", 0)), bool(emp.get("week1month1")),
+             limit_base=cash_taxable)
     if emp.get("director"):
         n = nic_director_annual(emp["ni_letter"], D(ytd.get("pay", 0)) + total_pay, D(ytd.get("ee_nic", 0)), D(ytd.get("er_nic", 0)))
     else:
@@ -551,11 +556,51 @@ def calculate(emp, period, gross, ytd, freq="monthly", pay_date=None, hours=None
         "ee_nic": n["employee"], "er_nic": n["employer"], "nic_bands": n.get("bands"), "nic_bands_ytd": bands_ytd, "hours": hours, "student_loan": sl, "postgrad_loan": pgl,
         "pension_ee": pension["employee_deducted"], "pension_ee_gross": pension["employee_gross"], "pension_er": pension["employer"],
         "ae_status": pension["status"], "other_deductions": D(extra_deductions), "net_pay": net, "nmw": nmw,
+        "pbik": pb["period"], "pbik_ytd": pb["ytd"], "pbik_total": pb["total"], "pbik_cars": pb["cars"], "medical_cost": pb["medical_cost"],
+        "class1a_pbik": pb["class1a"], "class1a_pbik_ytd": pb["class1a_ytd"],
         "ytd": {"pay": D(ytd.get("pay", 0)) + total_pay, "taxable_pay": D(ytd.get("taxable_pay", ytd.get("pay", 0))) + taxable,
                 "tax": D(ytd.get("tax", 0)) + t["tax"], "ee_nic": D(ytd.get("ee_nic", 0)) + n["employee"],
                 "er_nic": D(ytd.get("er_nic", 0)) + n["employer"], "student_loan": D(ytd.get("student_loan", 0)) + sl,
-                "postgrad_loan": D(ytd.get("postgrad_loan", 0)) + pgl},
+                "postgrad_loan": D(ytd.get("postgrad_loan", 0)) + pgl, "pbik_total": D(ytd.get("pbik_total", 0)) + pb["total"]},
     }
+
+
+# ------------------------------------------------------------------ payrolled benefits in kind (PBiK)
+PBIK_KEYS = ("car", "car_fuel", "van", "van_fuel", "medical", "other")
+MANDATED_FROM = {"car": "2027-28", "car_fuel": "2027-28", "van": "2027-28", "van_fuel": "2027-28", "medical": "2027-28", "other": "2028-29"}
+CAR_REQUIRED = ("make", "first_registered", "co2", "fuel", "price", "available_from", "cash_equivalent")
+
+
+def payrolled_benefits(benefits, ytd):
+    """benefits: {car, car_fuel, van, van_fuel, medical, other: period cash equivalent (pounds); cars: [car data]; medical_cost}.
+    Mandatory payrolling from 6 April 2027 for cars, car fuel, vans, van fuel and medical (GOV.UK 'Prepare for mandatory payrolling
+    of benefits in kind'; RTI data item guide 2027-28 v1.1 items 255-355). Taxed via PAYE; Class 1A NICs (employer) in real time
+    from 2027-28 at the Class 1A rate; for 2026-27 voluntary payrolling, Class 1A stays on the P11D(b)."""
+    b = benefits or {}
+    prev = (ytd or {}).get("pbik") or {}
+    period, ytd_out = {}, {}
+    for k in PBIK_KEYS:
+        v = D(str(b.get(k) or 0))
+        if v < 0 and D(prev.get(k, 0)) + v < 0:
+            raise LedgerError("Payrolled %s adjustment would make the year-to-date figure negative" % k)
+        period[k] = v
+        ytd_out[k] = D(prev.get(k, 0)) + v
+    total = sum(period.values(), D(0))
+    cars = []
+    for c in b.get("cars") or []:
+        miss = [f for f in CAR_REQUIRED if c.get(f) in (None, "")]
+        if miss:
+            raise LedgerError("Payrolled car data is missing: %s (RTI data items 256-271)" % ", ".join(miss))
+        cars.append(c)
+    if (period["car"] or period["car_fuel"]) and not cars:
+        raise LedgerError("Payrolled car benefit needs the car data (make, first registered, CO2, fuel type, list price, available from, cash equivalent)")
+    class1a = class1a_ytd = D(0)
+    if R()["tax_year"] >= "2027-28":
+        rate = R()["class1a"]
+        class1a_ytd = r2_half_down(sum(ytd_out.values(), D(0)) * rate)
+        class1a = class1a_ytd - D(str((ytd or {}).get("class1a_pbik", 0)))
+    return {"period": period, "ytd": ytd_out, "total": total, "cars": cars, "medical_cost": D(str(b.get("medical_cost") or 0)),
+            "class1a": class1a, "class1a_ytd": class1a_ytd}
 
 
 def _jsonable(o):
@@ -609,6 +654,12 @@ def _ytd(led, emp_id, tax_year, freq, before_period):
         for k in ("total_pay", "taxable_pay", "tax", "ee_nic", "er_nic", "student_loan", "postgrad_loan"):
             key = "pay" if k == "total_pay" else k
             ytd[key] = ytd.get(key, D(0)) + D(d[k])
+        for k, v in (d.get("pbik") or {}).items():
+            pb = ytd.setdefault("pbik", {})
+            pb[k] = pb.get(k, D(0)) + D(v)
+        if d.get("class1a_pbik") is not None:
+            ytd["class1a_pbik"] = ytd.get("class1a_pbik", D(0)) + D(d["class1a_pbik"])
+        ytd["pbik_total"] = ytd.get("pbik_total", D(0)) + D(d.get("pbik_total") or 0)
         if d.get("nic_bands"):
             nb = ytd.setdefault("nic_bands", {})
             for k, v in d["nic_bands"].items():
@@ -668,7 +719,7 @@ def _run_payroll(led, period_no, pay_date, items, who, source_document, freq, ta
                     raise LedgerError("Give gross pay or hours for %s %s" % (emp["forename"], emp["surname"]))
             res = calculate(emp, int(period_no), D(str(gross)), _ytd(led, emp["id"], tax_year, freq, int(period_no)), freq, pay_date,
                             hours=it.get("hours"), ssp_days=int(it.get("ssp_days") or 0), awe=D(str(it["awe"])) if it.get("awe") else None,
-                            smp=D(str(it.get("smp") or 0)), extra_deductions=D(str(it.get("deductions") or 0)))
+                            smp=D(str(it.get("smp") or 0)), extra_deductions=D(str(it.get("deductions") or 0)), benefits=it.get("benefits"))
             c.execute("INSERT INTO payslips(pay_run_id, employee_id, data) VALUES (?,?,?)", (run_id, emp["id"], json.dumps(_jsonable(res))))
             slips.append(res)
         _db.audit(c, who, "run_payroll", "pay_runs", run_id, {"period": period_no, "employees": len(slips), "tax_year": tax_year,
@@ -689,7 +740,8 @@ def pay_run(led, run_id):
                        led.conn.execute("SELECT * FROM payslips WHERE pay_run_id=? ORDER BY id", (run_id,))]
     tot = {}
     for s in out["payslips"]:
-        for k in ("total_pay", "tax", "ee_nic", "er_nic", "student_loan", "postgrad_loan", "pension_ee", "pension_er", "net_pay", "other_deductions", "ssp", "smp"):
+        for k in ("total_pay", "tax", "ee_nic", "er_nic", "student_loan", "postgrad_loan", "pension_ee", "pension_er", "net_pay", "other_deductions", "ssp", "smp",
+                  "pbik_total", "class1a_pbik"):
             tot[k] = str(D(tot.get(k, "0")) + D(s.get(k, "0")))
     out["totals"] = tot
     return out
@@ -708,13 +760,16 @@ def post_pay_run(led, run_id, who):
     if run["status"] == "posted":
         raise LedgerError("This pay run is already posted")
     t = {k: int((D(v) * 100).quantize(D("1"))) for k, v in run["totals"].items()}
-    paye_total = t["tax"] + t["ee_nic"] + t["er_nic"] + t["student_loan"] + t["postgrad_loan"]
+    c1a = t.get("class1a_pbik", 0)
+    paye_total = t["tax"] + t["ee_nic"] + t["er_nic"] + t["student_loan"] + t["postgrad_loan"] + c1a
     lines = [{"account": SYS["wages"][0], "amount": t["total_pay"], "description": "Gross pay incl. statutory payments"},
              {"account": SYS["er_nic"][0], "amount": t["er_nic"], "description": "Employer Class 1 NIC"},
              {"account": SYS["er_pension"][0], "amount": t["pension_er"], "description": "Employer pension contributions"},
+             {"account": SYS["er_nic"][0], "amount": c1a, "description": "Employer Class 1A NIC on payrolled benefits (real time)"},
              {"account": SYS["paye"][0], "amount": -paye_total, "description": "PAYE, NIC and loan deductions due to HMRC"},
              {"account": SYS["pension"][0], "amount": -(t["pension_ee"] + t["pension_er"]), "description": "Pension contributions due"},
              {"account": SYS["net_wages"][0], "amount": -t["net_pay"], "description": "Net pay due to employees"}]
+    lines = [l for l in lines if l["amount"] or l["description"].startswith("Gross")]
     if t["other_deductions"]:
         lines.append({"account": "2240" if led.account("2240") else SYS["net_wages"][0], "amount": -t["other_deductions"], "description": "Other deductions"})
     c = led.conn

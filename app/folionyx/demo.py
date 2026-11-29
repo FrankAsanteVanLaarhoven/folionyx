@@ -56,7 +56,11 @@ def build(archive_dir, template_dir=None):
             os.makedirs(dst)
     meta = {"name": NAME, "slug": SLUG, "template": "company", "demo": True,
             "created": datetime.datetime.now().replace(microsecond=0).isoformat(), "created_by": "Folionyx demo builder",
-            "note": "EXAMPLE data only. Not a real client. Delete the folder archive/%s to remove it." % SLUG}
+            "note": "EXAMPLE data only. Not a real client. Delete the folder archive/%s to remove it." % SLUG,
+            "entity": {"country": "GB", "subdivision": None, "legal_form": "ltd", "legal_form_name": "Private company limited by shares", "kind": "company",
+                       "size_tier": "micro", "listed": False, "group": {"role": "standalone", "parent": None, "members": []}, "year_end": "03-31",
+                       "incorporated": "2026-04-01", "flags": {"vat_registered": True, "employer": True, "cis_contractor": False, "pays_contractors": False,
+                       "ccpc_sbd_3_months": False}, "pack_level": "FULL", "vat_stagger": 1, "template": "company", "example": "EXAMPLE entity details"}}
     with open(os.path.join(dst, "CLIENT.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, indent=2)
     with open(os.path.join(dst, "EXAMPLE-DATA-README.md"), "w", encoding="utf-8") as f:
@@ -87,6 +91,9 @@ def build(archive_dir, template_dir=None):
             {"account": "1200", "debit": "100.00"}, {"account": "3000", "credit": "100.00"}], inc, WHO)
         led.post_journal("2026-04-03", "EXAMPLE director loan to company", [
             {"account": "1200", "debit": "5000.00"}, {"account": "2110", "credit": "5000.00", "description": "EXAMPLE Director One loan account"}], inc, WHO)
+        from . import cosec
+        cosec.add(led.conn, "members", {"name": "EXAMPLE Director One", "shares": 100, "entered": "2026-04-01"}, WHO, inc)
+        cosec.add(led.conn, "directors", {"name": "EXAMPLE Director One", "email": "director-one@example.invalid", "appointed": "2026-04-01"}, WHO, inc)
         ca = led.add_contact("EXAMPLE Customer A Ltd", "customer", WHO, email="customer-a@example.invalid")
         cc = led.add_contact("EXAMPLE Customer C Ltd", "customer", WHO, email="customer-c@example.invalid")
         sb = led.add_contact("EXAMPLE Supplier B Ltd", "supplier", WHO, email="supplier-b@example.invalid")

@@ -19,7 +19,8 @@ ITEM_TYPES = {"HMRC VAT return", "HMRC ITSA cumulative update", "HMRC RTI FPS", 
               "Companies House registered office change (AD01)", "Companies House PSC notification (PSC01)",
               "Companies House PSC cessation (PSC07)", "Companies House PSC verification statement",
               "HMRC CIS300 monthly return", "HMRC CIS verification request", "HMRC P11D and P11D(b)",
-              "Payroll run with PENDING rates (override)"}
+              "Payroll run with PENDING rates (override)",
+              "Tax saving recommendation", "Client reminder (outgoing message)", "Refund claim", "VAT registration application"}
 METHODS = {"in person", "video call", "email", "signed document", "phone (confirmed in writing)", "Folionyx UI"}
 
 
@@ -89,7 +90,9 @@ def payload(led, ref):
         return f.read()
 
 
-def decide(led, ref, decision, approver_name, approver_role, method, evidence_path=None, conditions=None):
+def decide(led, ref, decision, approver_name, approver_role, method, evidence_path=None, conditions=None, recorded_by=None):
+    """recorded_by: the signed-in Folionyx user who entered the decision (when accounts are on); kept in the audit
+    trail and the CSV notes. The approver may be someone else (e.g. the client approving by email)."""
     r = get(led, ref)
     if not r:
         raise LedgerError("No such approval")
@@ -108,9 +111,12 @@ def decide(led, ref, decision, approver_name, approver_role, method, evidence_pa
         raise LedgerError("The stored payload has changed since approval was requested. Request a fresh approval.")
     led.conn.execute("UPDATE approvals SET decision=?, approver_name=?, approver_role=?, approval_method=?, approval_evidence_path=?, decided_at=?, conditions=?"
                      " WHERE approval_ref=?", (decision, name, approver_role.strip(), method, evidence_path, _db.now(), conditions, ref))
-    _db.audit(led.conn, name, "approval_" + decision, "approvals", ref, {"role": approver_role, "method": method})
+    info = {"role": approver_role, "method": method}
+    if recorded_by:
+        info["recorded_by"] = recorded_by
+    _db.audit(led.conn, recorded_by or name, "approval_" + decision, "approvals", ref, info)
     r = get(led, ref)
-    _csv_append(led.client_dir, _row_to_csv(led.client_dir, r, decision))
+    _csv_append(led.client_dir, _row_to_csv(led.client_dir, r, decision + ("; recorded by " + recorded_by if recorded_by else "")))
     return r
 
 

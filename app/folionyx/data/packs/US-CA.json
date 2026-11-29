@@ -1,0 +1,105 @@
+{
+ "code": "US-CA",
+ "name": "California",
+ "parent": "US",
+ "level": "DATA",
+ "currency": "USD",
+ "authorities": [
+  {
+   "id": "ftb",
+   "name": "Franchise Tax Board / CDTFA",
+   "url": "https://www.ftb.ca.gov/"
+  }
+ ],
+ "taxes": [
+  {
+   "id": "corporate_income_tax",
+   "name": "Corporation franchise / income tax",
+   "rates": [
+    {
+     "value": 8.84,
+     "status": "CONFIRMED",
+     "source": "us_ca_ftb",
+     "id": "general",
+     "unit": "%"
+    },
+    {
+     "value": 10.84,
+     "status": "CONFIRMED",
+     "source": "us_ca_ftb",
+     "id": "banks_financials",
+     "unit": "%"
+    },
+    {
+     "value": 1.5,
+     "status": "CONFIRMED",
+     "source": "us_ca_ftb",
+     "id": "s_corp",
+     "unit": "%"
+    },
+    {
+     "value": 6.65,
+     "status": "CONFIRMED",
+     "source": "us_ca_ftb",
+     "id": "amt",
+     "unit": "%"
+    }
+   ],
+   "minimum": {
+    "value": 800,
+    "status": "CONFIRMED",
+    "source": "us_ca_min",
+    "unit": "USD",
+    "note": "The page says corporations newly incorporated or qualified on or after 1 January 2020 are not required to pay it in their first taxable year."
+   }
+  },
+  {
+   "id": "sales_tax",
+   "name": "Sales and use tax",
+   "rates": [
+    {
+     "value": null,
+     "status": "PENDING",
+     "note": "Statewide base rate not fetched.",
+     "id": "statewide",
+     "unit": "%"
+    }
+   ]
+  }
+ ],
+ "obligations": [
+  {
+   "id": "ca_form100",
+   "name": "Form 100 return",
+   "authority": "ftb",
+   "frequency": "annual",
+   "due": null,
+   "status": "PENDING",
+   "note": "Due date not fetched.",
+   "applies": {
+    "legal_forms": [
+     "c_corp",
+     "s_corp"
+    ]
+   }
+  }
+ ],
+ "pending": [
+  "Form 100 due date",
+  "Statewide sales tax rate",
+  "LLC fee"
+ ],
+ "business_day_roll": "next_business_day",
+ "business_day_roll_source": "us_i1120",
+ "sales_tax_nexus": {
+  "threshold": {
+   "value": 500000,
+   "status": "CONFIRMED",
+   "source": "us_ca_wayfair",
+   "unit": "USD",
+   "basis": "preceding or current calendar year; sales of tangible personal property for delivery in California, including related persons"
+  }
+ },
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

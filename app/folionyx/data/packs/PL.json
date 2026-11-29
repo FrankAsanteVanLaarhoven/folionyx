@@ -1,0 +1,203 @@
+{
+ "code": "PL",
+ "name": "Poland",
+ "parent": "EU",
+ "level": "DATA",
+ "currency": "PLN",
+ "authorities": [
+  {
+   "id": "kas",
+   "name": "Ministerstwo Finansow / KAS (podatki.gov.pl)",
+   "url": "https://www.podatki.gov.pl/"
+  }
+ ],
+ "eu_gdp_2024_eur_bn": {
+  "value": 852,
+  "status": "CONFIRMED",
+  "source": "eurostat_gdp"
+ },
+ "entity_types": [
+  {
+   "id": "company",
+   "name": "Limited company (national legal forms PENDING)",
+   "kind": "company",
+   "tax": "corporate_income_tax",
+   "template": "company"
+  },
+  {
+   "id": "sole_prop",
+   "name": "Sole proprietor",
+   "kind": "individual",
+   "tax": "PENDING",
+   "template": "individual"
+  }
+ ],
+ "size_tiers": {
+  "basis": "at least 2 of 3 not exceeded",
+  "currency": "EUR",
+  "status": "STATUTORY",
+  "source": "eu_size",
+  "note": "EU directive figures; member states may raise the small thresholds to 7.5m / 15m EUR - the national figures are PENDING for each member state.",
+  "tiers": [
+   {
+    "tier": "micro",
+    "max": {
+     "balance_sheet": 450000,
+     "turnover": 900000,
+     "employees": 10
+    }
+   },
+   {
+    "tier": "small",
+    "max": {
+     "balance_sheet": 5000000,
+     "turnover": 10000000,
+     "employees": 50
+    }
+   },
+   {
+    "tier": "medium",
+    "max": {
+     "balance_sheet": 25000000,
+     "turnover": 50000000,
+     "employees": 250
+    }
+   }
+  ]
+ },
+ "gaap": [
+  {
+   "value": null,
+   "status": "PENDING",
+   "note": "National GAAP (Ustawa o rachunkowosci) citation not fetched; IFRS for consolidated accounts of listed groups under the IAS Regulation - citation not fetched.",
+   "id": "local_gaap",
+   "name": "Ustawa o rachunkowosci"
+  }
+ ],
+ "taxes": [
+  {
+   "id": "vat",
+   "name": "VAT",
+   "rates": [
+    {
+     "value": 23,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "standard",
+     "unit": "%"
+    },
+    {
+     "value": 5,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "reduced_1",
+     "unit": "%"
+    },
+    {
+     "value": 8,
+     "status": "CONFIRMED",
+     "source": "eu_vat_rates",
+     "id": "reduced_2",
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "id": "corporate_income_tax",
+   "name": "Corporate income tax",
+   "rates": [
+    {
+     "value": 19,
+     "status": "CONFIRMED",
+     "source": "pl_cit",
+     "id": "cit",
+     "unit": "%"
+    },
+    {
+     "value": 9,
+     "status": "CONFIRMED",
+     "source": "pl_cit",
+     "id": "cit_small",
+     "unit": "%",
+     "condition": "small taxpayer: 2025 revenue incl. VAT up to PLN 8,517,000 (2 million EUR) and other conditions; not on capital gains"
+    }
+   ]
+  }
+ ],
+ "obligations": [
+  {
+   "id": "cit_return",
+   "name": "Corporate income tax return",
+   "authority": "kas",
+   "frequency": "annual",
+   "due": null,
+   "status": "PENDING",
+   "note": "Filing deadline not verified."
+  },
+  {
+   "id": "vat_return",
+   "name": "VAT return",
+   "authority": "kas",
+   "frequency": "periodic",
+   "due": null,
+   "status": "PENDING",
+   "note": "Periodicity and deadline not verified.",
+   "applies": {
+    "requires": [
+     "vat_registered"
+    ]
+   }
+  },
+  {
+   "id": "annual_accounts",
+   "name": "Annual accounts filing (business register)",
+   "authority": "register",
+   "frequency": "annual",
+   "due": null,
+   "status": "PENDING",
+   "note": "Deadline not verified."
+  }
+ ],
+ "e_invoicing": [
+  {
+   "id": "ksef_large",
+   "scope": "B2B domestic (KSeF)",
+   "from": "2026-02-01",
+   "rule": "Issuing in KSeF for taxpayers whose 2024 sales exceeded PLN 200m",
+   "status": "CONFIRMED",
+   "source": "pl_ksef"
+  },
+  {
+   "id": "ksef_rest",
+   "scope": "B2B domestic (KSeF)",
+   "from": "2026-04-01",
+   "rule": "Issuing in KSeF for other taxpayers (monthly invoiced sales up to PLN 10,000 exempt until end of 2026)",
+   "status": "CONFIRMED",
+   "source": "pl_ksef"
+  },
+  {
+   "id": "ksef_receive",
+   "scope": "B2B domestic (KSeF)",
+   "from": "2026-02-01",
+   "rule": "Receiving through KSeF",
+   "status": "CONFIRMED",
+   "source": "pl_ksef"
+  },
+  {
+   "id": "vida",
+   "scope": "EU-wide (ViDA)",
+   "rule": "Member states may mandate domestic e-invoicing; cross-border B2B digital reporting from 1 July 2030; domestic systems aligned by 1 January 2035",
+   "from": "2030-07-01",
+   "status": "CONFIRMED",
+   "source": "eu_vida"
+  }
+ ],
+ "pending": [
+  "CIT-8 deadline",
+  "JPK_V7 deadlines",
+  "Size thresholds as transposed"
+ ],
+ "business_day_roll": null,
+ "schema": 1,
+ "accessed": "2026-11-29"
+}

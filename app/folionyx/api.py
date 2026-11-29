@@ -15,9 +15,9 @@ import os
 import re
 from urllib.parse import quote
 
-from . import __version__, approvals, bank, companies_house as ch, ct, demo, importers, ixbrl, openbanking, payroll, reports
+from . import __version__, approvals, bank, cis_ledger, companies_house as ch, ct, demo, importers, ixbrl, openbanking, payroll, reports
 from .db import db_path
-from .hmrc import api as hmrc_api, cis, credentials_present, ct600, env as hmrc_env, fraud, oauth, p11d, rti
+from .hmrc import api as hmrc_api, cis, credentials_present, ct600, env as hmrc_env, eyu, fraud, oauth, p11d, rti
 from .ledger import COA_FILES, VAT_CODES, Ledger, LedgerError
 from .money import fmt as _fmt, to_pence
 from .transport import UrllibTransport
@@ -86,7 +86,8 @@ def engine_status():
                  "ct600_test_in_live": os.environ.get("HMRC_CT_TEST_IN_LIVE") == "1",
                  "ct_comp_taxonomies": [m["taxonomy"] for m in ct600.taxonomies()],
                  "exb_schemas": ["%d-%02d" % (y - 1, y % 100) for y in sorted(p11d.SCHEMAS)],
-                 "redirect_uri": "http://localhost:<port>/oauth/hmrc/callback"},
+                 "redirect_uri": os.environ.get("HMRC_REDIRECT_URI") or "http://localhost:<port>/oauth/hmrc/callback",
+                 "redirect_uri_default": "http://localhost:8080/oauth/hmrc/callback"},
         "companies_house": ch.status(),
         "open_banking": openbanking.status(),
         "optional": {"lxml_xsd_validation": _lxml(), "arelle": bool(os.environ.get("FOLIONYX_ARELLE") or shutil.which("arelleCmdLine"))},
@@ -125,10 +126,17 @@ def _client_key(ctx):
     return ctx.slug
 
 
-def _hmrc_client(ctx, d):
+def _fraud_headers(ctx, d):
+    """Fraud prevention headers. User ID and Gov-Client-Multi-Factor come only from the signed-in session that
+    server.py attaches as d["_auth"] (TOTP / recovery-code facts); anything the browser sends about MFA is ignored."""
     ci = d.get("client_info") or {}
-    headers = fraud.build(os.path.join(os.path.dirname(os.path.dirname(ctx.dir)), "app", "data"), d.get("who") or "",
-                          ci.get("screen"), ci.get("window"), ci.get("mfa"))
+    ident = d.get("_auth") or {}
+    return fraud.build(os.path.join(os.path.dirname(os.path.dirname(ctx.dir)), "app", "data"),
+                       ident.get("username") or d.get("who") or "", ci.get("screen"), ci.get("window"), ident.get("mfa") or None)
+
+
+def _hmrc_client(ctx, d):
+    headers = _fraud_headers(ctx, d)
     return hmrc_api.Client(lambda scope: oauth.access_token(_client_key(ctx), scope, _transport()), headers, _transport(),
                            d.get("test_scenario"))
 
@@ -139,15 +147,48 @@ def _company(led, ctx):
             "paye_ref": st.get("paye_ref") or "", "accounts_office_ref": st.get("accounts_office_ref") or ""}
 
 
+def _packs(path):
+    from . import jurisdictions as J
+    if path in ("/api/packs", "/api/packs/"):
+        return 200, {"countries": [J.summary(c) for c in J.countries()], "codes": J.codes(), "tiers": list(J.TIERS),
+                     "group_roles": list(J.GROUP_ROLES), "flags": list(J.FLAGS)}
+    code = path[len("/api/packs/"):]
+    if code == "_roadmap":
+        return 200, J.roadmap()
+    if code == "_sources":
+        return 200, J.sources()
+    m = re.match(r"^([A-Z]{2}(?:-[A-Z0-9]{1,3})?|EU)(/resolved)?$", code)
+    if not m:
+        raise ApiError(404, "Not found")
+    try:
+        if m.group(2):
+            c, _, sub = m.group(1).partition("-")
+            return 200, J.resolve(c, m.group(1) if sub else None)
+        return 200, J.get(m.group(1))
+    except J.PackError as e:
+        raise ApiError(404, str(e))
+
+
 # ---------------------------------------------------------------- GET
 def get(archive, path, q, port):
     if path == "/api/engine/status":
         return 200, engine_status()
+    if path.startswith("/api/packs"):
+        return _packs(path)
+    if path.startswith("/api/news"):
+        from . import news
+        return news.api_get(archive, path, q)
+    if path == "/api/compliance/overview":
+        from . import global_api
+        return 200, global_api.overview(archive, _q(q, "today"))
     m = re.match(r"^/api/c/([^/]+)/(.+)$", path)
     if not m:
         raise ApiError(404, "Not found")
     ctx = Ctx(archive, m.group(1), port)
     sub = m.group(2)
+    if sub == "entity" and not os.path.exists(db_path(ctx.dir)):
+        from . import global_api
+        return global_api.get(ctx, None, sub, q)
     if sub == "books":
         if not os.path.exists(db_path(ctx.dir)):
             return 200, {"initialised": False, "client": ctx.meta, "charts": list(COA_FILES)}
@@ -249,6 +290,10 @@ def _get(ctx, led, sub, q):
         return 200, ("html", x)
     if sub == "hmrc/status":
         return 200, {"environment": hmrc_env()[0], "credentials_present": credentials_present(), "connected_scopes": oauth.connected(_client_key(ctx))}
+    from . import global_api
+    r = global_api.get(ctx, led, sub, q)
+    if r is not None:
+        return r
     raise ApiError(404, "Not found")
 
 
@@ -274,11 +319,17 @@ def post(archive, path, d, port, template_dir=None):
         raise ApiError(400, "Confirmation required.")
     if path == "/api/demo":
         return 201, demo.build(archive, template_dir)
+    if path.startswith("/api/news"):
+        from . import news
+        return news.api_post(archive, path, d)
     m = re.match(r"^/api/c/([^/]+)/(.+)$", path)
     if not m:
         raise ApiError(404, "Not found")
     ctx = Ctx(archive, m.group(1), port)
     sub = m.group(2)
+    if sub == "entity" and not os.path.exists(db_path(ctx.dir)):
+        from . import global_api
+        return 200, {"entity": global_api.save_entity(ctx, None, d.get("entity") or {}, _who(d))}
     if sub == "init":
         led = ctx.ledger(create=True)
         try:
@@ -375,22 +426,25 @@ def _post(ctx, led, sub, d):
                                                      d.get("source_document") or "07-vat")
     # approvals
     if sub == "approvals/decide":
+        ident = d.get("_auth") or {}
+        rec = None
+        if ident:
+            rec = "%s (signed in as %s%s)" % (ident.get("display_name"), ident.get("username"),
+                                              ", two-factor " + ident["mfa"][0]["type"] if ident.get("mfa") else ", no two-factor")
         return 200, approvals.decide(led, d.get("ref"), d.get("decision"), d.get("approver_name"), d.get("approver_role"),
-                                     d.get("method", "Folionyx UI"), d.get("evidence_path"), d.get("conditions"))
+                                     d.get("method", "Folionyx UI"), d.get("evidence_path"), d.get("conditions"), recorded_by=rec)
     # HMRC
     if sub == "hmrc/connect":
         scope = d.get("scope") or "read:vat write:vat"
         if scope not in ("read:vat write:vat", "read:vat", "read:self-assessment write:self-assessment"):
             raise ApiError(400, "Unsupported scope")
         try:
-            url = oauth.authorize_url(_client_key(ctx), scope, "http://localhost:%d/oauth/hmrc/callback" % ctx.port)
+            url, _state = oauth.authorize_url(_client_key(ctx), scope, oauth.redirect_uri(ctx.port))
         except oauth.NotAuthorised as e:
             raise ApiError(400, str(e))
-        return 200, {"authorize_url": url, "environment": hmrc_env()[0]}
+        return 200, {"authorize_url": url, "environment": hmrc_env()[0], "redirect_uri": oauth.redirect_uri(ctx.port)}
     if sub == "hmrc/fraud-check":
-        ci = d.get("client_info") or {}
-        h = fraud.build(os.path.join(os.path.dirname(os.path.dirname(ctx.dir)), "app", "data"), d.get("who") or "",
-                        ci.get("screen"), ci.get("window"), ci.get("mfa"))
+        h = _fraud_headers(ctx, d)
         shown = {k: (v if k not in ("Gov-Client-MAC-Addresses", "Gov-Client-Local-IPs") else "(present)" if v else "") for k, v in h.items()}
         out = {"headers": shown, "problems": fraud.problems(h)}
         if d.get("remote") and credentials_present() and hmrc_env()[0] == "sandbox":
@@ -400,6 +454,25 @@ def _post(ctx, led, sub, d):
             r = _transport().request("GET", hmrc_env()[1]["api"] + "/test/fraud-prevention-headers/validate", hh)
             out["hmrc_validator"] = r.json() if r.body else {"status": r.status}
         return 200, out
+    if sub == "hmrc/fraud-feedback":
+        if hmrc_env()[0] != "sandbox":
+            raise ApiError(400, "Fraud prevention header feedback is a sandbox-only HMRC test service.")
+        api_name = d.get("api") or "vat-mtd"
+        if not re.match(r"^[a-z0-9-]{2,60}$", api_name):
+            raise ApiError(400, "Unknown API name")
+        try:
+            tok = oauth.application_token(_transport())
+        except oauth.NotAuthorised as e:
+            raise ApiError(401, str(e))
+        r = _transport().request("GET", hmrc_env()[1]["api"] + "/test/fraud-prevention-headers/%s/validation-feedback?connectionMethod=%s" % (
+            api_name, fraud.CONNECTION_METHOD), {"Accept": "application/vnd.hmrc.1.0+json", "Authorization": "Bearer " + tok})
+        return 200, {"status": r.status, "feedback": r.json() if r.body else {}}
+    if sub == "hmrc/vat/liabilities":
+        vrn = d.get("vrn") or led.settings().get("vrn")
+        return 200, _hmrc(lambda c: c.vat_liabilities(vrn, d.get("from"), d.get("to")), ctx, d)
+    if sub == "hmrc/vat/payments":
+        vrn = d.get("vrn") or led.settings().get("vrn")
+        return 200, _hmrc(lambda c: c.vat_payments(vrn, d.get("from"), d.get("to")), ctx, d)
     if sub == "hmrc/vat/obligations":
         vrn = d.get("vrn") or led.settings().get("vrn")
         return 200, _hmrc(lambda c: c.vat_obligations(vrn, d.get("from"), d.get("to"), d.get("status")), ctx, d)
@@ -414,7 +487,7 @@ def _post(ctx, led, sub, d):
             return 400, {"error": "; ".join(errs), "body": body}
         data = json.dumps(body, sort_keys=True, separators=(",", ":"))
         vrn = d.get("vrn") or led.settings().get("vrn") or ""
-        appr = approvals.request(led, "HMRC VAT return", "VAT return %s to %s, period key %s, VRN %s - net %s %.2f" % (
+        appr = approvals.request(led, "HMRC VAT return", ("[SANDBOX - HMRC test environment, not a real return] " if hmrc_env()[0] == "sandbox" else "") + "VAT return %s to %s, period key %s, VRN %s - net %s %.2f" % (
             d.get("from"), d.get("to"), body["periodKey"], vrn, vr["position"], body["netVatDue"]), data, _who(d),
             "%s/%s" % (d.get("from"), d.get("to")), vr["boxes"]["netVatDue"])
         return 201, {"approval": appr, "body": body, "boxes": vr["boxes"], "declaration": (
@@ -458,16 +531,25 @@ def _post(ctx, led, sub, d):
             run = payroll.pay_run(led, int(d.get("run_id") or 0))
             if not run:
                 raise ApiError(404, "No such pay run")
-            if run["tax_year"] != payroll.TAX_YEAR:
+            if run["tax_year"] not in rti.YEARS:
                 raise ApiError(400, "RTI schemas for %s are not bundled yet (HMRC publishes them before April); the FPS for this run cannot be built." % run["tax_year"])
-            x = rti.fps_xml(comp, run, {e["id"]: e for e in payroll.employees(led)})
+            x = rti.fps_xml(comp, run, {e["id"]: e for e in payroll.employees(led)}, final=bool(d.get("final")))
             item, desc, per = "HMRC RTI FPS", "FPS %s %s period %s" % (run["tax_year"], run["frequency"], run["period_no"]), str(run["period_no"])
         else:
-            if d.get("tax_year", payroll.TAX_YEAR) != payroll.TAX_YEAR:
+            if d.get("tax_year", payroll.TAX_YEAR) not in rti.YEARS:
                 raise ApiError(400, "RTI schemas for %s are not bundled yet; the EPS cannot be built." % d.get("tax_year"))
+            recoverable = dict(d.get("recoverable") or {})
+            if d.get("cis_suffered_from_ledger"):
+                ty = d.get("tax_year", payroll.TAX_YEAR)
+                tm = int(d.get("tax_month") or 1)
+                y0 = int(ty[:4])
+                me = datetime.date(y0 + (1 if tm >= 9 else 0), (tm + 3) % 12 + 1, 5).isoformat()
+                ytd = cis_ledger.suffered_ytd(led, "%d-04-06" % y0, me)
+                if ytd:
+                    recoverable["CISDeductionsSuffered"] = "%.2f" % (ytd / 100)
             x = rti.eps_xml(comp, d.get("tax_year", payroll.TAX_YEAR), int(d.get("tax_month") or 1),
                             no_payment=tuple(d["no_payment"]) if d.get("no_payment") else None,
-                            employment_allowance=d.get("employment_allowance"), recoverable=d.get("recoverable"))
+                            employment_allowance=d.get("employment_allowance"), recoverable=recoverable or None)
             item, desc, per = "HMRC RTI EPS", "EPS %s month %s" % (d.get("tax_year", payroll.TAX_YEAR), d.get("tax_month")), str(d.get("tax_month"))
         v = rti.validate(x)
         out = {"xml": x, "validation": v}
@@ -476,6 +558,49 @@ def _post(ctx, led, sub, d):
                 return 400, {"error": "Fix validation errors before requesting approval", "validation": v}
             out["approval"] = approvals.request(led, item, desc, x, _who(d), per, ext="xml")
         return 200, out
+    if sub == "payroll/eyu":
+        ty = d.get("tax_year") or ""
+        if not re.match(r"^\d{4}-\d{2}$", ty):
+            raise ApiError(400, "Give tax_year like 2026-27")
+        try:
+            m = eyu.method_for(ty, final_fps_sent=d.get("final_fps_sent", True))
+        except eyu.EYUError as e:
+            raise ApiError(400, str(e))
+        if d.get("method_only"):
+            return 200, {"method": m, "unverified": eyu.UNVERIFIED}
+        last = {}
+        for r in led.conn.execute("SELECT p.employee_id, p.data, r.period_no, r.pay_date FROM payslips p JOIN pay_runs r ON r.id=p.pay_run_id "
+                                  "WHERE r.tax_year=? ORDER BY r.pay_date, r.period_no", (ty,)):
+            last[r["employee_id"]] = dict(json.loads(r["data"]), period=r["period_no"], pay_date=r["pay_date"])
+        try:
+            x, diff = eyu.correction_fps(_company(led, ctx), ty, last, {e["id"]: e for e in payroll.employees(led)}, d.get("corrections") or [],
+                                         frequency=d.get("frequency") or "monthly", late_reason=d.get("late_reason"),
+                                         test=hmrc_env()[0] != "production", final_fps_sent=d.get("final_fps_sent", True))
+        except (eyu.EYUError, rti.RtiYearError, KeyError, ValueError) as e:
+            raise ApiError(400, str(e))
+        v = rti.validate(x)
+        out = {"method": m, "diff": diff, "xml": x, "validation": v, "unverified": eyu.UNVERIFIED}
+        if d.get("request_approval"):
+            if not v["ok"]:
+                return 400, dict(out, error="Fix validation errors before requesting approval")
+            out["approval"] = approvals.request(led, "HMRC RTI FPS", "Year-end correction FPS %s: %d employee(s) - %s" % (
+                ty, len(diff), json.dumps(diff)[:400]), x, _who(d), ty, ext="xml")
+        return 200, out
+    if sub == "cis/ledger/pay":
+        try:
+            res = cis_ledger.post_payment(led, int(d.get("invoice_id") or 0), d.get("date") or _today(), d.get("bank_account") or "1200",
+                                          _pence(d.get("gross")), _pence(d.get("materials")), int(d.get("rate", 20)), _who(d),
+                                          d.get("source_document"), d.get("verification_number"), d.get("utr"))
+        except (cis.CISError, ValueError) as e:
+            raise ApiError(400, str(e))
+        return 201, res
+    if sub == "cis/ledger/month":
+        return 200, cis_ledger.month_summary(led, d.get("tax_month_end") or cis.tax_month(_today())[1], d.get("side") or "contractor")
+    if sub == "cis/ledger/hmrc-payment":
+        return 201, {"journal_id": cis_ledger.post_hmrc_payment(led, d.get("date") or _today(), _pence(d.get("amount")), d.get("bank_account") or "1200",
+                                                                 _who(d), d.get("source_document"))}
+    if sub == "cis/ledger/offset":
+        return 201, {"journal_id": cis_ledger.offset_against_paye(led, d.get("date") or _today(), _pence(d.get("amount")), _who(d), d.get("source_document"))}
     if sub == "rti/submit":
         ref = d.get("ref")
         r = approvals.get(led, ref)
@@ -545,7 +670,17 @@ def _post(ctx, led, sub, d):
         try:
             if sub == "cis/cis300":
                 pe = d.get("period_end") or cis.tax_month(_today())[1]
-                subs = [dict(x, gross=_pence(x.get("gross")), materials=_pence(x.get("materials"))) for x in d.get("subcontractors") or []]
+                if d.get("from_ledger"):
+                    extra_by = {(x.get("trading_name") or x.get("name")): x for x in d.get("subcontractors") or []}
+                    subs = []
+                    for r in cis_ledger.month_summary(led, pe, "contractor")["rows"]:
+                        base = dict(extra_by.get(r["contact"]) or {}, trading_name=r["contact"])
+                        base.update({"utr": r["utr"] or base.get("utr"), "rate": r["rate"], "gross": r["gross"], "materials": r["materials"]})
+                        if r["verification_number"]:
+                            base["verification_number"] = r["verification_number"]
+                        subs.append(base)
+                else:
+                    subs = [dict(x, gross=_pence(x.get("gross")), materials=_pence(x.get("materials"))) for x in d.get("subcontractors") or []]
                 xml = cis.cis300_xml(con, pe, subs, d.get("declarations") or {}, nil=bool(d.get("nil")), test=test,
                                      sender=d.get("sender") or "Company")
                 rows = [dict(x, deducted=cis.deduction(x["gross"], x["materials"], int(x.get("rate", 20)))) for x in subs]
@@ -761,6 +896,10 @@ def _post(ctx, led, sub, d):
         except LedgerError as e:
             raise ApiError(400, str(e))
         return 200, dict(res, tax_year=ty, rate_warnings=payroll.warnings_for(ty), preview_values_used=sorted(ov or []))
+    from . import global_api
+    r = global_api.post(ctx, led, sub, d)
+    if r is not None:
+        return r
     raise ApiError(404, "Not found")
 
 

@@ -366,21 +366,24 @@
   };
   function slugify(s) { return s.trim().toLowerCase().replace(/[&+]/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60); }
   function newClientDialog() {
-    $modal.innerHTML = '<div class="box"><h2>New client from template</h2><p class="muted" style="margin:0">Copies an empty template folder into the archive. No data is invented and nothing is sent anywhere.</p>' +
+    $modal.innerHTML = '<div class="box" style="width:min(860px,94vw);max-height:88vh;overflow:auto"><h2>New client from template</h2><p class="muted" style="margin:0">Copies an empty template folder into the archive. No data is invented and nothing is sent anywhere.</p>' +
       '<div class="field"><label for="nm">Client legal name</label><input type="text" id="nm" placeholder="As on Companies House or HMRC records" maxlength="120"></div>' +
       '<div class="field"><label for="tp">Template</label><select id="tp"><option value="company">Company / business — archive/_client-template (00–15, 99)</option><option value="individual">Individual / sole trader / landlord — archive/_individual-template (Self Assessment)</option></select></div>' +
+      '<details id="ent-wrap"><summary><strong>Jurisdiction</strong> — country, legal form, size tier, group (sets the obligations calendar; the template follows the legal form)</summary><div id="ent"></div></details>' +
       '<div class="note" id="preview">Folder: <span class="mono">archive/…</span></div><div class="err" id="er"></div>' +
       '<div class="row"><button class="btn" id="cx">Cancel</button><button class="btn primary" id="go">Create folder…</button></div></div>';
     $modal.classList.remove("hidden");
     var nm = document.getElementById("nm"), tp = document.getElementById("tp");
     function pv() { document.getElementById("preview").innerHTML = 'Folder: <span class="mono">archive/' + esc(slugify(nm.value) || "…") + "/</span> copied from <span class=\"mono\">archive/" + (tp.value === "company" ? "_client-template" : "_individual-template") + "/</span>"; }
     nm.oninput = pv; tp.onchange = pv; nm.focus();
+    if (window.FolionyxGlobal) window.FolionyxGlobal.entityForm(document.getElementById("ent"), {});
     document.getElementById("cx").onclick = closeModal;
     document.getElementById("go").onclick = function () {
       var name = nm.value.trim(), slug = slugify(name), er = document.getElementById("er");
       if (name.length < 2 || !slug) { er.textContent = "Enter the client's legal name."; return; }
-      if (!confirm("Create archive/" + slug + "/ from the " + tp.value + " template?\n\nThis copies empty template folders only. It will not overwrite anything.")) return;
-      api("/api/clients", { method: "POST", headers: { "Content-Type": "application/json", "X-Folionyx": "1" }, body: JSON.stringify({ name: name, template: tp.value, confirm: true }) })
+      var ent = window.FolionyxGlobal ? window.FolionyxGlobal.readEntity() : null;
+      if (!confirm("Create archive/" + slug + "/ from the " + (ent ? "template for the chosen legal form" : tp.value + " template") + "?\n\nThis copies empty template folders only. It will not overwrite anything.")) return;
+      api("/api/clients", { method: "POST", headers: { "Content-Type": "application/json", "X-Folionyx": "1" }, body: JSON.stringify({ name: name, template: tp.value, entity: ent, confirm: true }) })
         .then(function (res) { closeModal(); delete cache.tree; location.hash = "#/clients?created=" + encodeURIComponent(res.slug); })
         .catch(function (e) { er.textContent = e.message; });
     };
@@ -392,5 +395,6 @@
   api("/api/info").then(function (i) { document.getElementById("foot").textContent = i.name + " " + i.version + " · local only · " + i.root; }).catch(function () {});
   // shared with engine.js (ledger, bank, VAT, payroll, filings, approvals pages)
   window.Folionyx = { routes: routes, route: route, api: api, esc: esc, md: md, closeModal: closeModal, modal: $modal, main: $main, iso: iso, fmtDate: fmtDate };
-  route();
+  // auth.js (loaded last) checks sign-in and then starts the router; fall back if it is missing
+  if (!document.querySelector('script[src="/static/auth.js"]')) route();
 })();
