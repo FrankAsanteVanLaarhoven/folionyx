@@ -1,0 +1,4 @@
+https://eur-lex.europa.eu/eli/dir_del/2023/2775/oj/eng | 450 000 | 900 000 | 24 December 2024 | 1 January 2024 | 7 500 000 | 25 000 000
+https://eur-lex.europa.eu/eli/dir/2025/516/oj/eng | 1 July 2028 | 1 July 2030 | 1 January 2035 | entry into force | twentieth day
+https://eur-lex.europa.eu/eli/reg/2025/517/oj/eng | 1 July 2028|apply from
+https://eur-lex.europa.eu/eli/reg_impl/2025/518/oj/eng | apply from|1 July 2028

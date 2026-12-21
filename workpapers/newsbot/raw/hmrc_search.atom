@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en-US" xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:www.gov.uk,2005:/search/news-and-communications</id>
+  <link rel="alternate" type="text/html" href="https://www.gov.uk"/>
+  <link rel="self" type="application/atom+xml" href="https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=hm-revenue-customs"/>
+  <title>News and communications from HM Revenue &amp;amp; Customs (HMRC)</title>
+  <updated>2026-11-24T10:29:16+00:00</updated>
+  <author>
+    <name>HM Government</name>
+  </author>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/tax-code-notices-go-online-for-millions</id>
+    <updated>2026-11-24T10:29:16+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions"/>
+    <title>Tax code notices go online for millions</title>
+    <summary type="html">Customers encouraged to update email address to go paperless </summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/tax-adviser-registration-opens-for-payroll-professionals</id>
+    <updated>2026-11-18T10:24:10+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/tax-adviser-registration-opens-for-payroll-professionals"/>
+    <title>Tax adviser registration opens for payroll professionals</title>
+    <summary type="html">Payroll professionals have until 17 February 2027 to register with HMRC under new mandatory requirements.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/nearly-2000-self-assessment-scams-reported</id>
+    <updated>2026-11-17T10:30:06+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/nearly-2000-self-assessment-scams-reported"/>
+    <title>Nearly 2,000 Self Assessment scams reported</title>
+    <summary type="html">HMRC is urging Self Assessment customers to stay alert to scams ahead of the 31 January deadline.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/get-job-ready-this-festive-season-with-the-hmrc-app</id>
+    <updated>2026-11-16T10:00:03+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/get-job-ready-this-festive-season-with-the-hmrc-app"/>
+    <title>Get job-ready this festive season with the HMRC app</title>
+    <summary type="html">Starting a new job this Christmas? All the information you need is in the HMRC app.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/uk-hosts-global-summit-to-combat-financial-crime</id>
+    <updated>2026-11-12T10:00:03+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/uk-hosts-global-summit-to-combat-financial-crime"/>
+    <title>UK hosts global summit to combat financial crime</title>
+    <summary type="html">Government, law enforcement and industry leaders from around the world met in London this week to strengthen the global response to financial crime. </summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/stay-on-top-of-your-finances-start-your-self-assessment-today</id>
+    <updated>2026-11-10T10:11:17+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/stay-on-top-of-your-finances-start-your-self-assessment-today"/>
+    <title>Stay on top of your finances, start your Self Assessment today</title>
+    <summary type="html">Customers encouraged to start their Self Assessment with 31 January deadline approaching.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/hmrc-interest-rates-update--2</id>
+    <updated>2026-11-06T13:22:28+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/hmrc-interest-rates-update--2"/>
+    <title>HMRC interest rates update</title>
+    <summary type="html">HMRC interest rates for late payments will be revised following the Bank of England interest rate increase to 4.00%.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/hundreds-of-employers-handed-penalties-for-illegally-underpaying-workers</id>
+    <updated>2026-11-02T12:09:14+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/hundreds-of-employers-handed-penalties-for-illegally-underpaying-workers"/>
+    <title>Hundreds of employers handed penalties for illegally underpaying workers</title>
+    <summary type="html">389 employers from across the UK named for failing to pay workers the minimum wage to tens of thousands of workers.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/five-things-you-need-to-know-ahead-of-making-tax-digital-for-income-tax-quarterly-deadline</id>
+    <updated>2026-11-02T10:30:05+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/five-things-you-need-to-know-ahead-of-making-tax-digital-for-income-tax-quarterly-deadline"/>
+    <title>Five things you need to know ahead of Making Tax Digital for Income Tax quarterly deadline</title>
+    <summary type="html">HMRC busts five common Making Tax Digital myths ahead of the 7 November quarterly update deadline.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/publications/edition-8-making-tax-digital-for-income-tax-software-developer-newsletter</id>
+    <updated>2026-10-30T13:22:27+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/edition-8-making-tax-digital-for-income-tax-software-developer-newsletter"/>
+    <title>Edition 8: Making Tax Digital for Income Tax — software developer newsletter</title>
+    <summary type="html">HMRC&amp;#39;s newsletter for software developers for Making Tax Digital for Income Tax.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/publications/government-response-to-ssac-occasional-paper-27-the-influence-of-the-social-security-system-on-educational-and-vocational-decision-making-at-age-16</id>
+    <updated>2026-10-26T11:00:00+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/government-response-to-ssac-occasional-paper-27-the-influence-of-the-social-security-system-on-educational-and-vocational-decision-making-at-age-16"/>
+    <title>Government response to SSAC Occasional Paper 27: The influence of the social security system on educational and vocational decision-making at age 16</title>
+    <summary type="html">Government&amp;#39;s response to the Social Security Advisory Committee report on how the social security system influences educational and vocational decision-making at age 16.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/self-assessment-deadline-incoming-100-days-to-go</id>
+    <updated>2026-10-23T10:30:00+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/self-assessment-deadline-incoming-100-days-to-go"/>
+    <title>Self Assessment deadline incoming – 100 days to go</title>
+    <summary type="html">Self Assessment customers have just 100 days to file their tax return for the 2025 to 2026 tax year and pay any tax owed.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/more-than-600000-families-conjure-up-halloween-savings-with-tax-free-childcare</id>
+    <updated>2026-10-13T10:08:06+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/more-than-600000-families-conjure-up-halloween-savings-with-tax-free-childcare"/>
+    <title>More than 600,000 families conjure up Hallowe’en savings with Tax-Free Childcare</title>
+    <summary type="html">Working families urged to sign up to Tax-Free Childcare to save on their childcare costs.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/starting-early-is-key-to-less-stress-around-self-assessment</id>
+    <updated>2026-10-08T10:30:17+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/starting-early-is-key-to-less-stress-around-self-assessment"/>
+    <title>Starting early is key to less stress around Self Assessment</title>
+    <summary type="html">Customers encouraged to start their Self Assessment tax return well ahead of the 31 January deadline.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/sole-traders-and-landlords-earning-more-than-30000-urged-to-act-now</id>
+    <updated>2026-10-05T10:24:15+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/sole-traders-and-landlords-earning-more-than-30000-urged-to-act-now"/>
+    <title>Sole traders and landlords earning more than £30,000 urged to act now</title>
+    <summary type="html">Sole traders and landlords earning over £30,000 urged to get ready for Making Tax Digital.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/new-vaping-products-duty-comes-into-effect</id>
+    <updated>2026-10-01T00:01:09+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/new-vaping-products-duty-comes-into-effect"/>
+    <title>New Vaping Products Duty comes into effect</title>
+    <summary type="html">New Vaping Products Duty comes into force from 1 October 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/publications/edition-7-making-tax-digital-for-income-tax-software-developer-newsletter</id>
+    <updated>2026-09-30T15:19:21+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/edition-7-making-tax-digital-for-income-tax-software-developer-newsletter"/>
+    <title>Edition 7: Making Tax Digital for Income Tax — software developer newsletter</title>
+    <summary type="html">HMRC&amp;#39;s newsletter for software developers for Making Tax Digital for Income Tax.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/almost-3-million-young-adults-are-quids-in-after-claiming-child-trust-fund</id>
+    <updated>2026-09-23T11:15:06+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/almost-3-million-young-adults-are-quids-in-after-claiming-child-trust-fund"/>
+    <title>Almost 3 million young adults are ‘quids in’ after claiming Child Trust Fund</title>
+    <summary type="html">Young people urged to go online to find their Child Trust Fund.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/trader-support-service-users-urged-to-prepare-for-new-platform</id>
+    <updated>2026-09-22T10:25:53+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/trader-support-service-users-urged-to-prepare-for-new-platform"/>
+    <title>Trader Support Service users urged to prepare for new platform</title>
+    <summary type="html">Businesses should prepare now before switchover to continue trading.</summary>
+  </entry>
+  <entry>
+    <id>tag:www.gov.uk,2005:/government/news/more-than-300-million-paid-out-through-help-to-save-with-thousands-more-savers-set-to-benefit</id>
+    <updated>2026-09-21T10:30:00+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/more-than-300-million-paid-out-through-help-to-save-with-thousands-more-savers-set-to-benefit"/>
+    <title>More than £300 million paid out through Help to Save with thousands more savers set to benefit</title>
+    <summary type="html">Low income earners encouraged to open a Help to Save account in UK Savings Week.</summary>
+  </entry>
+</feed>

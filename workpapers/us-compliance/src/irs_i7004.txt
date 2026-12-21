@@ -1,0 +1,319 @@
+Instructions for Form 7004
+(Rev. December 2025)
+Application for Automatic Extension of Time To File Certain Business Income Tax,
+Information, and Other Returns
+Section references are to the Internal Revenue Code                your return as shown in Where To File, later in the
+unless otherwise noted.                                            instructions.
+
+Future Developments                                                Caution: If you file Form 7004 on paper and file your tax
+                                                                   return electronically, your return may be processed before
+For the latest information about developments related to           the extension is granted. This may result in a penalty
+Form 7004 and its instructions, such as legislation                notice.
+enacted after they were published, go to IRS.gov/                  Signature. No signature is required on this form.
+Form7004.
+                                                                   No Blanket Requests
+What’s New                                                         File a separate Form 7004 for each return for which you
+                                                                   are requesting an extension of time to file. This extension
+Paper Forms 708, 8924, and 8928 for tax year 2025.                 will apply only to the specific return identified on Part I,
+Use a paper Form 7004 for tax year 2025 to request an              line 1. For consolidated group returns, see the instructions
+extension of time to file for Forms 708, 8924, and 8928.           for Part II, line 3.
+Electronic filing of these forms will start in tax year 2026.
+Electronic payments. The IRS recommends paying                     Extension Period
+electronically whenever possible. Go to IRS.gov/Pay to             The IRS will no longer send a notification that your
+see all your payment options. Also, see the instructions for       extension has been approved. We will notify you only if
+Part II, line 8.                                                   your request for an extension is disallowed. Properly filing
+                                                                   Form 7004 will automatically give you the maximum
+General Instructions                                               extension allowed from the due date of your return to file
+                                                                   the return.
+Purpose of Form                                                    Maximum extension period. The automatic extension
+Use Form 7004 to request an automatic extension of time            period for time to file is generally 6 months. Exceptions
+to file certain business income tax, information, and other        apply for certain filers of Form 1041 and for C corporations
+returns. The extension will be granted if you complete             with tax years ending June 30.
+Form 7004 properly, make a proper estimate of the tax (if          • An estate (other than a bankruptcy estate) and a trust
+applicable), file Form 7004 by the due date of the return          filing Form 1041 are eligible for an automatic 51/2-month
+for which the extension is requested, and pay any tax that         extension of time to file.
+is due.                                                            • C corporations with tax years ending June 30 and
+                                                                   beginning before January 1, 2026, are eligible for an
+Note: Do not use Form 7004 to request an automatic                 automatic 7-month extension of time to file (6-month
+extension of time to file Form 1041-A. Instead, use Form           extension if filing Form 1120-POL). For tax years
+8868.                                                              beginning in 2026, the automatic extension period is 6
+                                                                   months.
+When To File                                                           See the instructions for Part II, lines 2 and 4, for
+Generally, Form 7004 must be filed on or before the due            exceptions for foreign corporations, certain domestic
+date of the applicable tax return. The due date of the             corporations, and certain partnerships with books and
+return can be found in the instructions for the applicable         records outside of the United States and Puerto Rico. See
+return.                                                            the instructions for the applicable return for its due date.
+Exceptions. See the instructions for Part II, line 2, for
+foreign corporations with no office or place of business in        Note: A corporation with a short tax year ending anytime
+the United States. See the instructions for Part II, line 4, for   in June is treated as if the short tax year ended on June
+foreign and certain domestic corporations and for certain          30.
+partnerships.                                                      Termination of extension period. The IRS may
+                                                                   terminate the automatic extension at any time by mailing a
+How and Where To File                                              notice of termination to the entity or person that requested
+Form 7004 can be filed electronically for most returns.            the extension. The notice will be mailed at least 10 days
+However, Form 7004 cannot be filed electronically for              before the termination date given in the notice.
+Forms 8612, 8613, 8725, 8831, 8876, or 706-GS(D). For
+details on electronic filing, go to IRS.gov/Efile7004. If you
+do not file electronically, file Form 7004 with the Internal
+Revenue Service Center at the applicable address for
+                                Instructions for Form 7004 (Rev. 12-2025) Catalog Number 51607V
+Nov 25, 2025                    Department of the Treasury Internal Revenue Service www.irs.gov
+Rounding Off to Whole Dollars                                    the identifying number is incorrect, you will not have a
+                                                                 valid extension. Enter your applicable employer
+The entity can round off cents to whole dollars on its           identification number (EIN) or social security number
+return and schedules. If the entity does round to whole          (SSN).
+dollars, it must round all amounts. To round, drop amounts
+under 50 cents and increase amounts from 50 to 99 cents          Address. Include the suite, room, or other unit number
+to the next dollar (for example, $1.39 becomes $1 and            after the street address. If the post office does not deliver
+$2.50 becomes $3). If two or more amounts must be                mail to the street address and the entity has a P.O. box,
+added to figure the amount to enter on a line, include           show the box number instead of the street address.
+cents when adding the amounts and round off only the                 If the entitys address is outside the United States or its
+total.                                                           territories, enter in the space for “city, town, state, and ZIP
+                                                                 code” the information in the following order: city, province
+Payment of Tax                                                   or state, and country. Follow the country’s practice for
+Caution: Form 7004 does not extend the time to pay any           entering the postal code. Do not abbreviate the country
+tax due.                                                         name.
+    Generally, payment of any balance due on Part II, line 8,        If the entity’s mailing address has changed since you
+is required by the due date of the return for which this         filed your last return, use Form 8822, Change of Address;
+extension is filed. See the instructions for Part II, line 8.    or Form 8822-B, Change of Address or Responsible
+Penalty for late filing of return. Generally, a penalty is       Party—Business, to notify the IRS of the change. A new
+charged if a return is filed after the due date (including       address shown on Form 7004 will not update your record.
+extensions) unless you can show reasonable cause for
+not filing on time.                                              Part I—Automatic Extension for
+Penalty for late payment of tax. Generally, a penalty of         Certain Business Income Tax,
+1/2 of 1% of any tax not paid by the due date is charged for
+                                                                 Information, and Other Returns
+each month or part of a month that the tax remains
+unpaid. The penalty cannot exceed 25% of the amount              Line 1
+due. The penalty will not be charged if you can show
+                                                                 Enter the appropriate form code in the boxes on line 1 to
+reasonable cause for not paying on time.
+                                                                 indicate the type of return for which you are requesting an
+   If a corporation is granted an extension of time to file a    extension. See Maximum extension period, earlier.
+corporation income tax return, it will not be charged a late
+                                                                     If an association is electing to file Form 1120-H, U.S.
+payment penalty if the tax shown on Part II, line 6 (or the
+                                                                 Income Tax Return for Homeowners Association, it should
+amount of tax paid by the regular due date of the return),
+                                                                 file for an extension on Form 7004 using the original form
+is at least 90% of the tax shown on the total tax line of your
+                                                                 type assigned to the entity. See the Instructions for Form
+return, and the balance due shown on the return is paid by
+                                                                 1120-H.
+the extended due date.
+Interest. Interest is charged on any tax not paid by the         Note: The trustee of a trust required to file Form 1041-A
+regular due date of the return from the due date until the       must use Form 8868, instead of Form 7004, to request an
+tax is paid. It will be charged even if you have been            extension of time to file.
+granted an extension or have shown reasonable cause for
+not paying on time.                                              Part II—All Filers Must Complete This
+Forms 1065 and 1066. A penalty may be assessed                   Part
+against the partnership or real estate mortgage
+investment conduit (REMIC) if it is required to file a return    Line 2
+but fails to file it on time, including extensions, or files a   Check the box on line 2 if you are requesting an extension
+return that fails to show all the information required. The      of time to file for a foreign corporation that does not have
+penalty can be waived if the entity can show reasonable          an office or place of business in the United States. The
+cause for not filing on time. See the instructions for Forms     entity must file Form 7004 by the due date of the return
+1065 and 1066 for more information.                              (the 15th day of the 6th month following the close of the
+                                                                 tax year) to request an extension.
+Reasonable cause. If you receive a notice about a
+penalty after you file your return, send the IRS an              Line 3
+explanation and we will determine if you meet
+                                                                 Only the common parent or agent of a consolidated group
+reasonable-cause criteria. Do not attach an explanation
+                                                                 can request an extension of time to file the group’s
+when you file your return.
+                                                                 consolidated return.
+                                                                    Attach a list of all members of the consolidated group
+Specific Instructions                                            showing the name, address, and EIN for each member of
+Name and identifying number. If your name has                    the group. If you file a paper return, you must provide this
+changed since you filed your tax return for the previous         information using the following format: 8.5 x 11, 20 lb.
+year, enter on Form 7004 your name as you entered it on          white paper; 12-point font in Courier, Arial, or Times New
+the previous year’s income tax return. If the name entered       Roman; black ink; one-sided printing; and at least a
+on Form 7004 does not match the IRS database and/or              one-half inch margin. Information is to be presented in a
+                                                                 two-column format, with the left column containing
+
+2
+affiliates’ names and addresses, and the right column              Periods and Methods. If you have a short tax year and
+containing the EIN with one-half inch between the                  none of the reasons listed apply, check the box for “Other”
+columns. There should be two blank lines between listed            and attach a statement explaining the reason for the short
+affiliates.                                                        tax year. Clearly explain the circumstances that caused
+                                                                   the short tax year.
+   Generally, all members of a consolidated group must
+use the same year as the common parent corporation. If,              If Form 7004 is filed for a return covering a short tax
+however, a particular member of a consolidated group is            year ending in June, see Maximum extension period,
+required to file a separate income tax return for a short          earlier.
+period and seeks an extension of time to file the return,
+that member must file a separate Form 7004 for that                Line 6
+period. See Regulations section 1.1502-76 for details.             Enter the total tax, including any nonrefundable credits,
+                                                                   the entity expects to owe for the tax year. See the specific
+Caution: Any member of either a controlled group of                instructions for the applicable return to estimate the
+corporations or an affiliated group of corporations not            amount of the tentative tax. If you expect this amount to be
+joining in a consolidated return must file a separate Form         zero, enter -0-.
+7004.
+                                                                   Line 7
+Note: Failure to list members of the affiliated group on an
+                                                                   Enter the total payments and refundable credits. For more
+attachment may result in the group’s inability to elect to file
+                                                                   information about “write-in” payments and credits, see the
+a consolidated return. However, see Regulations sections
+                                                                   instructions for the applicable return.
+301.9100-1 through 301.9100-3 for information about
+extensions of time for making elections.                           Line 8
+Line 4                                                             Form 7004 does not extend the time to pay tax. If the
+                                                                   entity is a corporation or affiliated group of corporations
+Certain foreign and domestic corporations and certain
+                                                                   filing a consolidated return, the corporation must remit the
+partnerships are entitled to an automatic extension of time
+                                                                   amount of the unpaid tax liability shown on line 8 on or
+to file and pay under Regulations section 1.6081-5. These
+                                                                   before the due date of the return.
+entities do not need to file Form 7004 to take this
+automatic extension and must file (or request an                      Most entities must use electronic funds transfer (EFT)
+additional extension of time to file) and pay any balance          to make all federal tax deposits, including deposits for
+due by the 15th day of the 6th month following the close of        corporate income taxes. Generally, EFTs are made using
+the tax year. This includes:                                       the Electronic Federal Tax Payment System (EFTPS). To
+• Partnerships that keep their books and records outside           get more information about EFTPS or to enroll in EFTPS,
+the United States and Puerto Rico,                                 go to EFTPS.gov or call 800-555-4477.
+• A foreign corporation that maintains an office or place of
+business in the United States,                                        If the entity does not want to use EFTPS, it can arrange
+• A domestic corporation that transacts its business and           for its tax professional, financial institution, payroll service,
+keeps its books and records of account outside the United          or other trusted third party to make deposits on its behalf.
+States and Puerto Rico, or                                         See the instructions for the entity’s tax return.
+• A domestic corporation whose principal income is from
+sources within the territories of the United States.                  If you file Form 7004 electronically, you can pay by
+                                                                   Electronic Funds Withdrawal (EFW). See Form 8878-A.
+   Attach a statement to the entity’s tax return stating that
+the entity qualifies for the extension to file and pay. If the       For more information on how to make payments and
+entity is unable to file its return on or before the 15th day of   additional payment methods, go to IRS.gov/Pay.
+the 6th month following the close of the tax year, check the          If the corporation expects to have a net operating loss
+box on line 4 of Form 7004 to request an additional                carryback, the corporation can reduce the amount to be
+extension of time to file (not an extension of time to pay).       deposited to the extent of the overpayment resulting from
+The additional extension period is 3 months for                    the carryback, provided all other prior-year tax liabilities
+partnerships and S corporations and 4 months for C                 have been fully paid and Form 1138 is filed with Form
+corporations and filers of Form 1120-POL.                          7004.
+Line 5a                                                               Foreign corporations that maintain an office or place of
+If you do not use a calendar year, complete the lines              business in the United States should pay their tax as
+showing the beginning and ending dates for the tax year.           described above. Foreign corporations that do not
+                                                                   maintain an office or place of business in the United
+Line 5b                                                            States, see the instructions for the corporation’s
+Check the applicable box on line 5b for the reason for the         applicable tax return (Form 1120-F or Form 1120-FSC) for
+short tax year.                                                    information on depositing any tax due.
+   If the box for “Change in accounting period” is checked,           A trust (Form 1041) or REMIC (Form 1066) will be
+the entity must have applied for approval to change its tax        granted an extension even if it cannot pay the full amount
+year unless certain conditions have been met. For more             shown on line 8. But it should pay as much as it can to
+information, see Form 1128; and Pub. 538, Accounting               limit the amount of penalties and interest it will owe.
+
+                                                                                                                                   3
+  If you are requesting an extension of time to file Form        information to other countries under a tax treaty, to federal
+1042, see the deposit rules in the Instructions for Form         and state agencies to enforce federal nontax criminal
+1042 to determine how payment must be made.                      laws, or to federal law enforcement and intelligence
+                                                                 agencies to combat terrorism.
+Privacy Act and Paperwork Reduction Act Notice. We
+ask for the information on this form to carry out the Internal       The time needed to complete and file this form will vary
+Revenue laws of the United States. We need it to ensure          depending on individual circumstances. The estimated
+that you are complying with these laws and to allow us to        burden for business taxpayers filing this form is approved
+figure and collect the right amount of tax. This information     under OMB control number 1545-0123 and is included in
+is needed to process your application for the requested          the estimates shown in the instructions for their business
+extension of time to file. You are not required to request an    return. The estimated burden for all other taxpayers who
+extension of time to file. However, if you do so, Internal       file this form is shown below. The estimated average time
+Revenue Code sections 6001, 6011(a), 6081, and 6109              is:
+require you to provide the information requested on this
+form, including identification numbers. Failure to provide       Recordkeeping . . . . . . . . . . . . . . . . . . . . . . .            3 hr., 35
+the information may delay or prevent processing your                                                                                          min.
+application; providing any false information may subject         Learning about the law or the form . . . . . . . . . .              1 hr., 3 min.
+you to penalties.                                                Preparing the form . . . . . . . . . . . . . . . . . . . . .        2 hr., 6 min.
+                                                                 Copying, assembling, and sending the form to the
+   You are not required to provide the information
+                                                                 IRS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       16 min.
+requested on a form that is subject to the Paperwork
+Reduction Act unless the form displays a valid OMB
+control number. Books or records relating to a form or its
+instructions must be retained as long as their contents             If you have comments concerning the accuracy of
+may become material in the administration of any Internal        these time estimates or suggestions for making this form
+Revenue law. Generally, tax returns and return information       simpler, we would be happy to hear from you. You can
+are confidential, as required by section 6103. However,          send us comments from IRS.gov/FormComments. Or you
+section 6103 allows or requires the IRS to disclose or give      can write to the Internal Revenue Service, Tax Forms and
+such information to the Department of Justice for civil or       Publications Division, 1111 Constitution Ave. NW,
+criminal litigation, and to cities, states, the District of      IR-6526, Washington, DC 20224. Do not send the tax
+Columbia, and U.S. territories and commonwealths for use         form to this address. Instead, see Where To File, later.
+in administering their tax laws. We may also disclose this
+
+
+
+
+4
+Where To File
+IF the form is . . .      AND the settler is (or was at death) . . .              THEN file Form 7004 at:
+708,                                                                              Department of the Treasury
+                          A resident U.S. citizen, resident alien,
+706-GS(T),                                                                        Internal Revenue Service
+                          nonresident U.S. citizen, or alien
+706-GS(D)                                                                         Kansas City, MO 64999-0019
+                          AND your principal business, office, or agency
+IF the form is . . .                                                              THEN file Form 7004 at:
+                          is located in . . .
+                          Connecticut, Delaware, District of Columbia,
+                          Georgia, Illinois, Indiana, Kentucky, Maine,
+                          Maryland, Massachusetts, Michigan, New                  Department of the Treasury
+                          Hampshire, New Jersey, New York, North Carolina,        Internal Revenue Service
+                          Ohio, Pennsylvania, Rhode Island, South Carolina,       Kansas City, MO 64999-0019
+                          Tennessee, Vermont, Virginia, West Virginia,
+                          Wisconsin
+1041, 1120-H              Alabama, Alaska, Arizona, Arkansas, California,
+                          Colorado, Florida, Hawaii, Idaho, Iowa, Kansas,
+                                                                                  Department of the Treasury
+                          Louisiana, Minnesota, Mississippi, Missouri,
+                                                                                  Internal Revenue Service
+                          Montana, Nebraska, Nevada, New Mexico, North
+                                                                                  Ogden, UT 84201-0045
+                          Dakota, Oklahoma, Oregon, South Dakota, Texas,
+                          Utah, Washington, Wyoming
+                                                                                  Internal Revenue Service
+                          A foreign country or U.S. territory
+                                                                                  P.O. Box 409101, Ogden, UT 84409
+1041-QFT,                                                                         Department of the Treasury
+8725, 8831,               Any location                                            Internal Revenue Service
+8876, 8924, 8928                                                                  Kansas City, MO 64999-0019
+1042, 1120-F,                                                                     Internal Revenue Service
+1120-FSC,                 Any location                                            P.O. Box 409101, Ogden, UT 84409
+3520-A, 8804
+                                                                                  Department of the Treasury
+                          The United States                                       Internal Revenue Service
+1066, 1120-C,                                                                     Ogden, UT 84201-0045
+1120-PC
+                                                                                  Internal Revenue Service
+                          A foreign country or U.S. territory
+                                                                                  P.O. Box 409101, Ogden, UT 84409
+1041-N, 1120-POL,                                                                 Department of the Treasury
+1120-L, 1120-ND,          Any location                                            Internal Revenue Service
+1120-SF                                                                           Ogden, UT 84409-0045
+                          Connecticut, Delaware, District of Columbia,            And the total assets at      Department of the Treasury
+                          Georgia, Illinois, Indiana, Kentucky Maine, Maryland,   the end of the tax year      Internal Revenue Service
+                          Massachusetts, Michigan, New Hampshire, New             are,                         Kansas City, MO 64999-0019
+                          Jersey, New York, North Carolina, Ohio,                 Less than $10 million
+                          Pennsylvania, Rhode Island, South Carolina,
+                                                                                                               Department of the Treasury
+                          Tennessee, Vermont, Virginia, West Virginia,
+1065, 1120, 1120-REIT,                                                            $10 million or more          Internal Revenue Service
+                          Wisconsin
+1120-RIC, 1120-S, 8612,                                                                                        Ogden, UT 84201-0045
+8613
+                          Alabama, Alaska, Arizona, Arkansas, California,
+                          Colorado, Florida, Hawaii, Idaho, Iowa, Kansas,
+                                                                                  Department of the Treasury
+                          Louisiana, Minnesota, Mississippi, Missouri,
+                                                                                  Internal Revenue Service
+                          Montana, Nebraska, Nevada, New Mexico, North
+                                                                                  Ogden, UT 84201-0045
+                          Dakota, Oklahoma, Oregon, South Dakota, Texas,
+                          Utah, Washington, Wyoming
+1065, 1120, 1120-L,       A foreign country or U.S. territory                     Internal Revenue Service
+1120-ND, 1120-REIT,                                                               P.O. Box 409101, Ogden, UT 84409
+1120-RIC, 1120-S,
+1120-SF, 8612, 8613
+
+
+
+
+                                                                                                                                            5
+

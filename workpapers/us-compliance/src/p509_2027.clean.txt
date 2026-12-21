@@ -1,0 +1,2629 @@
+Note: The draft you are looking for begins on the next page.
+Caution: DRAFT—NOT FOR FILING
+This is an early release draft of an IRS tax form, instructions, or publication, which the IRS is
+providing for your information. Do not file draft forms. We incorporate all significant changes to
+forms posted with this coversheet.
+However, unexpected issues occasionally arise, or legislation is passed—in this case, we will post a
+new draft of the form to alert users that changes were made to the previously posted draft. Thus, there
+are never any changes to the last posted draft of the form and the final revision of the form. Forms and
+instructions are subject to OMB approval before they can be officially released, so we post drafts of
+them until they are approved. Drafts of instructions and publications usually have some additional
+changes before their final release. Early release drafts are posted at IRS.gov/DraftForms and remain
+there after the final release is posted at IRS.gov/LatestForms. Also see IRS.gov/Forms.
+Most forms and publications have a page on IRS.gov: IRS.gov/Form1040 for Form 1040;
+IRS.gov/Pub501 for Pub. 501; IRS.gov/W4 for Form W-4; and IRS.gov/ScheduleA for Schedule A
+(Form 1040), for example, and similarly for other forms, publications, and schedules for Form 1040.
+When typing in a link, type it into the address bar of your browser, not a Search box on IRS.gov.
+If you wish, you can submit comments to the IRS about draft or final forms, instructions, or
+publications at IRS.gov/FormsComments. Include "NTF" followed by the form or publication number
+(for example, "NTF1040", "NTFW4", "NTF501", etc.) in the body of the message to route your
+message properly. We cannot respond to all comments due to the high volume we receive and may
+not be able to consider many suggestions until the subsequent revision of the product, but we will
+review each "NTF" message.
+If you have comments on reducing paperwork and respondent (filer) burden, with respect to draft or
+final forms, please respond to the relevant information collection through the Federal Register
+process; for more information, click here.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+Publication 509
+Tax Calendars
+For use in
+2027
+Contents
+Introduction . . . . . . . . . . . . . . . . . . 2
+Background Information for Using
+the Tax Calendars . . . . . . . . . . . 2
+General Tax Calendar . . . . . . . . . . . . 3
+First Quarter . . . . . . . . . . . . . . . 3
+Second Quarter . . . . . . . . . . . . . 4
+Third Quarter . . . . . . . . . . . . . . . 5
+Fourth Quarter . . . . . . . . . . . . . . 5
+Employer’s Tax Calendar . . . . . . . . . . 6
+First Quarter . . . . . . . . . . . . . . . 6
+Second Quarter . . . . . . . . . . . . . 7
+Third Quarter . . . . . . . . . . . . . . . 8
+Fourth Quarter . . . . . . . . . . . . . . 8
+Excise Tax Calendar . . . . . . . . . . . . . 8
+First Quarter . . . . . . . . . . . . . . . 9
+Second Quarter . . . . . . . . . . . . . 9
+Third Quarter . . . . . . . . . . . . . . 10
+Fourth Quarter . . . . . . . . . . . . . 10
+DRAFT
+Future Developments
+For the latest information about developments
+related to Pub. 509, such as legislation enacted
+after it was published, go to IRS.gov/Pub509.
+What’s New
+Get forms and other information faster and easier at:
+• IRS.gov (English)
+• IRS.gov/Spanish (Español)
+• IRS.gov/Chinese (中文)
+Nov 24, 2026
+• IRS.gov/Korean (한국어)
+• IRS.gov/Russian (Pусский)
+• IRS.gov/Vietnamese (Tiếng Việt)
+Electronic filing of information returns. Pub.
+1220, Specifications for Electronic Filing of
+Forms 1097, 1098, 1099, 3921, 3922, 5498,
+and W-2G, has been retired because the Filing
+Information Returns Electronically (FIRE) sys­
+tem has been retired and is no longer available
+for e-filing information returns. All information
+returns are now filed electronically through the
+Information Returns Intake System (IRIS). For
+more information about IRIS, see Pub. 5717,
+Information Returns Intake System (IRIS) Tax­
+payer Portal User Guide, and go to IRS.gov/
+IRIS.
+New Form 1098-VLI. New Form 1098-VLI, Ve­
+hicle Loan Interest Statement, was created to
+report specified passenger vehicle loan inter­
+est a trade or business received from an indi­
+vidual, a decedent’s estate, or a nongrantor
+trust and reimbursements of overpaid interest.
+Form 1098-VLI will first be filed for interest re­
+ceived and reimbursements of overpaid interest
+in 2026. For more information, see the Instruc­
+tions for Form 1098-VLI.
+New Form 1099-LPS. New Form 1099-LPS,
+Long-Term Care Premiums Paid Statement, has
+been created to report premiums and charges
+paid for certified long-term care insurance if
+you filed a long-term care premium statement
+with a defined contribution plan with respect to
+a policyholder’s request for qualified long-term
+care distributions. Form 1099-LPS will first be
+filed for premiums and charges paid in 2026.
+For more information, see instructions for Form
+1099-LPS.
+Publication 509 (2027) Catalog Number 15013X
+Department of the Treasury Internal Revenue Service www.irs.gov
+DRAFT
+How To Get Tax Help . . . . . . . . . . . . 12
+TREASURY/IRS AND OMB USE ONLY DRAFT
+C corporations with tax years ending June
+30. The automatic 7-month extension of time
+to file Form 1120 for certain corporations with
+a tax year ending June 30, or a short tax year
+treated as if the short year ended June 30, no
+longer applies. Use Form 7004 to request an
+automatic 6-month extension to file Form 1120.
+Form 1040-SR. Form 1040-SR, U.S. Income
+Tax Return for Seniors, is a tax return for senior
+citizens. For tax year 2026, Form 1040-SR is
+available to you if you were born before January
+2, 1962. The form generally mirrors Form 1040,
+U.S. Individual Income Tax Return.
+Online IRS Tax Calendar. The IRS Tax Calen­
+dar is available online at IRS.gov/TaxCalendar.
+This calendar is also available in Spanish and
+Chinese.
+Photographs of missing children. The IRS
+is a proud partner with the National Center
+for Missing & Exploited Children® (NCMEC).
+Photographs of missing children selected by
+the Center may appear in this publication on
+pages that would otherwise be blank. You can
+help bring these children home by looking at
+the photographs and calling 1-800-THE-LOST
+(1-800-843-5678) if you recognize a child.
+Introduction
+A tax calendar is a 12-month calendar divided
+into quarters. The calendar gives specific due
+dates for:
+• Filing tax forms,
+• Paying taxes, and
+• Taking other actions required by federal tax
+law.
+What does this publication contain? This
+publication contains the following.
+1. A section on how to use the tax calendars.
+2. Three tax calendars:
+a. General Tax Calendar,
+b. Employer’s Tax Calendar, and
+c. Excise Tax Calendar.
+3. A table showing the semiweekly deposit
+due dates for payroll taxes for 2027.
+Most of the due dates discussed in this pub­
+lication are also included in the online IRS Tax
+Calendar, available at IRS.gov/TaxCalendar.
+Who should use this publication? Primarily,
+employers need to use this publication. How­
+ever, the General Tax Calendar, later, has im­
+portant due dates for all businesses and individ­
+uals. Anyone who must pay excise taxes may
+need the Excise Tax Calendar, later.
+What are the advantages of using a tax cal­
+endar? The following are advantages of using
+a tax calendar.
+• You don’t have to figure the due dates
+yourself.
+• You can file or pay timely and avoid penal­
+ties.
+• You don’t have to adjust the due dates for
+Saturdays, Sundays, and legal holidays.
+• You don’t have to adjust the due dates for
+special banking rules if you use the Em­
+ployer’s Tax Calendar or Excise Tax Calen­
+dar, later.
+Which calendar(s) should I use? To decide
+which calendar(s) to use, first look at the Gen­
+eral Tax Calendar, later, and highlight the dates
+that apply to you. If you’re an employer, also
+use the Employer’s Tax Calendar, later. If you
+must pay excise taxes, use the Excise Tax Cal­
+endar, later. Depending on your situation, you
+may need to use more than one calendar.
+What other publications and tax forms will I
+need? Table 1 lists other publications you may
+need. Each calendar lists the forms you may
+need.
+See How To Get Tax Help at the end of this
+publication for information about getting publi­
+cations and forms.
+Forms, instructions, and publications in
+Spanish. Some forms, instructions, and publi­
+cations discussed in this publication have Span­
+ish-language versions available. Some exam­
+ples include Form 1040 (sp), Form 941 (sp),
+Form W-4 (sp), Form 2290 (sp), and Pub. 15
+(sp). Although this publication doesn’t reference
+Spanish-language forms, instructions, and pub­
+lications in each instance that one is available,
+you can go to IRS.gov/SpanishForms to deter­
+mine if a Spanish-language version is available.
+What isn’t included in these calendars?
+The calendars don’t cover the employment or
+excise tax deposit rules. You can find the de­
+posit rules for employment taxes in Pub. 15.
+The deposit rules for excise taxes are in Pub.
+510 and in the Instructions for Form 720. In ad­
+dition, the calendars don’t cover filing forms and
+other requirements for:
+• Estate taxes,
+• Gift taxes,
+• Trusts,
+• Exempt organizations,
+• Certain types of corporations,
+• Foreign partnerships, or
+• Nonresident aliens.
+Comments and suggestions. We welcome
+your comments about this publication and sug­
+gestions for future editions.
+You can send us comments through
+IRS.gov/FormComments. Or you can write
+to the Internal Revenue Service, Tax Forms
+and Publications, 1111 Constitution Ave. NW,
+IR-6526, Washington, DC 20224.
+Although we can’t respond individually to
+each comment received, we do appreciate your
+feedback and will consider your comments and
+suggestions as we revise our tax forms, instruc­
+tions, and publications. Don’t send tax ques­
+tions, tax returns, or payments to the above ad­
+dress.
+Getting answers to your tax questions.
+If you have a tax question not answered by this
+publication or the How To Get Tax Help section
+at the end of this publication, go to the IRS
+Interactive Tax Assistant page at IRS.gov/ITA
+where you can find topics by using the search
+feature or viewing the categories listed.
+Getting tax forms, instructions, and pub­
+lications. Go to IRS.gov/Forms to download
+current and prior-year forms, instructions, and
+publications.
+Ordering tax forms, instructions, and
+publications. Go to IRS.gov/OrderForms to
+order current forms, instructions, and publica­
+tions; call 800-829-3676 to order prior-year
+forms and instructions. The IRS will process
+your order for forms and publications as soon
+as possible. Don’t resubmit requests you’ve al­
+ready sent us. You can get forms and publica­
+tions faster online.
+Background Information
+for Using the Tax
+Calendars
+Table 1. Useful Publications
+The following brief explanations may be helpful
+to you in using the tax calendars.
+IF you’re...
+THEN you may need...
+an employer
+• Pub. 15, Employer’s Tax Guide.
+• Pub. 15-A, Employer’s Supplemental Tax Guide.
+• Pub. 15-B, Employer’s Tax Guide to Fringe Benefits.
+• Pub. 15-T, Federal Income Tax Withholding Methods.
+• Pub. 926, Household Employer’s Tax Guide.
+a farmer
+• Pub. 15, Employer’s Tax Guide.
+• Pub. 225, Farmer’s Tax Guide.
+an individual
+• Pub. 505, Tax Withholding and Estimated Tax.
+Electronic services to make taxes easier.
+Individuals and businesses can enjoy the bene­
+fits of filing and paying their federal taxes elec­
+tronically. Whether you rely on a tax professio­
+nal or handle your own taxes, the IRS offers you
+convenient programs to make taxes easier.
+• Individuals can e-file Form 1040 or Form
+1040-SR. For more information, on how to
+file see How To Get Tax Help, later, and
+go to IRS.gov/HowToFile. Individuals can
+make a variety of tax payments, including
+estimated tax payments and paying a bal­
+ance due on your return, using IRS Direct
+Pay or your IRS individual tax account.
+required to pay excise taxes • Pub. 510, Excise Taxes.
+required to file Forms 1099 • Pub. 1099, General Instructions for Certain Information Returns.
+2
+Publication 509 (2027)
+DRAFT
+DRAFT
+Reminders
+The online IRS Tax Calendar is also available in
+Spanish and Chinese.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+For more information about other payment
+options, go to IRS.gov/Pay.
+Tax deposits. Some taxes can be paid with
+the return on which they are reported. However,
+in many cases, you have to deposit the tax be­
+fore the due date for filing the return. Tax depos­
+its are figured for periods of time that are shorter
+than the time period covered by the return. See
+Pub. 15 for the employment tax deposit rules.
+For the excise tax deposit rules, see Pub. 510 or
+the Instructions for Form 720.
+Electronic deposit requirement. You
+must use electronic funds transfer (EFT) to
+make all federal tax deposits. Generally, an EFT
+is made using EFTPS, IRS Direct Pay, or your
+IRS business tax account. If you don’t want to
+use one of these methods, you can arrange for
+your tax professional, financial institution, pay­
+roll service, or other trusted third party to make
+electronic deposits on your behalf. Also, you
+may arrange for your financial institution to ini­
+tiate a same-day wire payment on your behalf.
+EFTPS is a free service provided by the Depart­
+ment of the Treasury. Payments made using
+IRS Direct Pay or through your IRS business
+tax account are also free. Services provided by
+your tax professional, financial institution, pay­
+roll service, or other third party may have a fee.
+To get more information or to enroll in
+EFTPS, go to EFTPS.gov or call 800-555-4477.
+To contact EFTPS using Telecommunications
+Relay Services (TRS) for people who are deaf,
+hard of hearing, or have a speech disability,
+dial 711 and then provide the TRS assistant the
+800-555-4477 number above or 800-733-4829.
+Additional information about EFTPS is also
+available in Pub. 966.
+For more information about IRS Direct
+Pay, go to IRS.gov/DirectPay. For more infor­
+mation about making an EFT through your
+IRS business tax account, go to IRS.gov/
+BusinessAccount.
+Caution: If you fail to timely, properly, and fully
+make your federal tax deposit, you may be sub­
+Publication 509 (2027)
+ject to a failure-to-deposit penalty. EFTPS ac­
+cepts same-day payments of $1 million or less
+if the payment is submitted before 3:00 p.m.
+Eastern time on a business day. If your payment
+is more than $1 million, you must submit the de­
+posit by 8:00 p.m. Eastern time the day before
+the date the deposit is due.
+Saturday, Sunday, or legal holiday. Gener­
+ally, if a due date for performing any act for
+tax purposes falls on a Saturday, Sunday, or
+legal holiday, the act is considered to be per­
+formed timely if it is performed no later than
+the next day that isn’t a Saturday, Sunday, or le­
+gal holiday. The term “legal holiday” means any
+legal holiday in the District of Columbia. The
+calendars provided in this publication make the
+adjustments for Saturdays, Sundays, and legal
+holidays. But you must make any adjustments
+for statewide legal holidays, as discussed later.
+Caution: An exception to this rule for certain
+excise taxes is noted later under the Excise Tax
+Calendar.
+Legal holidays. Legal holidays occurring
+in 2027 are listed below.
+• January 1—New Year’s Day.
+• January 18—Birthday of Martin Luther
+King, Jr.
+• February 15—Washington’s Birthday.
+• April 16—District of Columbia Emancipa­
+tion Day.
+• May 31—Memorial Day.
+• June 18—Juneteenth National Independ­
+ence Day (observed).
+• July 5—Independence Day (observed).
+• September 6—Labor Day.
+• October 11—Indigenous Peoples’ Day
+(Columbus Day).
+• November 11—Veterans Day.
+• November 25—Thanksgiving Day.
+• December 24—Christmas Day (observed).
+• December 31—New Year’s Day 2028 (ob­
+served).
+Statewide legal holidays. In general, a
+statewide legal holiday delays a due date for
+filing a return only if the IRS office where you’re
+required to file is located in that state. For indi­
+viduals, a statewide legal holiday also delays a
+due date for filing a return for residents of that
+state. A statewide legal holiday doesn’t delay a
+due date for making a federal tax deposit.
+Penalties and Interest. Whenever possible,
+you should take action before the listed due
+date. If you’re late, you may have to pay a pen­
+alty as well as interest on any overdue taxes.
+Be sure to follow all the tax laws that apply to
+you. In addition to civil penalties, criminal penal­
+ties may be imposed for intentionally not paying
+taxes, for intentionally filing a false return, or for
+not filing a required return.
+Use of private delivery services. You can
+use certain private delivery services (PDSs)
+designated by the IRS to meet the timely mail­
+ing as timely filing/paying rule for tax returns
+and payments.
+Go to IRS.gov/PDS for the current list of
+designated PDSs. For the IRS mailing address
+to use if you’re using a PDS, go to IRS.gov/
+PDSStreetAddresses. Select the mailing ad­
+dress listed on the webpage that is in the same
+state as the address to which you would mail
+the return without a payment, as shown in the
+instructions for your tax return.
+The PDS can tell you how to get written
+proof of the mailing date.
+Caution: PDSs can’t deliver items to P.O.
+boxes. You must use the U.S. Postal Service to
+mail any item to an IRS P.O. box address.
+General Tax Calendar
+This tax calendar has the due dates for 2027
+that most taxpayers will need. Employers and
+persons who pay excise taxes should also use
+the Employer’s Tax Calendar and the Excise Tax
+Calendar, later.
+Fiscal-year taxpayers. If you file your income
+tax return for a fiscal year rather than the calen­
+dar year, you must change some of the dates
+in this calendar. These changes are described
+under Fiscal-Year Taxpayers at the end of this
+calendar.
+First Quarter
+The first quarter of a calendar year is made up
+of January, February, and March.
+January 11
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during December,
+report them to your employer. See Pub. 531,
+Reporting Tip Income, for more information
+on how to report tips to your employer.
+January 15
+Individuals.
+Make a payment of your esti­
+mated tax for 2026 if you didn’t pay your in­
+come tax for the year through withholding (or
+didn’t pay in enough tax that way). See Form
+1040-ES for more information, including how
+to make estimated tax payments electroni­
+cally. This is the final installment date for
+2026 estimated tax payments. However, you
+don’t have to make this payment if you file
+your 2026 return (Form 1040 or Form
+1040-SR) and pay all tax due by February 1,
+2027.
+Farmers and fishermen.
+Pay your esti­
+mated tax for 2026. See Form 1040-ES for
+more information, including how to make esti­
+mated tax payments electronically. You have
+until April 15 to file your 2026 income tax re­
+turn (Form 1040 or Form 1040-SR). If you
+don’t pay your estimated tax by January 15,
+you must file your 2026 return and pay all tax
+due by March 1, 2027, to avoid an estimated
+tax penalty.
+February 1
+Individuals who must make estimated tax
+payments.
+If you didn’t pay your last in­
+stallment of estimated tax by January 15, you
+may choose (but aren’t required) to file your
+income tax return (Form 1040 or Form
+1040-SR) for 2026 by February 1. Filing your
+3
+DRAFT
+DRAFT
+For more information about IRS Direct Pay,
+go to IRS.gov/DirectPay. For more informa­
+tion about creating and accessing your
+IRS individual tax account, go to IRS.gov/
+Account.
+• Businesses can e-file certain business tax
+returns such as Forms 1120, 1120-S, and
+1065; certain employment tax returns such
+as Forms 940 and 941; certain excise tax
+returns such as Forms 720, 2290, and
+8849; and Form 1099 and other informa­
+tion returns. Go to IRS.gov/BusinessEfile
+for more information. Most businesses can
+make a variety of tax payments, including
+estimated tax payments, federal tax depos­
+its, and paying a balance due on your re­
+turn, using the Electronic Federal Tax Pay­
+ment System (EFTPS), IRS Direct Pay, or
+your IRS business tax account. For more
+information about EFTPS or to enroll in
+EFTPS, go to EFTPS.gov. Also see Elec­
+tronic deposit requirement, later, for the
+EFTPS phone numbers. For more informa­
+tion about IRS Direct Pay, go to IRS.gov/
+DirectPay. For more information about cre­
+ating and accessing your IRS business tax
+account, go to IRS.gov/BusinessAccount.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+All businesses.
+Give annual information
+statements to recipients of certain payments
+you made during 2026. You can use the ap­
+propriate version of Form 1099 or other infor­
+mation return. Form 1099 can be issued elec­
+tronically with the consent of the recipient.
+Payments that may be covered include the
+following.
+• Cash payments for fish (or other aquatic
+life) purchased from anyone engaged in
+the trade or business of catching fish.
+• Compensation for workers who aren’t
+considered employees (including fishing
+boat proceeds to crew members).
+• Dividends and other corporate distribu­
+tions.
+• Interest.
+• Rent.
+• Royalties.
+• Payments of Indian gaming profits to
+tribal members.
+• Profit-sharing distributions.
+• Retirement plan distributions.
+• Original issue discount.
+• Prizes and awards.
+• Medical and health care payments.
+• Debt cancellation (treated as payment to
+debtor).
+• Cash payments over $10,000. See the
+Instructions for Form 8300.
+See Pub. 1099 for information on what pay­
+ments are covered, how much the payment
+must be before a statement is required, which
+form to use, when to file, and extensions of
+time to provide statements to the IRS. Form
+1099-B, Proceeds From Broker and Barter Ex­
+change Transactions; Form 1099-S, Proceeds
+From Real Estate Transactions; and certain re­
+porting on Form 1099-MISC, Miscellaneous In­
+formation, are due to recipients by February 16.
+Payers
+of nonemployee compensation.
+File Form 1099-NEC for nonemployee
+compensation paid in 2026.
+Issuers of certified long-term care premium
+and charges.
+File Form 1099-LPS to
+report premiums and charges paid for certi­
+fied long-term care insurance if you filed a
+long-term care premium statement with a de­
+fined contribution plan with respect to a poli­
+cyholder’s request for qualified long-term
+care distributions. For information on giving
+Form 1099-LPS to the policyholder and to the
+insured, see the Instructions for Form
+1099-LPS.
+February 10
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during January, re­
+port them to your employer. See Pub. 531 for
+more information on how to report tips to your
+employer.
+4
+February 16
+Individuals.
+If you claimed exemption
+from income tax withholding last year on the
+Form W-4 you gave your employer, you must
+file a new Form W-4 by this date to continue
+your exemption for another year.
+All businesses.
+Give annual information
+statements to recipients of certain payments
+you made during 2026. You can use the ap­
+propriate version of Form 1099 or other infor­
+mation return. Form 1099 can be issued elec­
+tronically with the consent of the recipient.
+This due date applies only to the following
+types of payments.
+• All payments reported on Form 1099-B.
+• All payments reported on Form 1099-S.
+• Substitute payments reported in box 8
+or gross proceeds paid to an attorney
+reported in box 10 of Form 1099-MISC.
+March 1
+All businesses.
+File information returns
+(for example, certain Forms 1099) for certain
+payments you made during 2026. These pay­
+ments are described under All businesses
+under February 1, earlier. However, Form
+1099-LPS or Form 1099-NEC must be filed
+by February 1. There are different forms for
+different types of payments. Use a separate
+Form 1096 to summarize and transmit the
+forms for each type of payment. See Pub.
+1099 for information on what payments are
+covered, how much the payment must be be­
+fore a return is required, which form to use,
+and extensions of time to file.
+If you file Forms 1097, 1098, 1099 (except
+Form 1099-NEC), 3921, 3922, or W-2G elec­
+tronically, your due date for filing them with the
+IRS will be extended to March 31. The due date
+for giving the recipient these forms generally
+remains February 1.
+Farmers and fishermen.
+File your 2026
+income tax return (Form 1040 or Form
+1040-SR) and pay all tax due. However, you
+have until April 15 to file if you paid your 2026
+estimated tax by January 15, 2027.
+March 10
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during February,
+report them to your employer. See Pub. 531
+for more information on how to report tips to
+your employer.
+March 15
+Partnerships.
+File a 2026 calendar year
+return (Form 1065), U.S. Return of Partner­
+ship Income. Provide each partner with a
+copy of their Schedule K-1 (Form 1065), Part­
+ner’s Share of Income, Deductions, Credits,
+etc., or substitute Schedule K-1 (Form 1065),
+and, if applicable, Schedule K-3 (Form 1065),
+Partner’s Share of Income, Deductions, Cred­
+its, etc.—International, or substitute Sched­
+ule K-3 (Form 1065).
+To request an automatic 6-month extension
+of time to file the return, file Form 7004,
+Application for Automatic Extension of Time To
+File Certain Business Income Tax, Information,
+and Other Returns. Then, file the return and
+provide each partner with a copy of their final
+or amended (if required) Schedule K-1 (Form
+1065) and, if applicable, Schedule K-3 (Form
+1065) by September 15.
+S corporations.
+File a 2026 calendar year
+income tax return (Form 1120-S), U.S. In­
+come Tax Return for an S Corporation and
+pay any tax due. Provide each shareholder
+with a copy of their Schedule K-1 (Form
+1120-S), Shareholder’s Share of Income, De­
+ductions, Credits, etc., or substitute Sched­
+ule K-1 (Form 1120-S), and, if applicable,
+Schedule K-3 (Form 1120-S), Shareholder’s
+Share of Income, Deductions, Credits,
+etc.—International, or substitute Sched­
+ule K-3 (Form 1120-S).
+To request an automatic 6-month extension
+of time to file the return, file Form 7004 and
+deposit what you estimate you owe in tax. Then,
+file the return; pay any tax, interest, and penal­
+ties due; and provide each shareholder with a
+copy of their Schedule K-1 (Form 1120-S) and,
+if applicable, Schedule K-3 (Form 1120-S) by
+September 15.
+S corporation election.
+File Form 2553,
+Election by a Small Business Corporation, to
+elect to be treated as an S corporation begin­
+ning with calendar year 2027. If Form 2553 is
+filed late, S corporation treatment will begin
+with calendar year 2028.
+March 31
+Electronic filing of Forms 1097, 1098, 1099,
+3921, 3922, and W-2G.
+File Forms
+1097, 1098, 1099 (except Form 1099-NEC),
+3921, 3922, and W-2G with the IRS. This due
+date applies only if you file electronically. Oth­
+erwise, see All businesses under March 1,
+earlier.
+The due date for giving the recipient these
+forms generally remains February 1.
+For information about filing Forms 1097,
+1098, 1099, 3921, 3922, and W-2G electroni­
+cally, see Pub. 5717.
+Second Quarter
+The second quarter of a calendar year is made
+up of April, May, and June.
+April 12
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during March, re­
+port them to your employer. See Pub. 531 for
+more information on how to report tips to your
+employer.
+April 15
+Individuals.
+File a 2026 Form 1040 or
+Form 1040-SR and pay any tax due. If you
+want an automatic 6-month extension of time
+to file the return, file Form 4868 and pay what
+you estimate you owe in tax to avoid penal­
+ties and interest. For more information, see
+Publication 509 (2027)
+DRAFT
+DRAFT
+return and paying all tax due by February 1
+prevents any penalty for late payment of the
+last installment. If you can’t file and pay your
+tax by February 1, file and pay your tax by
+April 15.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+Form 4868. Then, file Form 1040 or Form
+1040-SR by October 15.
+If you’re not paying your 2027 income tax
+through withholding (or won’t pay in enough tax
+during the year that way), pay the first install­
+ment of your 2027 estimated tax. See Form
+1040-ES for more information, including how
+to make estimated tax payments electronically.
+Also see Pub. 505.
+Corporations.
+File a 2026 calendar year
+income tax return (Form 1120) and pay any
+tax due. If you want an automatic 6-month ex­
+tension of time to file the return, file Form
+7004 and deposit what you estimate you owe
+in taxes.
+Deposit the first installment of estimated in­
+come tax for 2027.
+May 10
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during April, report
+them to your employer. See Pub. 531 for
+more information on how to report tips to your
+employer.
+June 10
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during May, report
+them to your employer. See Pub. 531 for
+more information on how to report tips to your
+employer.
+June 15
+Individuals.
+If you’re a U.S. citizen or resi­
+dent alien living and working (or on military
+duty) outside the United States and Puerto
+Rico, file Form 1040 or Form 1040-SR and
+pay any tax, interest, and penalties due. Oth­
+erwise, see Individuals under April 15, earlier.
+If you want additional time to file your return,
+file Form 4868 to obtain 4 additional months
+to file and pay what you estimate you owe in
+tax to avoid penalties and interest. Then, file
+Form 1040 or Form 1040-SR by October 15.
+However, if you’re a participant in a combat
+zone, you may be able to further extend the
+filing deadline. See Pub. 3, Armed Forces’ Tax
+Guide.
+Individuals.
+Make a payment of your 2027
+estimated tax if you’re not paying your income
+tax for the year through withholding (or won’t
+pay in enough tax that way). See Form
+Publication 509 (2027)
+Corporations.
+Deposit the second install­
+ment of estimated income tax for 2027.
+Third Quarter
+The third quarter of a calendar year is made up
+of July, August, and September.
+July 12
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during June, report
+them to your employer. See Pub. 531 for
+more information on how to report tips to your
+employer.
+August 10
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during July, report
+them to your employer. See Pub. 531 for
+more information on how to report tips to your
+employer.
+September 10
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during August, re­
+port them to your employer. See Pub. 531 for
+more information on how to report tips to your
+employer.
+September 15
+Individuals.
+Make a payment of your 2027
+estimated tax if you’re not paying your income
+tax for the year through withholding (or won’t
+pay in enough tax that way). See Form
+1040-ES for more information, including how
+to make estimated tax payments electroni­
+cally. This is the third installment date for esti­
+mated tax in 2027. Also see Pub. 505.
+Partnerships.
+File a 2026 calendar year
+return (Form 1065). This due date applies
+only if you timely requested an automatic
+6-month extension. Otherwise, see Partner­
+ships under March 15, earlier. Provide each
+partner with a copy of their final or amended
+Schedule K-1 (Form 1065) or substitute
+Schedule K-1 (Form 1065) and, if applicable,
+Schedule K-3 (Form 1065) or substitute
+Schedule K-3 (Form 1065).
+S corporations.
+File a 2026 calendar year
+income tax return (Form 1120-S) and pay any
+tax, interest, and penalties due. This due
+date applies only if you timely requested an
+automatic 6-month extension of time to file
+the return. Otherwise, see S corporations un­
+der March 15, earlier. Provide each share­
+holder with a copy of their final or amended
+Schedule K-1 (Form 1120-S) or substitute
+Schedule K-1 (Form 1120-S) and, if applica­
+ble, Schedule K-3 (Form 1120-S) or substi­
+tute Schedule K-3 (Form 1120-S).
+Corporations.
+Deposit the third install­
+ment of estimated income tax for 2027.
+Fourth Quarter
+The fourth quarter of a calendar year is made
+up of October, November, and December.
+October 12
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during September,
+report them to your employer. See Pub. 531
+for more information on how to report tips to
+your employer.
+October 15
+Individuals.
+If you have an automatic
+6-month extension to file your income tax re­
+turn for 2026, file Form 1040 or Form
+1040-SR and pay any tax, interest, and pen­
+alties due.
+Corporations.
+File a 2026 calendar year
+income tax return (Form 1120) and pay any
+tax, interest, and penalties due. This due
+date applies only if you timely requested an
+automatic 6-month extension. Otherwise, see
+Corporations under April 15, earlier.
+November 10
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during October, re­
+port them to your employer. See Pub. 531 for
+more information on how to report tips to your
+employer.
+December 10
+Employees who work for tips.
+If you re­
+ceived $20 or more in tips during November,
+report them to your employer. See Pub. 531
+for more information on how to report tips to
+your employer.
+December 15
+Corporations.
+Deposit the fourth install­
+ment of estimated income tax for 2027.
+Fiscal-Year Taxpayers
+If you use a fiscal year (rather than the calendar
+year) as your tax year, you should change some
+of the dates in this calendar. Use the following
+general guidelines to make these changes.
+Tip: The 3 months that make up each quarter
+of a fiscal year may be different from those of
+each calendar quarter, depending on when the
+fiscal year begins. Also see Saturday, Sunday,
+or legal holiday, earlier.
+Individuals
+Form 1040 or Form 1040-SR. This form is
+due on the 15th day of the 4th month after the
+end of your tax year. Form 4868 is used to re­
+quest an automatic 6-month extension of time
+to file Form 1040 or Form 1040-SR.
+5
+DRAFT
+DRAFT
+Household employers.
+If you paid cash
+wages of $3,000 or more in 2026 to a house­
+hold employee, you must file Schedule H
+(Form 1040), Household Employment Taxes.
+If you’re required to file a federal income tax
+return (Form 1040 or Form 1040-SR), file
+Schedule H (Form 1040) with the return and
+report any household employment taxes. Re­
+port any federal unemployment (FUTA) tax on
+Schedule H (Form 1040) if you paid total
+cash wages of $1,000 or more in any calen­
+dar quarter of 2025 or 2026 to household em­
+ployees. Also report any income tax you with­
+held for your household employees. For more
+information, see Pub. 926.
+1040-ES for more information, including how
+to make estimated tax payments electroni­
+cally. This is the second installment date for
+estimated tax in 2027. Also see Pub. 505.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+Estimated tax payments. Payments are due
+on the 15th day of the 4th, 6th, and 9th months
+of your tax year and on the 15th day of the
+1st month after your tax year ends. See Form
+1040-ES for more information, including how to
+make estimated tax payments electronically.
+Partnerships
+Form 1065. This form is due on the 15th day of
+the 3rd month after the end of the partnership’s
+tax year. Provide each partner with a copy of
+their Schedule K-1 (Form 1065) or substitute
+Schedule K-1 (Form 1065) and, if applicable,
+Schedule K-3 (Form 1065) or substitute Sched­
+ule K-3 (Form 1065) by the 15th day of the
+3rd month after the end of the partnership’s
+tax year. Form 7004 is used to request an au­
+tomatic 6-month extension of time to file Form
+1065.
+Form 1120 (or Form 7004). This form is due
+on the 15th day of the 4th month after the end of
+the corporation’s tax year. Form 7004 is used to
+request an automatic 6-month extension of time
+to file Form 1120.
+Form 1120-S (or Form 7004). This form is
+due on the 15th day of the 3rd month after the
+end of the corporation’s tax year. Provide each
+shareholder with a copy of their Schedule K-1
+(Form 1120-S) or substitute Schedule K-1
+(Form 1120-S) and, if applicable, Schedule K-3
+(Form 1120-S) or substitute Schedule K-3
+(Form 1120-S) by the 15th day of the 3rd month
+after the end of the corporation’s tax year. Form
+7004 is used to request an automatic 6-month
+extension of time to file Form 1120-S.
+Estimated tax payments. Payments are due
+on the 15th day of the 4th, 6th, 9th, and 12th
+months of the corporation’s tax year.
+Form 2553. This form is used to choose S cor­
+poration treatment. It is due no more than 2
+months and 15 days after the beginning of the
+tax year the election is to take effect or at any
+time during the preceding tax year.
+Employer’s Tax Calendar
+This tax calendar covers various due dates of
+interest to employers. Principally, it covers the
+following federal taxes.
+• Income tax you withhold from your employ­
+ees’ wages or from nonpayroll amounts
+you pay out.
+• Social security and Medicare taxes (FICA
+taxes) you withhold from your employees’
+wages and the social security and Medi­
+care taxes you must pay as an employer.
+• Federal unemployment (FUTA) tax you
+must pay as an employer.
+The calendar lists due dates for filing returns
+and for making deposits of these three taxes
+throughout the year. Use this calendar with Pub.
+15, which gives the deposit rules.
+1. Form 940, Employer’s Annual Federal Un­
+employment (FUTA) Tax Return. This form
+is due the last day of the first calendar
+month after the calendar year ends. Use it
+to report the FUTA tax on wages you paid.
+All employers. Give your employees their cop­
+ies of Form W-2, Wage and Tax Statement,
+for 2026 by February 1, 2027. If the employee
+agreed to receive Form W-2 electronically, have
+it posted on a website and notify the employee
+of the posting.
+January 15
+2. Form 941, Employer’s QUARTERLY Fed­
+eral Tax Return. This form is due the last
+day of the first calendar month after the
+calendar quarter ends. Use it to report so­
+cial security and Medicare taxes and with­
+held income taxes on wages if your em­
+ployees aren’t farm workers or household
+employees.
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+December 2026.
+3. Form 943, Employer’s Annual Federal Tax
+Return for Agricultural Employees. This
+form is due the last day of the first calen­
+dar month after the calendar year ends.
+Use it to report social security and Medi­
+care taxes and withheld income taxes on
+wages if your employees are farm workers.
+February 1
+4. Form 944, Employer’s ANNUAL Federal
+Tax Return. This form is due the last day
+of the first calendar month after the cal­
+endar year ends. Certain small employers
+use it instead of Form 941 to report social
+security and Medicare taxes and withheld
+income tax.
+5. Form 945, Annual Return of Withheld Fed­
+eral Income Tax. This form is due the last
+day of the first calendar month after the
+calendar year ends. Use it to report in­
+come tax withheld on all nonpayroll items.
+A list of nonpayroll items is available in the
+Instructions for Form 945.
+Fiscal-year taxpayers. The dates in this cal­
+endar apply whether you use a fiscal year or
+the calendar year as your tax year. The only
+exception is the date for filing forms in the Form
+5500 series, for example, Forms 5500, Annual
+Return/Report of Employee Benefit Plan, and
+5500-EZ, Annual Return of A One-Participant
+(Owners/Partners and Their Spouses) Retire­
+ment Plan or A Foreign Plan. These employee
+benefit plan forms are due by the last day of
+the seventh month after the plan year ends. See
+All employers under August 2, later. For more
+information on filing these forms, go to IRS.gov/
+Form5500.
+Extended due dates. If you timely deposit in
+full the tax you’re required to report on Form
+940, 941, 943, 944, or 945, you may file the
+return by the 10th day of the 2nd month that
+follows the end of the return period.
+Caution: If you’re subject to the semiweekly
+deposit rule, use Table 2 near the end of this
+publication for your deposit due dates. How­
+ever, if you accumulate $100,000 or more of
+taxes on any day during a deposit period, you
+must deposit the tax by the next business day
+instead of the date shown in Table 2.
+First Quarter
+The first quarter of a calendar year is made up
+of January, February, and March.
+6
+During January
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in December 2026.
+All employers.
+Give your employees their
+copies of Form W-2 for 2026. If an employee
+agreed to receive Form W-2 electronically,
+have it posted on a website and notify the
+employee of the posting.
+File Form W-3, Transmittal of Wage and Tax
+Statements, along with Copy A of all the Forms
+W-2 you issued for 2026.
+Payers
+of nonemployee compensation.
+File Form 1099-NEC for nonemployee
+compensation paid in 2026.
+Payers of gambling winnings.
+If you ei­
+ther paid reportable gambling winnings or
+withheld income tax from gambling winnings,
+give the winners their copies of Form W-2G.
+Nonpayroll taxes.
+File Form 945 to report
+income tax withheld for 2026 on all nonpay­
+roll items, including backup withholding and
+withholding on pensions, annuities, IRAs,
+gambling winnings, and payments of Indian
+gaming profits to tribal members. Deposit or
+pay any undeposited tax under the accuracy
+of deposits rule. If your tax liability is less than
+$2,500, you can pay it in full with a timely filed
+return. If you deposited the tax for the year
+timely, properly, and in full, you have until
+February 10 to file the return.
+Social security, Medicare, and withheld in­
+come tax.
+File Form 941 for the fourth
+quarter of 2026. Deposit or pay any undepos­
+ited tax under the accuracy of deposits rule. If
+your tax liability is less than $2,500, you can
+pay it in full with a timely filed return. If you
+deposited the tax for the quarter timely, prop­
+erly, and in full, you have until February 10 to
+file the return.
+Certain small employers.
+File Form 944
+to report social security and Medicare taxes
+and withheld income tax for 2026. Deposit or
+pay any undeposited tax under the accuracy
+of deposits rule. If your tax liability is $2,500
+or more for 2026 but less than $2,500 for the
+fourth quarter, deposit any undeposited tax or
+pay it in full with a timely filed return. If you
+deposited the tax for the year timely, properly,
+and in full, you have until February 10 to file
+the return.
+Publication 509 (2027)
+DRAFT
+DRAFT
+Corporations and S Corporations
+Forms you may need. The following is a list
+and description of the primary employment tax
+forms you may need.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+Farm employers.
+File Form 943 to report
+social security and Medicare taxes and with­
+held income tax for 2026. Deposit or pay any
+undeposited tax under the accuracy of de­
+posits rule. If your tax liability is less than
+$2,500, you can pay it in full with a timely filed
+return. If you deposited the tax for the year
+timely, properly, and in full, you have until
+February 10 to file the return.
+Federal unemployment (FUTA) tax.
+File
+Form 940 for 2026. If your undeposited tax is
+$500 or less, you can either pay it with your
+return or deposit it. If it is more than $500,
+you must deposit it. However, if you depos­
+ited the tax for the year timely, properly, and
+in full, you have until February 10 to file the
+return.
+February 10
+Social security, Medicare, and withheld in­
+come tax.
+File Form 941 for the fourth
+quarter of 2026. This due date applies only if
+you deposited the tax for the quarter timely,
+properly, and in full.
+Certain small employers.
+File Form 944
+to report social security and Medicare taxes
+and withheld income tax for 2026. This due
+date applies only if you deposited the tax for
+the year timely, properly, and in full.
+Health coverage reporting to IRS.
+If
+you’re an Applicable Large Employer, file pa­
+per Forms 1094-C, Transmittal of Em­
+ployer-Provided Health Insurance Offer and
+Coverage Information Returns, and 1095-C
+with the IRS. For all other providers of mini­
+mum essential coverage, file paper Forms
+1094-B, Transmittal of Health Coverage Infor­
+mation Returns, and 1095-B with the IRS. If
+you’re filing any of these forms with the IRS
+electronically, your due date for filing them
+will be extended to March 31. See the In­
+structions for Forms 1094-B and 1095-B, and
+the Instructions for Forms 1094-C and
+1095-C for more information about the infor­
+mation reporting requirements.
+Large food and beverage establishment
+employers.
+File Form 8027, Employer’s
+Annual Information Return of Tip Income and
+Allocated Tips. Use Form 8027-T, Transmittal
+of Employer’s Annual Information Return of
+Tip Income and Allocated Tips, to summarize
+and transmit paper Forms 8027 if you have
+more than one establishment.
+If you file Forms 8027 electronically, your
+due date for filing them with the IRS will be
+extended to March 31.
+March 2
+Federal unemployment (FUTA) tax.
+File
+Form 940 for 2026. This due date applies
+only if you deposited the tax for the year
+timely, properly, and in full.
+Health coverage reporting to employees.
+If you’re an Applicable Large Employer,
+provide Form 1095-C, Employer-Provided
+Health Insurance Offer and Coverage, to
+full-time employees. For all other providers of
+minimum essential coverage, provide Form
+1095-B, Health Coverage, to responsible in­
+dividuals. See the Instructions for Forms
+1094-B and 1095-B, and the Instructions for
+Forms 1094-C and 1095-C for more informa­
+tion about the information reporting require­
+ments.
+February 16
+March 15
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+January.
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+February.
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in January.
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in February.
+February 17
+March 31
+All employers.
+Begin withholding income
+tax from the pay of any employee who
+claimed exemption from withholding in 2026,
+but didn’t give you Form W-4 to continue the
+exemption this year.
+Electronic filing of Forms W-2G.
+File
+copies of all the Forms W-2G you issued for
+2026. This due date applies only if you elec­
+tronically file. Otherwise, see Payers of gam­
+bling winnings under March 1, earlier.
+The due date for giving the recipient these
+forms remains February 1.
+For information about filing Forms W-2G
+electronically, see Pub. 5717.
+Farm employers.
+File Form 943 to report
+social security and Medicare taxes and with­
+held income tax for 2026. This due date ap­
+plies only if you deposited the tax for the year
+timely, properly, and in full.
+March 1
+Payers of gambling winnings.
+File Form
+1096 along with Copy A of all the Forms
+W-2G you issued for 2026.
+Publication 509 (2027)
+only if you electronically file. Otherwise, see
+Large food and beverage establishment em­
+ployers under March 1, earlier.
+Electronic filing of Forms 1094-C and
+1095-C and Forms 1094-B and 1095-B.
+If you’re an Applicable Large Employer,
+file electronic Forms 1094-C and 1095-C with
+the IRS. For all other providers of minimum
+essential coverage, file electronic Forms
+1094-B and 1095-B with the IRS. Otherwise,
+see Health coverage reporting to IRS under
+March 1, earlier.
+Second Quarter
+The second quarter is made up of April, May,
+and June.
+April 15
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+March.
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in March.
+Household employers.
+If you paid cash
+wages of $3,000 or more in 2026 to a house­
+hold employee, you must file Schedule H
+(Form 1040). If you’re required to file a federal
+income tax return (Form 1040 or Form
+1040-SR), file Schedule H (Form 1040) with
+the return and report any household employ­
+ment taxes. Report any federal unemploy­
+ment (FUTA) tax on Schedule H (Form 1040)
+if you paid total cash wages of $1,000 or
+more in any calendar quarter of 2025 or 2026
+to household employees. Also report any in­
+come tax you withheld for your household
+employees. For more information, see Pub.
+926.
+April 30
+Social security, Medicare, and withheld in­
+come tax.
+File Form 941 for the first
+quarter of 2027. Deposit or pay any undepos­
+ited tax under the accuracy of deposits rule. If
+your tax liability is less than $2,500, you can
+pay it in full with a timely filed return. If you
+deposited the tax for the quarter timely, prop­
+erly, and in full, you have until May 10 to file
+the return.
+Federal unemployment (FUTA) tax.
+De­
+posit the tax owed through March if more
+than $500.
+May 10
+Social security, Medicare, and withheld in­
+come tax.
+File Form 941 for the first
+quarter of 2027. This due date applies only if
+you deposited the tax for the quarter timely,
+properly, and in full.
+Electronic filing of Forms 8027.
+File
+Forms 8027 for 2026. This due date applies
+7
+DRAFT
+DRAFT
+Nonpayroll taxes.
+File Form 945 to report
+income tax withheld for 2026 on all nonpay­
+roll items. This due date applies only if you
+deposited the tax for the year timely, properly,
+and in full.
+If you file Forms W-2G electronically, your
+due date for filing them with the IRS will be
+extended to March 31. The due date for giving
+the recipient these forms remains February 1.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+May 17
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+April.
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in April.
+June 15
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+May.
+August 16
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+July.
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in July.
+September 15
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+August.
+Third Quarter
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in August.
+The third quarter of a calendar year is made up
+of July, August, and September.
+Fourth Quarter
+July 15
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+June.
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in June.
+August 2
+Social security, Medicare, and withheld in­
+come tax.
+File Form 941 for the second
+quarter of 2027. Deposit or pay any undepos­
+ited tax under the accuracy of deposits rule. If
+your tax liability is less than $2,500, you can
+pay it in full with a timely filed return. If you
+deposited the tax for the quarter timely, prop­
+erly, and in full, you have until August 10 to
+file the return.
+Certain small employers.
+Deposit any
+undeposited tax if your tax liability is $2,500
+or more for 2027 but less than $2,500 for the
+second quarter.
+Federal unemployment (FUTA) tax.
+De­
+posit the tax owed through June if more than
+$500.
+All employers.
+If you maintain an em­
+ployee benefit plan, such as a pension,
+profit-sharing, or stock bonus plan, file Form
+5500 or 5500-EZ for calendar year 2026. If
+you use a fiscal year as your plan year, file
+the form by the last day of the seventh month
+after the plan year ends. For more information
+on filing these forms, go to IRS.gov/
+Form5500.
+August 10
+Social security, Medicare, and withheld in­
+come tax.
+File Form 941 for the second
+quarter of 2027. This due date applies only if
+8
+The fourth quarter of a calendar year is made
+up of October, November, and December.
+October 15
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+September.
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in September.
+During November
+Income tax withholding.
+Encourage em­
+ployees to fill out a new Form W-4 for 2028 if
+they experienced any personal or financial
+changes. Examples of changes that could re­
+quire a new Form W-4 include changing the
+filing status on a tax return, changing the
+number of jobs worked during the year, and
+other income, deductions, or credits. The
+2028 revision of Form W-4 will be available at
+IRS.gov/FormW4 by mid-December. Encour­
+age your employees to use the IRS Tax With­
+holding Estimator available at IRS.gov/
+W4App.
+November 1
+Social security, Medicare, and withheld in­
+come tax.
+File Form 941 for the third
+quarter of 2027. Deposit or pay any undepos­
+ited tax under the accuracy of deposits rule. If
+your tax liability is less than $2,500, you can
+pay it in full with a timely filed return. If you
+deposited the tax for the quarter timely, prop­
+erly, and in full, you have until November 10
+to file the return.
+Certain small employers.
+Deposit any
+undeposited tax if your tax liability is $2,500
+or more for 2027 but less than $2,500 for the
+third quarter.
+Federal unemployment (FUTA) tax.
+De­
+posit the tax owed through September if more
+than $500.
+November 10
+Social security, Medicare, and withheld in­
+come tax.
+File Form 941 for the third
+quarter of 2027. This due date applies only if
+you deposited the tax for the quarter timely,
+properly, and in full.
+November 15
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+October.
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in October.
+December 15
+Social security, Medicare, and withheld in­
+come tax.
+If the monthly deposit rule
+applies, deposit the tax for payments made in
+November.
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in November.
+Excise Tax Calendar
+This tax calendar gives the due dates for filing
+returns and making deposits of excise taxes.
+Use this calendar with Pub. 510. Also see the
+instructions for Forms 11-C, 720, 730, and 2290
+for more information.
+Forms you may need. The following is a list
+and description of the excise tax forms you may
+need.
+1. Form 11-C, Occupational Tax and Regis­
+tration Return for Wagering. Use this form
+to register any wagering activity and to
+pay an occupational tax on wagering. File
+Form 11-C if you’re in the business of
+accepting wagers, including conducting a
+wagering pool or lottery, or are an agent of
+someone who accepts wagers. You must
+file the form before you begin accepting
+wagers. After that, file the form by July 1 of
+each year. Also see Form 730 below.
+2. Form 720, Quarterly Federal Excise Tax
+Return. File this form by the last day of the
+month following the calendar quarter. Use
+this form to report a wide variety of excise
+taxes, including:
+a. Environmental taxes,
+b. Communications and air transporta­
+tion taxes,
+c. Fuel taxes,
+d. Retail tax,
+e. Ship passenger tax, and
+f. Manufacturers taxes.
+Publication 509 (2027)
+DRAFT
+DRAFT
+Nonpayroll withholding.
+If the monthly
+deposit rule applies, deposit the tax for pay­
+ments made in May.
+you deposited the tax for the quarter timely,
+properly, and in full.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+3. Form 730, Monthly Tax Return for Wagers.
+Use this form to pay an excise tax on wa­
+gers you accept. File this form for each
+month by the last day of the following
+month. Also see Form 11-C above.
+4. Form 2290, Heavy Highway Vehicle Use
+Tax Return. Use this form to pay the fed­
+eral use tax on heavy highway vehicles
+registered in your name. File this form by
+the last day of the month following the
+month of the vehicle’s first taxable use in
+the tax period. The tax period begins on
+July 1 and ends the following June 30. You
+must pay the full year’s tax on all vehicles
+you have in use during the month of July.
+You must also pay a partial-year tax on
+taxable vehicles that you put into use in a
+month after July. For more information, see
+the Instructions for Form 2290.
+Adjustments for Saturday, Sunday, or legal
+holidays. Generally, if a due date falls on a
+Saturday, Sunday, or legal holiday, the due date
+is delayed until the next day that isn’t a Satur­
+day, Sunday, or legal holiday. For excise taxes,
+there are two exceptions to this rule.
+• For deposits of regular method taxes, if
+the due date is a Saturday, Sunday, or legal
+holiday, the due date is the immediately
+preceding day that isn’t a Saturday, Sun­
+day, or legal holiday.
+• Under the special September deposit
+rules, if the due date falls on a Saturday,
+the deposit is due on the preceding Friday.
+If the due date falls on a Sunday, the de­
+posit is due on the following Monday. For
+more information, see the Instructions for
+Form 720.
+The Excise Tax Calendar has been adjusted
+for all of these provisions.
+Regular method taxes. These are taxes,
+other than alternative method taxes used for
+communication and air transportation taxes, re­
+ported on Form 720 for which deposits are re­
+quired.
+First Quarter
+The first quarter of a calendar year is made up
+of January, February, and March.
+January 12
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of Decem­
+ber 2026.
+January 14
+Regular method taxes.
+Deposit the tax
+for the last 16 days of December 2026.
+March 12
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 16 days of Decem­
+ber 2026.
+Regular method taxes.
+Deposit the tax
+for the last 13 days of February.
+March 25
+Regular method taxes.
+Deposit the tax
+for the first 15 days of January.
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 13 days of Febru­
+ary.
+February 1
+March 29
+Form 720 taxes.
+File Form 720 for the
+fourth quarter of 2026.
+Regular method taxes.
+Deposit the tax
+for the first 15 days of March.
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during December
+2026.
+March 31
+January 29
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in December 2026.
+February 10
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of Janu­
+ary.
+February 12
+Regular method taxes.
+Deposit the tax
+for the last 16 days of January.
+February 25
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 16 days of Janu­
+ary.
+February 26
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during February.
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in February.
+Second Quarter
+The second quarter of a calendar year is made
+up of April, May, and June.
+April 12
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of March.
+April 14
+Regular method taxes.
+Deposit the tax
+for the last 16 days of March.
+April 27
+Regular method taxes.
+Deposit the tax
+for the first 15 days of February.
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 16 days of March.
+March 1
+April 29
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during January.
+Regular method taxes.
+Deposit the tax
+for the first 15 days of April.
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in January.
+April 30
+March 10
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of Febru­
+ary.
+Form 720 taxes.
+quarter of 2027.
+File Form 720 for the first
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during March.
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in March.
+May 12
+Communications and air transportation
+taxes under the alternative method.
+Publication 509 (2027)
+9
+DRAFT
+DRAFT
+Fiscal-year taxpayers. The dates in this cal­
+endar apply whether you use a fiscal year or the
+calendar year as your tax year.
+January 27
+TREASURY/IRS AND OMB USE ONLY DRAFT
+July 1
+August 27
+May 14
+Occupational excise taxes.
+File Form
+11-C to register and pay the annual tax if
+you’re in the business of accepting wagers.
+Regular method taxes.
+Deposit the tax
+for the first 15 days of August.
+Regular method taxes.
+Deposit the tax
+for the last 15 days of April.
+July 12
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of April.
+May 26
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 15 days of April.
+July 14
+May 28
+Regular method taxes.
+Deposit the tax
+for the last 15 days of June.
+Regular method taxes.
+for the first 15 days of May.
+Deposit the tax
+June 1
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during April.
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in April.
+June 10
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of May.
+June 14
+Regular method taxes.
+for the last 16 days of May.
+Deposit the tax
+June 25
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 16 days of May.
+July 27
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 15 days of June.
+July 29
+Regular method taxes.
+for the first 15 days of July.
+Deposit the tax
+August 2
+Form 720 taxes.
+File Form 720 for the
+second quarter of 2027.
+Patient-Centered
+Outcomes
+Research
+(PCOR) Fee.
+File Form 720 annually to
+report and pay the fee on the second quarter
+Form 720 no later than July 31 of the calen­
+dar year immediately following the last day of
+the policy year or plan year to which the fee
+applies. If you file Form 720 only to report the
+fee, don’t file Form 720 for the first, third, or
+fourth quarters of the year.
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during June.
+June 29
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in June.
+Regular method taxes.
+Deposit the tax
+for the first 15 days of June.
+August 11
+June 30
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during May.
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in May.
+Floor stocks tax for ozone-depleting chemi­
+cals (IRS No. 20).
+Deposit the tax for
+January 1, 2027.
+Third Quarter
+The third quarter of a calendar year is made up
+of July, August, and September.
+10
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of July.
+August 13
+Regular method taxes.
+for the last 16 days of July.
+Deposit the tax
+August 25
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 16 days of July.
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the full year’s tax on all
+vehicles you have in use during the month of
+July.
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during July.
+September 10
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of August.
+September 14
+Regular method taxes.
+Deposit the tax
+for the last 16 days of August.
+September 27
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 16 days of August.
+September 29
+Regular method taxes.
+Deposit the tax
+for the first 15 days of September.
+Regular method taxes (special September
+deposit rule).
+Deposit the tax for the
+period beginning September 16 and ending
+September 26.
+Communications and air transportation
+taxes under the alternative method (spe­
+cial September deposit rule).
+Deposit
+the tax included in amounts billed or tickets
+sold during the period beginning September
+1 and ending September 11.
+September 30
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during August.
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in August.
+Fourth Quarter
+The fourth quarter of a calendar year is made
+up of October, November, and December.
+October 13
+Communications and air transportation
+taxes under the alternative method (spe­
+cial September deposit rule).
+Deposit
+the tax included in amounts billed or tickets
+sold during the period beginning September
+12 and ending September 15.
+Publication 509 (2027)
+DRAFT
+DRAFT
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of June.
+August 31
+TREASURY/IRS AND OMB USE ONLY DRAFT
+October 14
+November 10
+Regular method taxes (special September
+deposit rule).
+Deposit the tax for the
+last 4 days of September.
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of Octo­
+ber.
+October 27
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 15 days of Sep­
+tember.
+October 29
+Regular method taxes.
+Deposit the tax
+for the first 15 days of October.
+November 1
+Form 720 taxes.
+File Form 720 for the
+third quarter of 2027.
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in September.
+Publication 509 (2027)
+Regular method taxes.
+Deposit the tax
+for the last 16 days of October.
+November 26
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 16 days of Octo­
+ber.
+November 29
+Regular method taxes.
+Deposit the tax
+for the first 15 days of November.
+November 30
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during October.
+December 10
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the first 15 days of
+November.
+December 14
+Regular method taxes.
+Deposit the tax
+for the last 15 days of November.
+December 28
+Communications and air transportation
+taxes under the alternative method.
+Deposit the tax included in amounts billed or
+tickets sold during the last 15 days of Novem­
+ber.
+December 29
+Regular method taxes.
+Deposit the tax
+for the first 15 days of December.
+11
+DRAFT
+DRAFT
+Wagering tax.
+File Form 730 and pay the
+tax on wagers accepted during September.
+November 12
+Heavy highway vehicle use tax.
+File
+Form 2290 and pay the tax for vehicles first
+used in October.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+Table 2. Due Dates for Electronic Funds Transfer of Taxes for 2027 Under the Semiweekly Rule
+Second Quarter:
+Third Quarter:
+Fourth Quarter:
+Due Date
+Payroll Date
+Due Date
+Payroll Date
+Due Date
+Payroll Date
+Due Date
+Jan. 1
+Jan. 6
+Apr. 1–2
+Apr. 7
+July 1–2
+July 8
+Oct. 1
+Oct. 6
+Jan. 2–5
+Jan. 8
+Apr. 3–6
+Apr. 9
+July 3–6
+July 9
+Oct. 2–5
+Oct. 8
+Jan. 6–8
+Jan. 13
+Apr. 7–9
+Apr. 14
+July 7–9
+July 14
+Oct. 6–8
+Oct. 14
+Jan. 9–12
+Jan. 15
+Apr. 10–13
+Apr. 19
+July 10–13
+July 16
+Oct. 9–12
+Oct. 15
+Jan. 13–15
+Jan. 21
+Apr. 14–16
+Apr. 21
+July 14–16
+July 21
+Oct. 13–15
+Oct. 20
+Jan. 16–19
+Jan. 22
+Apr. 17–20
+Apr. 23
+July 17–20
+July 23
+Oct. 16–19
+Oct. 22
+Jan. 20–22
+Jan. 27
+Apr. 21–23
+Apr. 28
+July 21–23
+July 28
+Oct. 20–22
+Oct. 27
+Jan. 23–26
+Jan. 29
+Apr. 24–27
+Apr. 30
+July 24–27
+July 30
+Oct. 23–26
+Oct. 29
+Jan. 27–29
+Feb. 3
+Apr. 28–30
+May 5
+July 28–30
+Aug. 4
+Oct. 27–29
+Nov. 3
+Jan. 30– Feb. 2
+Feb. 5
+May 1–4
+May 7
+July 31–Aug. 3
+Aug. 6
+Oct. 30–Nov. 2
+Nov. 5
+Feb. 3–5
+Feb. 10
+May 5–7
+May 12
+Aug. 4–6
+Aug. 11
+Nov. 3–5
+Nov. 10
+Feb. 6–9
+Feb. 12
+May 8–11
+May 14
+Aug. 7–10
+Aug. 13
+Nov. 6–9
+Nov. 15
+Feb. 10–12
+Feb. 18
+May 12–14
+May 19
+Aug. 11–13
+Aug. 18
+Nov. 10–12
+Nov. 17
+Feb. 13–16
+Feb. 19
+May 15–18
+May 21
+Aug. 14–17
+Aug. 20
+Nov. 13–16
+Nov. 19
+Feb. 17–19
+Feb. 24
+May 19–21
+May 26
+Aug. 18–20
+Aug. 25
+Nov. 17–19
+Nov. 24
+Feb. 20–23
+Feb. 26
+May 22–25
+May 28
+Aug. 21–24
+Aug. 27
+Nov. 20–23
+Nov. 29
+Feb. 24–26
+Mar. 3
+May 26–28
+June 3
+Aug. 25–27
+Sept. 1
+Nov. 24–26
+Dec. 1
+Feb. 27–Mar. 2
+Mar. 5
+May 29–June 1
+June 4
+Aug. 28–31
+Sept. 3
+Nov. 27–30
+Dec. 3
+Mar. 3–5
+Mar. 10
+June 2–4
+June 9
+Sept. 1–3
+Sept. 9
+Dec. 1–3
+Dec. 8
+Mar. 6–9
+Mar. 12
+June 5–8
+June 11
+Sept. 4–7
+Sept. 10
+Dec. 4–7
+Dec. 10
+Mar. 10–12
+Mar. 17
+June 9–11
+June 16
+Sept. 8–10
+Sept. 15
+Dec. 8–10
+Dec. 15
+Mar. 13–16
+Mar. 19
+June 12–15
+June 21
+Sept. 11–14
+Sept. 17
+Dec. 11–14
+Dec. 17
+Mar. 17–19
+Mar. 24
+June 16–18
+June 23
+Sept. 15–17
+Sept. 22
+Dec. 15–17
+Dec. 22
+Mar. 20–23
+Mar. 26
+June 19–22
+June 25
+Sept. 18–21
+Sept. 24
+Dec. 18–21
+Dec. 27
+Mar. 24–26
+Mar. 31
+June 23–25
+June 30
+Sept. 22–24
+Sept. 29
+Dec. 22–24
+Dec. 29
+Mar. 27–30
+Apr. 2
+June 26–29
+July 2
+Sept. 25–28
+Oct. 1
+Dec. 25–28
+Jan. 3
+Mar. 31
+Apr. 7
+June 30
+July 8
+Sept. 29–30
+Oct. 6
+Dec. 29–31
+Jan. 5
+Note. This calendar reflects all legal holidays.
+How To Get Tax Help
+If you have questions about a tax issue; need
+help preparing your tax return; or want to view,
+download, or print forms, instructions, and pub­
+lications you may need, go to IRS.gov to find
+resources that can help you right away. Or you
+can go to IRS.gov/OrderForms to place an or­
+der.
+Free File Program. Go to IRS.gov/FFPubs to
+see if you qualify for no-cost online federal tax
+preparation, e-filing, and direct deposit or pay­
+ment options.
+Online account. Go to IRS.gov/Account to
+create an Individual, Business, or Tax Pro Ac­
+count. Individual and Business Tax Accounts
+allow you to securely access information about
+your federal tax account. A Tax Pro Account
+allows tax professionals to securely request and
+12
+manage authorizations and access taxpayer in­
+formation. Depending on the type of account,
+you can:
+• View the amount you owe and a break­
+down by tax year.
+• See payment plan details or apply for a
+new payment plan.
+• Make a payment or view 5 years of pay­
+ment history and any pending or sched­
+uled payments.
+• Access your tax records, including key
+data from your most recent tax return, and
+transcripts.
+• View digital copies of select notices from
+the IRS.
+• Approve or reject authorization requests
+from tax professionals.
+IRS app. Use the IRS app to securely access
+selected tax information and routine services
+from your phone. Learn about the IRS app at
+IRS.gov/App.
+Electronic payments and direct deposit. If
+you have access to U.S. banking services or
+electronic payment systems, you should use di­
+rect deposit for any refunds. If you don’t have
+a bank account, go to IRS.gov/DirectDeposit for
+more information on where to find a bank or
+credit union that can open an account online.
+The IRS recommends paying electronically
+whenever possible. You can pay directly from
+your bank account or use a debit card, credit
+card, or digital wallet. Visit IRS.gov/Payments
+to review all available payment options and in­
+structions.
+Tax law changes. Legislation affecting federal
+taxes, credits, and deductions was enacted in
+P.L. 119-21 on July 4, 2025. Go to IRS.gov/
+OBBB for more information and updates on how
+this legislation affects your taxes.
+Preparing and filing your tax return. Af­
+ter receiving all your wage and earnings state­
+ments (Forms W-2, W-2G, 1099-R, 1099-MISC,
+Publication 509 (2027)
+DRAFT
+DRAFT
+First Quarter:
+Payroll Date
+TREASURY/IRS AND OMB USE ONLY DRAFT
+Other free options for tax preparation. In
+addition to the Free File Program, you have
+other options for preparing and filing your return
+online or in your local community, if you qualify,
+including the following.
+• VITA. The Volunteer Income Tax Assis­
+tance (VITA) program offers free tax help
+to people with low-to-moderate incomes,
+persons with disabilities, and limited-Eng­
+lish-speaking taxpayers who need help
+preparing their own tax returns. Go to
+IRS.gov/VITA, download the free IRS app,
+or call 800-906-9887 for information on
+free tax return preparation.
+• TCE. The Tax Counseling for the Elderly
+(TCE) program offers free tax help for
+all taxpayers, particularly those who are
+60 years of age and older. TCE volun­
+teers specialize in answering questions
+about pensions and retirement-related is­
+sues unique to seniors. Go to IRS.gov/TCE
+or download the free IRS app for informa­
+tion on free tax return preparation.
+• MilTax. Members of the U.S. Armed
+Forces and qualified veterans may use
+MilTax, a free tax service offered by the
+Department of Defense through Military
+OneSource. For more information, go to
+MilitaryOneSource (MilitaryOneSource.mil/
+MilTax).
+• Free File Fillable Forms. The IRS offers
+Free File Fillable Forms for you to prepare
+and e-file your current-year federal tax re­
+turn at no cost using online IRS forms. This
+option is for people who are comfortable
+preparing their own return using IRS forms
+and instructions, regardless of income.
+Using online tools to help prepare your re­
+turn. Go to IRS.gov/Tools for the following.
+• The Earned Income Tax Credit Assistant
+(IRS.gov/EITCAssistant) determines if
+you’re eligible for the earned income tax
+credit (EITC).
+• The Online EIN Application (IRS.gov/EIN)
+helps you get an employer identification
+number (EIN) at no cost.
+• The Tax Withholding Estimator (IRS.gov/
+W4App) makes it easier for you to estimate
+the federal income tax you want your em­
+ployer to withhold from your paycheck. See
+how your withholding affects your refund,
+take-home pay, or tax due.
+• The Sales Tax Deduction Calculator
+(IRS.gov/SalesTax) figures the amount you
+can claim if you itemize deductions on
+Schedule A (Form 1040).
+• Getting answers to your tax questions. On
+IRS.gov, you can get up-to-date informa­
+tion on current events and changes in tax
+law.
+Publication 509 (2027)
+• IRS.gov/LetUsHelp: A variety of tools to
+help you get answers to some of the most
+common tax questions.
+• IRS.gov/ITA: The Interactive Tax Assistant,
+a tool that will ask you questions and,
+based on your input, provide answers on
+a number of tax topics.
+• IRS.gov/Forms: Find forms, instructions,
+and publications. You will find details on
+the most recent tax changes and interac­
+tive links to help you find answers to your
+questions.
+• You may also be able to access tax infor­
+mation in your e-filing software.
+Need someone to prepare your tax return?
+There are various types of tax return prepar­
+ers, including enrolled agents, certified public
+accountants (CPAs), accountants, and many
+others who don’t have professional credentials.
+If you choose to have someone prepare your
+tax return, choose that preparer wisely. A paid
+tax preparer is:
+• Primarily responsible for the overall sub­
+stantive accuracy of your return,
+• Required to sign the return, and
+• Required to include their preparer tax iden­
+tification number (PTIN).
+Caution: Although the tax preparer always
+signs the return, you’re ultimately responsible
+for providing all the information required for the
+preparer to accurately prepare your return and
+for the accuracy of every item reported on the
+return. Anyone paid to prepare tax returns for
+others should have a thorough understanding
+of tax matters. For more information on how to
+choose a tax preparer, go to Tips for Choosing
+a Tax Preparer on IRS.gov.
+Employers can register to use Business
+Services Online. The Social Security Adminis­
+tration (SSA) offers online service at SSA.gov/
+employer for fast, free, and secure W-2 filing
+options to CPAs, accountants, enrolled agents,
+and individuals who process Form W-2, Wage
+and Tax Statement; and Form W-2c, Corrected
+Wage and Tax Statement.
+IRS social media. Go to IRS.gov/SocialMedia
+to see the various social media tools the IRS
+uses to share the latest information on tax
+changes, scam alerts, initiatives, products, and
+services. At the IRS, privacy and security are
+our highest priority. We use these tools to share
+public information with you. Don’t post your so­
+cial security number (SSN) or other confiden­
+tial information on social media sites. Always
+protect your identity when using any social net­
+working site. The IRS.gov/DirtyDozen lists a va­
+riety of common scams that taxpayers may en­
+counter anytime, but many of these schemes
+peak during filing season as people prepare
+their returns or hire someone to help with their
+taxes. Don’t fall prey.
+The following IRS YouTube channels provide
+short, informative videos on various tax-related
+topics in English and ASL.
+• Youtube.com/irsvideos.
+• Youtube.com/irsvideosASL.
+Over-the-Phone Interpreter (OPI) Service.
+The IRS offers the OPI Service to taxpayers
+needing language interpretation. The OPI Serv­
+ice is available at Taxpayer Assistance Centers
+(TACs), most IRS offices, and every VITA/TCE
+tax return site. This service is available in Span­
+ish, Mandarin, Cantonese, Korean, Vietnamese,
+Russian, and Haitian Creole.
+Accessibility Helpline available for taxpay­
+ers with disabilities. Taxpayers who need in­
+formation about accessibility services can call
+833-690-0598. The Accessibility Helpline can
+answer questions related to current and fu­
+ture accessibility products and services availa­
+ble in alternative media formats (for example,
+braille-ready, large print, audio, etc.). The Ac­
+cessibility Helpline does not have access to
+your IRS account. For help with tax law, re­
+funds, or account-related issues, go to IRS.gov/
+LetUsHelp.
+Alternative media preference. Form 9000,
+Alternative Media Preference, or Form
+9000(SP) allows you to elect to receive certain
+types of written correspondence in the following
+formats.
+• Standard Print.
+•
+•
+•
+•
+•
+Large Print.
+Braille.
+Audio (MP3).
+Plain Text File (TXT).
+Braille-Ready File (BRF).
+Schedule LEP. You can use Schedule LEP
+(Form 1040), Request for Change in Language
+Preference, to state a preference to receive no­
+tices, letters, or other written communications
+from the IRS in an alternative language. You
+may not immediately receive written commu­
+nications in the requested language. You will
+continue to receive communications, including
+notices and letters, in English until they are
+translated to your preferred language.
+Disasters. Go to IRS.gov/DisasterRelief to re­
+view the available disaster tax relief.
+Mobile-friendly forms. You’ll need an IRS
+Online Account to complete mobile-friendly
+forms that require signatures. You’ll have the
+option to submit your form(s) online or down­
+load a copy for your records. Go to IRS.gov/
+MobileFriendlyForms for more information.
+Getting tax publications and instructions in
+eBook format. Download and view most tax
+publications and instructions (including the In­
+structions for Form 1040) on mobile devices as
+eBooks at IRS.gov/eBooks.
+IRS eBooks have been tested using Apple’s
+iBooks for iPad. Our eBooks haven’t been tes­
+ted on other dedicated eBook readers, and
+eBook functionality may not operate as inten­
+ded.
+Get your tax records and transcripts. Go to
+IRS.gov/Transcripts to see how you can access
+your personal tax records online or by mail,
+including transcripts of past tax returns, tax
+account information, wage and income state­
+ments, and verification of non-filing letters.
+13
+DRAFT
+DRAFT
+1099-NEC, etc.); unemployment compensation
+statements (by mail or in a digital format) or
+other government payment statements (Form
+1099-G); and interest, dividend, and retirement
+statements from banks and investment firms
+(Forms 1099), you have several options to
+choose from to prepare and file your tax return.
+You can prepare the tax return yourself, see if
+you qualify for free tax preparation, or hire a tax
+professional to prepare your return.
+TREASURY/IRS AND OMB USE ONLY DRAFT
+Reporting and resolving your tax-related
+identity theft issues.
+• Tax-related identity theft happens when
+someone steals your personal information
+to commit tax fraud. Your taxes can be af­
+fected if your SSN is used to file a fraudu­
+lent return or to claim a refund or credit.
+payers by email, text messages (includ­
+ing shortened links), telephone calls, or
+social media channels to request or verify
+personal or financial information. This in­
+cludes requests for personal identification
+numbers (PINs), passwords, or similar in­
+formation for credit cards, banks, or other
+financial accounts.
+• Go to IRS.gov/IdentityTheft, the IRS Iden­
+tity Theft Central webpage, for information
+on identity theft and data security protec­
+tion for taxpayers, tax professionals, and
+businesses. If your SSN has been lost
+or stolen or you suspect you’re a victim
+of tax-related identity theft, you can learn
+what steps you should take.
+• Get an Identity Protection PIN (IP PIN).
+IP PINs are 6-digit numbers assigned to
+taxpayers to help prevent the misuse of
+their SSNs on fraudulent federal income
+tax returns. When you have an IP PIN, it
+prevents someone else from filing a tax re­
+turn with your SSN. To learn more, go to
+IRS.gov/IPPIN.
+Ways to check on the status of your refund.
+• Go to IRS.gov/Refunds.
+• Go to the IRS app to check your refund
+status.
+• Call the automated refund hotline at
+800-829-1954.
+Caution: The IRS can’t issue refunds before
+mid-February for returns that claimed the EITC
+or the additional child tax credit (ACTC). This
+applies to the entire refund, not just the portion
+associated with these credits.
+What if I can’t pay now? Go to IRS.gov/
+Payments for more information about your op­
+tions.
+• Go to IRS.gov/TaxDebtHelp for information
+on how to resolve your debt and manage
+your account.
+• Apply for an online payment agreement
+(IRS.gov/OPA) to meet your tax obligation
+in monthly installments if you can’t pay
+your taxes in full today. Once you complete
+the online process, you will receive imme­
+diate notification of whether your agree­
+ment has been approved.
+• Use the Offer in Compromise Pre-Qualifier
+to see if you can settle your tax debt for
+14
+Filing an amended return. Go to IRS.gov/
+1040X for information and updates.
+Checking the status of your amended re­
+turn. Go to IRS.gov/WMAR to track the status
+of Form 1040-X amended returns.
+Caution: It can take up to 3 weeks from the
+date you filed your amended return for it to
+show up in our system, and processing it can
+take up to 16 weeks.
+Understanding an IRS notice or letter
+you’ve received. Go to IRS.gov/Notices to find
+additional information about responding to an
+IRS notice or letter.
+IRS Document Upload Tool. You may be
+able to use the Document Upload Tool to re­
+spond digitally to eligible IRS notices and letters
+by securely uploading required documents on­
+line through IRS.gov. For more information, go
+to IRS.gov/DUT.
+Contacting your local TAC. Keep in mind,
+many questions can be answered on IRS.gov
+without visiting a TAC. Go to IRS.gov/LetUsHelp
+for the topics people ask about most. If you
+still need help, TACs provide tax help when a
+tax issue can’t be handled online or by phone.
+All TACs now provide service by appointment,
+so you’ll know in advance that you can get
+the service you need without long wait times.
+Before you visit, go to IRS.gov/TAC to find the
+nearest TAC and to check hours, available serv­
+ices, and appointment options. Or, on the IRS
+app, click on the “More” tab, and under the Con­
+tact Us option, click on “Local IRS offices.”
+——————————————————
+Below is a message to you from the Tax­
+payer Advocate Service, an independent organ­
+ization established by Congress.
+The Taxpayer Advocate
+Service (TAS) Is Here To
+Help You
+What Is the Taxpayer Advocate
+Service?
+The Taxpayer Advocate Service (TAS) is an
+independent organization within the Internal
+Revenue Service (IRS). TAS helps taxpayers re­
+solve problems with the IRS, makes administra­
+tive and legislative recommendations to prevent
+or correct the problems, and protects taxpayer
+rights. We work to ensure that every taxpayer is
+treated fairly and that you know and understand
+your rights under the Taxpayer Bill of Rights. We
+are Your Voice at the IRS.
+How Can TAS Help Me?
+TAS can help you resolve problems that you
+haven’t been able to resolve with the IRS on
+your own. Always try to resolve your problem
+with the IRS first, but if you can’t, then come to
+TAS. Our services are free.
+• TAS helps all taxpayers (and their rep­
+resentatives), including individuals, busi­
+nesses, and exempt organizations. You
+may be eligible for TAS help if your IRS
+problem is causing financial difficulty, if
+you’ve tried and been unable to resolve
+your issue with the IRS, or if you believe
+an IRS system, process, or procedure just
+isn’t working as it should.
+• To get help any time with general tax top­
+ics, visit www.TaxpayerAdvocate.IRS.gov.
+The site can help you with common tax
+issues and situations, such as what to do if
+you make a mistake on your return or if you
+get a notice from the IRS.
+• TAS works to resolve large-scale (sys­
+temic) problems that affect many taxpay­
+ers. You can report systemic issues at
+www.IRS.gov/SystemicIssue. (Be sure not
+to include any personal identifiable infor­
+mation.)
+How Do I Contact TAS?
+TAS has offices in every state, the District of
+Columbia, and Puerto Rico. To find your local
+advocate’s number:
+• Go to www.TaxpayerAdvocate.IRS.gov/
+Contact-Us,
+• Check your local directory, or
+• Call TAS toll free at 877-777-4778.
+What Are My Rights as a
+Taxpayer?
+The Taxpayer Bill of Rights describes ten basic
+rights that all taxpayers have when dealing with
+the IRS. Go to www.TaxpayerAdvocate.IRS.gov/
+Taxpayer-Rights for more information about the
+rights, what they mean to you, and how they
+apply to specific situations you may encounter
+with the IRS. TAS strives to protect taxpayer
+rights and ensure the IRS is administering the
+tax law in a fair and equitable way.
+Publication 509 (2027)
+DRAFT
+DRAFT
+• The IRS doesn’t initiate contact with tax­
+less than the full amount you owe. For
+more information on the Offer in Compro­
+mise program, go to IRS.gov/OIC.
+

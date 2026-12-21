@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en-GB" xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:www.gov.uk,2005:/government/organisations/companies-house</id>
+  <link rel="alternate" type="text/html" href="https://www.gov.uk/government/organisations/companies-house"/>
+  <link rel="self" type="application/atom+xml" href="https://www.gov.uk/government/organisations/companies-house.atom"/>
+  <title>Companies House - Activity on GOV.UK</title>
+  <author>
+    <name>HM Government</name>
+  </author>
+  <updated>2026-11-26T11:48:24Z</updated>
+  <entry>
+    <id>https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps#2026-11-26T11:48:24Z</id>
+    <updated>2026-11-26T11:48:24Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps"/>
+    <title>Guidance: List of Authorised Corporate Service Providers (ACSPs)</title>
+    <category label="Guidance" term="Guidance"/>
+    <summary>This list includes details of businesses and sole traders that have registered as an Authorised Corporate Service Provider (ACSP). This is also known as an authorised agent.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps#2026-11-25T16:39:01Z</id>
+    <updated>2026-11-25T16:39:01Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps"/>
+    <title>Guidance: Ceased or suspended Authorised Corporate Service Providers (ACSPs)</title>
+    <category label="Guidance" term="Guidance"/>
+    <summary>This list includes details of businesses and sole traders that have had their ACSP status either suspended or ceased (removed).</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/publications/give-notice-of-subscribers-company-not-having-share-capital#2026-11-24T16:06:14Z</id>
+    <updated>2026-11-24T16:06:14Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/give-notice-of-subscribers-company-not-having-share-capital"/>
+    <title>Form: Give notice of subscribers: company not having share capital</title>
+    <category label="Form" term="Form"/>
+    <summary>Use this pro-forma for a memorandum of association to form a company without share capital.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/publications/give-notice-of-subscribers-company-with-share-capital#2026-11-24T10:00:13Z</id>
+    <updated>2026-11-24T10:00:13Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/give-notice-of-subscribers-company-with-share-capital"/>
+    <title>Form: Give notice of subscribers: company with share capital</title>
+    <category label="Form" term="Form"/>
+    <summary>Use this pro-forma for a memorandum of association to form a company with share capital.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/publications/give-notice-of-a-special-written-or-ordinary-resolution#2026-11-24T09:59:40Z</id>
+    <updated>2026-11-24T09:59:40Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/give-notice-of-a-special-written-or-ordinary-resolution"/>
+    <title>Form: Give notice of a resolution</title>
+    <category label="Form" term="Form"/>
+    <summary>You can use this template to notify Companies House of a resolution.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/guidance/verify-your-identity-for-companies-house#2026-11-23T10:30:02Z</id>
+    <updated>2026-11-23T10:30:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/guidance/verify-your-identity-for-companies-house"/>
+    <title>Verify your identity for Companies House</title>
+    <summary>Use this service to verify your identity for Companies House.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/guidance/provide-psc-verification#2026-11-23T10:30:02Z</id>
+    <updated>2026-11-23T10:30:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/guidance/provide-psc-verification"/>
+    <title>Provide identity verification details for a person with significant control (PSC)</title>
+    <summary>Use this service to provide the Companies House personal code and identity verification statement for a PSC, or to request an extension.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/publications/companies-house-approach-to-non-compliance-with-mandatory-identity-verification#2026-11-19T00:01:00Z</id>
+    <updated>2026-11-19T00:01:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/companies-house-approach-to-non-compliance-with-mandatory-identity-verification"/>
+    <title>Policy paper: Companies House approach to non-compliance with mandatory identity verification</title>
+    <category label="Policy paper" term="Policy paper"/>
+    <summary>How Companies House will use its enforcement powers in relation to non-compliance with identity verification requirements. </summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/guidance/companies-house-personal-codes-for-identity-verification#2026-11-19T00:01:00Z</id>
+    <updated>2026-11-19T00:01:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/guidance/companies-house-personal-codes-for-identity-verification"/>
+    <title>Companies House personal codes for identity verification</title>
+    <summary>How to use and manage the personal code you receive when you verify your identity for Companies House.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/guidance/verifying-your-identity-for-companies-house#2026-11-19T00:01:00Z</id>
+    <updated>2026-11-19T00:01:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/guidance/verifying-your-identity-for-companies-house"/>
+    <title>Verifying your identity for Companies House</title>
+    <summary>You need to prove who you are to set up, run, own or control a company in the UK.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/guidance/companies-house-welsh-services#2026-11-18T11:31:36Z</id>
+    <updated>2026-11-18T11:31:36Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/guidance/companies-house-welsh-services"/>
+    <title>Companies House Welsh services</title>
+    <summary>The services that Companies House offers in the Welsh language.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/news/identity-verification-is-making-the-uks-company-register-more-trustworthy#2026-11-18T09:00:07Z</id>
+    <updated>2026-11-18T09:00:07Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/news/identity-verification-is-making-the-uks-company-register-more-trustworthy"/>
+    <title>Identity verification is making the UK's company register more trustworthy</title>
+    <summary>One year into mandatory identity verification at Companies House, around 90% of live companies have completed the process, improving the accuracy of the UK's corporate register. </summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/guidance/file-an-overseas-entity-update-statement#2026-11-12T10:00:03Z</id>
+    <updated>2026-11-12T10:00:03Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/guidance/file-an-overseas-entity-update-statement"/>
+    <title>File an overseas entity update statement</title>
+    <summary>How to file an update statement for an overseas entity and its beneficial owners or managing officers. </summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/publications/technical-interface-specifications-for-companies-house-software#2026-11-09T10:12:33Z</id>
+    <updated>2026-11-09T10:12:33Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/technical-interface-specifications-for-companies-house-software"/>
+    <title>Guidance: Technical interface specifications for Companies House software</title>
+    <category label="Guidance" term="Guidance"/>
+    <summary>Technical specifications for developing software to send information to Companies House digitally.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/guidance/christmas-and-new-year-opening-times-at-companies-house#2026-11-06T13:19:46Z</id>
+    <updated>2026-11-06T13:19:46Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/guidance/christmas-and-new-year-opening-times-at-companies-house"/>
+    <title>Christmas and new year opening times at Companies House</title>
+    <summary>Availability of our contact centre and filing services over the 2026 to 2027 festive period.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/publications/confirmation-statement-form-cs01-new-version#2026-10-29T13:53:03Z</id>
+    <updated>2026-10-29T13:53:03Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/confirmation-statement-form-cs01-new-version"/>
+    <title>Form: Confirmation statement (CS01)</title>
+    <category label="Form" term="Form"/>
+    <summary>Use this form to confirm that the company's details are up to date.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/statistical-data-sets/companies-house-management-information-identity-verification-july-to-september-2026#2026-10-29T09:30:00Z</id>
+    <updated>2026-10-29T09:30:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/statistical-data-sets/companies-house-management-information-identity-verification-july-to-september-2026"/>
+    <title>Companies House management information: identity verification July to September 2026</title>
+    <summary>Quarterly data on the number and percentage of director and person with significant control (PSC) appointments that comply with identity verification requirements.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026#2026-10-29T09:30:00Z</id>
+    <updated>2026-10-29T09:30:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026"/>
+    <title>Official Statistics: Incorporated companies in the UK July to September 2026</title>
+    <category label="Official Statistics" term="Official Statistics"/>
+    <summary>Quarterly release with information about the size of the register of companies, including the number of companies incorporated, dissolved and in the process of being removed.</summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/publications/companies-house-third-party-code-of-conduct#2026-10-28T10:12:13Z</id>
+    <updated>2026-10-28T10:12:13Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/companies-house-third-party-code-of-conduct"/>
+    <title>Policy paper: Companies House third-party code of conduct</title>
+    <category label="Policy paper" term="Policy paper"/>
+    <summary>Expected standards of behaviour for third parties engaging with Companies House. </summary>
+  </entry>
+  <entry>
+    <id>https://www.gov.uk/government/publications/economic-crime-and-corporate-transparency-act-outline-transition-plan-for-companies-house#2026-10-23T15:09:39Z</id>
+    <updated>2026-10-23T15:09:39Z</updated>
+    <link rel="alternate" type="text/html" href="https://www.gov.uk/government/publications/economic-crime-and-corporate-transparency-act-outline-transition-plan-for-companies-house"/>
+    <title>Policy paper: Economic Crime and Corporate Transparency Act: outline transition plan for Companies House</title>
+    <category label="Policy paper" term="Policy paper"/>
+    <summary>A transition plan outlining our indicative timeline for commencing the key provisions of the Economic Crime and Corporate Transparency Act (2023).</summary>
+  </entry>
+</feed>
