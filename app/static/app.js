@@ -396,5 +396,7 @@
   // shared with engine.js (ledger, bank, VAT, payroll, filings, approvals pages)
   window.Folionyx = { routes: routes, route: route, api: api, esc: esc, md: md, closeModal: closeModal, modal: $modal, main: $main, iso: iso, fmtDate: fmtDate };
   // auth.js (loaded last) checks sign-in and then starts the router; fall back if it is missing
-  if (!document.querySelector('script[src="/static/auth.js"]')) route();
+  document.addEventListener("DOMContentLoaded", function () {
+    if (!document.querySelector('script[src="/static/auth.js"]')) route();
+  }, {once: true});
 })();

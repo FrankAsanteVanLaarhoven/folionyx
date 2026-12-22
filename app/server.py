@@ -29,6 +29,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from hmrc_public import read_public
 from folionyx import __version__ as ENGINE_VERSION  # noqa: E402
 from folionyx import api as engine  # noqa: E402
 from folionyx.ledger import LedgerError  # noqa: E402
@@ -252,6 +253,14 @@ class Handler(BaseHTTPRequestHandler):
             return self._static("index.html")
         if p.startswith("/static/"):
             return self._static(p[len("/static/"):])
+        if p in ("/api/hmrc-public/guide", "/api/hmrc-public/changes"):
+            if self.headers.get("X-Folionyx") != "1" or u.query:
+                return self._send(403, {"error": "Use the public updates screen."})
+            try:
+                text = read_public(p.rsplit("/", 1)[1])
+            except (OSError, ValueError):
+                return self._send(502, {"error": "Public source unavailable."})
+            return self._send(200, text, "text/plain; charset=utf-8")
         if p == "/api/info":
             return self._send(200, {"name": NAME, "version": VERSION, "root": os.path.basename(ROOT),
                                     "today": datetime.date.today().isoformat()})
